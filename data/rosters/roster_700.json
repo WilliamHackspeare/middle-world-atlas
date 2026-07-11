@@ -1,0 +1,328 @@
+{
+"era_title": "Caliphs, Khagans, and Empress Wu",
+"era_narrative": "Half a century after Arab armies broke Persia, Abd al-Malik's Umayyad caliphate rules from Damascus across Egypt, Syria, and Iran, striking Islam's first coins while Byzantium holds Anatolia and Christian Makuria keeps the Nile. The steppe is Turkic again, with a restored khaganate in Mongolia and the Khazars north of the Caucasus. India after Harsha is a mosaic, the Chalukyas and Pallavas dueling across the peninsula. China under Empress Wu Zetian's Zhou interregnum remains the richest state on earth, wrestling the Tibetan Empire for the Tarim oases. In the southern seas Srivijaya begins to take the Strait of Malacca, and Chenla begins to split on the Mekong.",
+"polities": [
+{
+"name": "Tang Empire",
+"family": "sinic",
+"capital": "Luoyang",
+"blurb": "China under Empress Wu Zetian, who ruled the Tang state as her own Zhou dynasty from 690 to 705 CE. The wealthiest and most populous power on earth, its reach r"
+},
+{
+"name": "Sasanian Empire (fallen 651)",
+"family": "iranic",
+"capital": "Ctesiphon",
+"blurb": "Persia's last Zoroastrian empire, ruled from Ctesiphon. In fact it fell to the Arab conquest by 651 CE; the atlas keeps its borders, but by 700 Iran answered to"
+},
+{
+"name": "Tibetan Empire",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "The Yarlung dynasty's highland empire, called Tufan in Chinese sources. In 700 CE it contested the Tarim Basin oases with Tang China and dominated the Himalayan"
+},
+{
+"name": "Western Turkic Khaganate",
+"family": "steppe",
+"capital": "Suyab",
+"blurb": "The western Turk steppe realm from the Altai toward the Aral Sea. By 700 CE its khagans were broken and nominally under Tang protectorates, while the Turgesh co"
+},
+{
+"name": "Second Turkic Khaganate",
+"family": "steppe",
+"blurb": "The Eastern Turks, restored in 682 CE after fifty years under Tang rule. From the Otuken highlands Qapaghan Khagan raided deep into China and forced tribute fro"
+},
+{
+"name": "Khoisan Peoples",
+"family": "african",
+"blurb": "Hunter-gatherer bands of the East African interior, grouped by the atlas with the Khoisan click-language peoples. By 700 CE Bantu-speaking farmers and herders w"
+},
+{
+"name": "West African Cereal Farmers",
+"family": "stateless",
+"blurb": "The atlas's label for Africa's sorghum and millet farming belt, shown here at its eastern end around the upper Nile and the great lakes. Village societies witho"
+},
+{
+"name": "Hindu Kingdoms",
+"family": "indic",
+"blurb": "Northern and central India after Harsha's empire dissolved in 647 CE, a patchwork of regional Hindu dynasties contending for the Gangetic plain."
+},
+{
+"name": "Uyghurs",
+"family": "steppe",
+"blurb": "Turkic tribes the atlas places along the Tarim rim. In 700 CE the Uyghurs, part of the Toquz Oghuz, answered to the resurgent Turkic khaganate; their own empire"
+},
+{
+"name": "Cushitic Peoples",
+"family": "african",
+"blurb": "Cushitic-speaking pastoralists of the Horn of Africa, ancestors of the Somali and Oromo, herding camels and cattle between the highlands and the Indian Ocean co"
+},
+{
+"name": "Karluks",
+"family": "steppe",
+"blurb": "Turkic tribal confederation of the Altai and Dzungaria, subject in turn to the eastern and western Turk khaganates. Karluk chiefs later helped topple the Turks "
+},
+{
+"name": "Chalukyas of Badami",
+"family": "indic",
+"capital": "Vatapi (Badami)",
+"blurb": "The Badami Chalukyas under Vijayaditya (r. 696-733 CE) ruled the Deccan from Vatapi, the dominant power of peninsular India, locked in a long duel with the Pall"
+},
+{
+"name": "Eastern Roman Empire",
+"family": "hellenistic",
+"capital": "Constantinople",
+"blurb": "Byzantium, ruled from Constantinople. Stripped of Syria and Egypt by the Arabs, in 700 CE it was mid-crisis, cycling through emperors while holding Anatolia as "
+},
+{
+"name": "Kingdom of Kanauj",
+"family": "indic",
+"capital": "Kanyakubja (Kannauj)",
+"blurb": "Kanyakubja on the Ganges, imperial seat of Harsha until 647 CE. In 700 it remained north India's prestige capital, the throne Yashovarman would seize a generati"
+},
+{
+"name": "Kingdom of Aksum",
+"family": "african",
+"capital": "Aksum",
+"blurb": "Christian kingdom of the Ethiopian highlands that once minted gold and ruled Red Sea trade. By 700 CE Arab control of the sea lanes had cut its commerce, pushin"
+},
+{
+"name": "Kingdom of Sind",
+"family": "indic",
+"capital": "Aror",
+"blurb": "The Indus valley kingdom of the Brahmin Chach dynasty, ruled in 700 CE by Raja Dahir from Aror. Umayyad armies under Muhammad ibn Qasim would conquer it in 711-"
+},
+{
+"name": "Umayyad Caliphate",
+"family": "islamic",
+"capital": "Damascus",
+"blurb": "The Arab empire of caliph Abd al-Malik, ruled from Damascus. Victorious in the second civil war, it was minting Islamic coinage and Arabizing government; its re"
+},
+{
+"name": "Minor Indianized States",
+"family": "austronesian",
+"blurb": "Sanskritized ports of Sumatra, the Malay Peninsula, and Borneo. Among them Srivijaya, expanding from Palembang since the 670s CE, was already seizing control of"
+},
+{
+"name": "Pala Kingdom",
+"family": "indic",
+"blurb": "Bengal, labeled for the Palas, though Gopala founded that dynasty only around 750 CE. In 700 the delta was fragmented after Shashanka's death, an anarchy Bengal"
+},
+{
+"name": "Maitraka Kingdom",
+"family": "indic",
+"capital": "Valabhi",
+"blurb": "The Maitraka dynasty of Valabhi in Saurashtra, a west Indian kingdom whose capital was also a famed Buddhist university town rivaling Nalanda."
+},
+{
+"name": "Sasanian Dependencies (Yemen)",
+"family": "iranic",
+"blurb": "Yemen and the south Arabian coast, Persian provinces since the 570s CE, which the atlas still marks Sasanian. By 700 they had long since passed to the Umayyad c"
+},
+{
+"name": "Tai Peoples",
+"family": "seasia",
+"blurb": "Tai-speaking valley chiefdoms of the uplands between Yunnan and the Red River, labeled Thai Kingdoms by the atlas. The Tai migrations into Siam, and states like"
+},
+{
+"name": "Ethiopian Highland Peoples",
+"family": "african",
+"blurb": "Cushitic and Omotic farming peoples of the highlands south and west of Aksum, organized in local chiefdoms and kin groups rather than kingdoms."
+},
+{
+"name": "Pallavas",
+"family": "indic",
+"capital": "Kanchipuram",
+"blurb": "Tamil dynasty ruling from Kanchipuram. In 700 CE Narasimhavarman II Rajasimha held the throne, a largely peaceful reign that raised the Kailasanatha temple and "
+},
+{
+"name": "Nanzhao",
+"family": "seasia",
+"blurb": "Yunnan borderland kingdoms before unification: in 700 CE six rival zhao shared the Erhai region, until Piluoge united them as Nanzhao with Tang backing in 738."
+},
+{
+"name": "Hejaz",
+"family": "islamic",
+"capital": "Mecca",
+"blurb": "Cradle of Islam holding Mecca and Medina. After Ibn al-Zubayr's rival caliphate fell in 692 CE, the Hejaz obeyed Damascus, its cities rich with pilgrimage and p"
+},
+{
+"name": "Kingdom of Kapisa",
+"family": "indic",
+"capital": "Kapisa",
+"blurb": "Buddhist kingdom of the Kabul and Kapisa valleys under the Turk Shahi dynasty, which held the mountain passes against repeated Umayyad raids from Sistan."
+},
+{
+"name": "Hindu States (Kamarupa)",
+"family": "indic",
+"capital": "Pragjyotishpura",
+"blurb": "The Brahmaputra valley and northeastern hills, chief among them Kamarupa, the Hindu kingdom that had hosted the pilgrim Xuanzang under King Bhaskaravarman two g"
+},
+{
+"name": "Chenla",
+"family": "seasia",
+"capital": "Isanapura",
+"blurb": "Khmer kingdom on the Mekong that displaced Funan. Around 700 CE, after Jayavarman I's death, it was splitting into rival Land and Water Chenla, the seedbed of t"
+},
+{
+"name": "Makuria",
+"family": "nile",
+"capital": "Dongola",
+"blurb": "Christian Nubian kingdom ruled from Dongola. It repelled Arab invasions and secured the Baqt treaty of 652 CE; around 700 King Merkurios absorbed Nobatia and re"
+},
+{
+"name": "Alodia (Alwa)",
+"family": "nile",
+"capital": "Soba",
+"blurb": "Southernmost of the Christian Nubian kingdoms, ruled from Soba near the Blue Nile confluence. Converted around 580 CE, it was reputedly the richest of the Nubia"
+},
+{
+"name": "Beja",
+"family": "nile",
+"blurb": "Beja camel nomads of the hills between the Nile and the Red Sea, raiding and trading with Christian Nubia and Umayyad Egypt alike."
+},
+{
+"name": "Kingdom of Kashmir",
+"family": "tibetan",
+"capital": "Pravarapura (Srinagar)",
+"blurb": "Kashmir under the native Karkota dynasty, ruled from Pravarapura near modern Srinagar. A prosperous valley kingdom; Lalitaditya, who would raid across north Ind"
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Simhapura",
+"blurb": "Hindu kingdom of the Cham on the central Vietnamese coast, thriving on maritime trade between China and India and sending tribute to the Tang court."
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomads of Egypt's Eastern Desert, the ancient Blemmyes, by 700 CE merging into the Beja. They lived from herding, gold workings, and the caravan roads to Red Se"
+},
+{
+"name": "Khazar Khaganate",
+"family": "steppe",
+"capital": "Balanjar",
+"blurb": "Turkic khaganate of the Caspian and Pontic steppe, the great power north of the Caucasus. Its wars with the Arabs over Derbent made it Byzantium's essential ste"
+},
+{
+"name": "Khwarazm",
+"family": "iranic",
+"capital": "Kath",
+"blurb": "Iranian oasis kingdom on the lower Amu Darya under the Afrighid shahs of Kath, a wealthy irrigation society soon to face Umayyad conquest under Qutayba ibn Musl"
+},
+{
+"name": "Kingdom of Zunbil",
+"family": "iranic",
+"blurb": "Rulers of Zabulistan in the highlands around Ghazni, devotees of the god Zun. The Zunbils crushed the Umayyad 'Army of Destruction' in 698 CE and kept the Arabs"
+},
+{
+"name": "Alans",
+"family": "steppe",
+"blurb": "Iranian-speaking horsemen of the north Caucasus plains, heirs of the Sarmatians, in 700 CE caught between Khazar power and the Arab push into the Caucasus."
+},
+{
+"name": "Caucasian Albania",
+"family": "hellenistic",
+"capital": "Partaw",
+"blurb": "Christian principality on the Caspian flank of the Caucasus under Mihranid princes at Partaw. By 700 CE it paid tribute to the Umayyads while keeping its own ch"
+},
+{
+"name": "Nobatia",
+"family": "nile",
+"capital": "Faras",
+"blurb": "Northernmost Christian Nubian kingdom, centered on Faras. Around 700 CE it was absorbed by Makuria under King Merkurios, living on as the northern province of i"
+},
+{
+"name": "Sabirs",
+"family": "steppe",
+"blurb": "Turkic Sabir tribes of the Caspian steppe, once feared raiders hired by Byzantium and Persia. By 700 CE they survived as subject communities within the Khazar k"
+},
+{
+"name": "Dvaravati",
+"family": "seasia",
+"blurb": "Mon Buddhist city-state network of the Chao Phraya basin, the channel through which Theravada Buddhism and Indian culture entered mainland Southeast Asia."
+},
+{
+"name": "Chauhans (Chahamanas)",
+"family": "indic",
+"capital": "Shakambhari",
+"blurb": "The Chahamana Rajputs of Shakambhari by the Sambhar salt lake, in 700 CE a minor Rajasthani dynasty, centuries before Prithviraj Chauhan made the name famous."
+},
+{
+"name": "Mataram (Early Java)",
+"family": "austronesian",
+"blurb": "Hindu-Buddhist Java and Bali before the Mataram (Medang) court was formalized. Sanjaya's founding inscription of 732 CE lay a generation ahead, Borobudur a cent"
+},
+{
+"name": "Anuradhapura Kingdom (Simhala)",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "The Sinhalese kingdom of Anuradhapura, Buddhist heart of Sri Lanka. Manavamma, restored with Pallava help in 684 CE, ruled a realm of great irrigation tanks and"
+},
+{
+"name": "Oman (Mazun)",
+"family": "islamic",
+"blurb": "Oman under the Julanda clan, called Mazun by its former Sasanian overlords. In 700 CE it obeyed the Umayyads only loosely and sheltered dissenters who would mak"
+},
+{
+"name": "Caucasian Huns",
+"family": "steppe",
+"capital": "Varachan",
+"blurb": "The 'Kingdom of the Huns' in coastal Dagestan north of Derbent, a Hun-Bulgar remnant under Khazar overlordship whose prince Alp Ilteber had welcomed Christian m"
+},
+{
+"name": "Cheras",
+"family": "indic",
+"blurb": "Tamil Chera line of the Kerala coast, controlling the pepper ports of the western spice trade, a modest power in 700 CE between its ancient and medieval peaks."
+},
+{
+"name": "Georgia (Kartli)",
+"family": "hellenistic",
+"capital": "Tbilisi",
+"blurb": "East Georgian principality ruled by presiding princes from Tbilisi after Persia abolished its monarchy. In 700 CE it maneuvered between Byzantium, the Khazars, "
+},
+{
+"name": "Armenia",
+"family": "hellenistic",
+"capital": "Dvin",
+"blurb": "Christian Armenia of the nakharar princes, centered on Dvin. Around 700 CE the Umayyads organized it as the province of Arminiya, crushing revolt while leaving "
+},
+{
+"name": "Bulgars",
+"family": "steppe",
+"blurb": "Bulgar horsemen of the Kuban and Azov steppe, heirs of Kubrat's Old Great Bulgaria. After the Khazar victory most bands left for the Danube and Volga; those rem"
+},
+{
+"name": "Cholas",
+"family": "indic",
+"blurb": "The old Tamil Chola line, reduced in 700 CE to minor chiefs on the Kaveri under Pallava shadow. Their imperial resurgence under Vijayalaya lay 150 years ahead."
+},
+{
+"name": "Western Gangas",
+"family": "indic",
+"capital": "Talakad",
+"blurb": "The Western Ganga dynasty of southern Karnataka, ruling from Talakad on the Kaveri, durable kings balancing between the warring Chalukyas and Pallavas."
+},
+{
+"name": "Pandyas",
+"family": "indic",
+"capital": "Madurai",
+"blurb": "Tamil dynasty of Madurai, restored to power by Kadungon around 600 CE. Under Arikesari Maravarman's line it formed one corner of the south Indian triangle of wa"
+},
+{
+"name": "Hainan",
+"family": "stateless",
+"blurb": "Hainan island, nominally carved into Tang prefectures but in practice dominated by the indigenous Li peoples of the interior highlands."
+},
+{
+"name": "Crimean Goths",
+"family": "hellenistic",
+"capital": "Doros",
+"blurb": "Gothic Christian remnant in the Crimean mountains around Doros, tied to Byzantium but shown here under Bulgar overlordship as steppe powers pressed on the penin"
+},
+{
+"name": "Saharan Nomadic Tribes",
+"family": "stateless",
+"blurb": "Camel-herding nomads of the eastern Sahara fringe, moving between wells and pastures beyond any state's reach."
+}
+]
+}

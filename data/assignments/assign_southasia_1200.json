@@ -1,0 +1,179 @@
+{
+  "assignments": [
+    {"gid": 0, "owner": "STATELESS", "conf": "high"},
+    {"gid": 1, "owner": "Tibet", "conf": "low"},
+    {"gid": 2, "owner": "Tibet", "conf": "low"},
+    {"gid": 4, "owner": "STATELESS", "conf": "high"},
+    {"gid": 59, "owner": "Sena Empire", "conf": "low"},
+    {"gid": 65, "owner": "Sena Empire", "conf": "high"},
+    {"gid": 60, "owner": "Sena Empire", "conf": "high"},
+    {"gid": 62, "owner": "Sena Empire", "conf": "high"},
+    {"gid": 63, "owner": "Sena Empire", "conf": "low"},
+    {"gid": 64, "owner": "Sena Empire", "conf": "low"},
+    {"gid": 61, "owner": "Sena Empire", "conf": "high"},
+    {"gid": 66, "owner": "Sena Empire", "conf": "high"},
+    {"gid": 81, "owner": "Bhutan", "conf": "high"},
+    {"gid": 84, "owner": "Bhutan", "conf": "high"},
+    {"gid": 75, "owner": "Bhutan", "conf": "high"},
+    {"gid": 76, "owner": "Bhutan", "conf": "high"},
+    {"gid": 91, "owner": "Bhutan", "conf": "high"},
+    {"gid": 72, "owner": "Bhutan", "conf": "high"},
+    {"gid": 74, "owner": "Bhutan", "conf": "high"},
+    {"gid": 78, "owner": "Bhutan", "conf": "high"},
+    {"gid": 90, "owner": "Bhutan", "conf": "high"},
+    {"gid": 83, "owner": "Bhutan", "conf": "high"},
+    {"gid": 85, "owner": "Bhutan", "conf": "high"},
+    {"gid": 87, "owner": "Bhutan", "conf": "high"},
+    {"gid": 88, "owner": "Bhutan", "conf": "high"},
+    {"gid": 73, "owner": "Bhutan", "conf": "high"},
+    {"gid": 77, "owner": "Bhutan", "conf": "high"},
+    {"gid": 80, "owner": "Bhutan", "conf": "high"},
+    {"gid": 86, "owner": "Bhutan", "conf": "high"},
+    {"gid": 79, "owner": "Bhutan", "conf": "high"},
+    {"gid": 82, "owner": "Bhutan", "conf": "high"},
+    {"gid": 89, "owner": "Bhutan", "conf": "high"},
+    {"gid": 209, "owner": "Rajput Kingdoms", "conf": "high"},
+    {"gid": 221, "owner": "Rajput Kingdoms", "conf": "high"},
+    {"gid": 196, "owner": "Seuna (Yadava) Dynasty", "conf": "high"},
+    {"gid": 198, "owner": "Sultanate of Delhi", "conf": "high"},
+    {"gid": 201, "owner": "Rajput Kingdoms", "conf": "high"},
+    {"gid": 218, "owner": "Hoysala Kingdom", "conf": "high"},
+    {"gid": 211, "owner": "Chola Empire", "conf": "low"},
+    {"gid": 206, "owner": "Eastern Ganga Dynasty", "conf": "high"},
+    {"gid": 200, "owner": "Kalachuris of Ratnapura", "conf": "high"},
+    {"gid": 199, "owner": "Chola Empire", "conf": "high"},
+    {"gid": 210, "owner": "Kakatiya Dynasty", "conf": "high"},
+    {"gid": 207, "owner": "Sultanate of Delhi", "conf": "low"},
+    {"gid": 213, "owner": "STATELESS", "conf": "high"},
+    {"gid": 205, "owner": "Sena Empire", "conf": "high"},
+    {"gid": 216, "owner": "Kamarupa", "conf": "high"},
+    {"gid": 215, "owner": "STATELESS", "conf": "low"},
+    {"gid": 208, "owner": "Maryul", "conf": "high"},
+    {"gid": 225, "owner": "Rajput Kingdoms", "conf": "high"},
+    {"gid": 219, "owner": "Rajput Kingdoms", "conf": "low"},
+    {"gid": 227, "owner": "Ghurid Sultanate", "conf": "high"},
+    {"gid": 226, "owner": "Lohara Kingdom of Kashmir", "conf": "high"},
+    {"gid": 228, "owner": "Sultanate of Delhi", "conf": "high"},
+    {"gid": 223, "owner": "Venad", "conf": "low"},
+    {"gid": 214, "owner": "STATELESS", "conf": "high"},
+    {"gid": 217, "owner": "Kingdom of Manipur", "conf": "high"},
+    {"gid": 212, "owner": "STATELESS", "conf": "high"},
+    {"gid": 197, "owner": "STATELESS", "conf": "high"},
+    {"gid": 203, "owner": "STATELESS", "conf": "high"},
+    {"gid": 204, "owner": "STATELESS", "conf": "low"},
+    {"gid": 224, "owner": "STATELESS", "conf": "high"},
+    {"gid": 222, "owner": "Seuna (Yadava) Dynasty", "conf": "low"},
+    {"gid": 202, "owner": "Sultanate of Delhi", "conf": "high"},
+    {"gid": 220, "owner": "Rajput Kingdoms", "conf": "low"},
+    {"gid": 195, "owner": "Chola Empire", "conf": "high"},
+    {"gid": 374, "owner": "Kingdom of Polonnaruwa", "conf": "high"},
+    {"gid": 372, "owner": "Kingdom of Polonnaruwa", "conf": "high"},
+    {"gid": 371, "owner": "Kingdom of Polonnaruwa", "conf": "high"},
+    {"gid": 378, "owner": "Kingdom of Polonnaruwa", "conf": "high"},
+    {"gid": 375, "owner": "Kingdom of Polonnaruwa", "conf": "high"},
+    {"gid": 373, "owner": "Kingdom of Polonnaruwa", "conf": "high"},
+    {"gid": 377, "owner": "Kingdom of Polonnaruwa", "conf": "high"},
+    {"gid": 376, "owner": "Kingdom of Polonnaruwa", "conf": "high"},
+    {"gid": 379, "owner": "Kingdom of Polonnaruwa", "conf": "high"},
+    {"gid": 420, "owner": "Khasa Malla Kingdom", "conf": "high"},
+    {"gid": 415, "owner": "STATELESS", "conf": "low"},
+    {"gid": 418, "owner": "STATELESS", "conf": "low"},
+    {"gid": 417, "owner": "Nepal", "conf": "high"},
+    {"gid": 421, "owner": "Khasa Malla Kingdom", "conf": "low"},
+    {"gid": 419, "owner": "STATELESS", "conf": "low"},
+    {"gid": 416, "owner": "Karnats of Mithila", "conf": "high"},
+    {"gid": 429, "owner": "Ghurid Sultanate", "conf": "low"},
+    {"gid": 434, "owner": "Ghurid Sultanate", "conf": "high"},
+    {"gid": 430, "owner": "Soomra Dynasty", "conf": "low"},
+    {"gid": 433, "owner": "Ghurid Sultanate", "conf": "high"},
+    {"gid": 431, "owner": "STATELESS", "conf": "low"},
+    {"gid": 432, "owner": "Lohara Kingdom of Kashmir", "conf": "low"},
+    {"gid": 435, "owner": "Ghurid Sultanate", "conf": "high"}
+  ],
+  "new_polities": [
+    {
+      "name": "Sena Empire",
+      "family": "indic",
+      "capital": "Gauda (Lakhnauti)",
+      "blurb": "Hindu dynasty ruling Bengal under Lakshmana Sena, patron of Sanskrit poets like Jayadeva. Bakhtiyar Khalji's raid scattered the court from Nadia in 1204 CE, leaving the Senas only east Bengal until the 1220s."
+    },
+    {
+      "name": "Eastern Ganga Dynasty",
+      "family": "indic",
+      "capital": "Kataka (Cuttack)",
+      "blurb": "Kalinga dynasty ruling coastal Odisha from Kataka since Anantavarman Chodaganga (r. 1078-1147 CE), builder of the Jagannath temple at Puri. It later held off both Sena and Delhi pressure."
+    },
+    {
+      "name": "Seuna (Yadava) Dynasty",
+      "family": "indic",
+      "capital": "Devagiri",
+      "blurb": "Marathi-country kingdom seated at Devagiri, independent since Bhillama V broke from the failing Chalukyas around 1187 CE. Under Jaitugi it fought the Hoysalas and Kakatiyas for the Deccan."
+    },
+    {
+      "name": "Hoysala Kingdom",
+      "family": "indic",
+      "capital": "Dwarasamudra (Halebidu)",
+      "blurb": "Kannada kingdom of Ballala II, ruling southern Karnataka from Dwarasamudra after victories over the Yadavas in the 1190s CE. Famed for its ornate star-plan temples at Belur and Halebidu."
+    },
+    {
+      "name": "Kakatiya Dynasty",
+      "family": "indic",
+      "capital": "Orugallu (Warangal)",
+      "blurb": "Telugu dynasty ruling from Orugallu, fully sovereign after the Chalukya collapse. Ganapati Deva, enthroned around 1199 CE, soon extended Kakatiya power over coastal Andhra."
+    },
+    {
+      "name": "Kingdom of Polonnaruwa",
+      "family": "indic",
+      "capital": "Polonnaruwa",
+      "blurb": "Sinhala kingdom of Sri Lanka, heir to Parakramabahu I's island-wide state. After Nissanka Malla died in 1196 CE, rapid successions and Kalinga-line intrigue weakened the throne ahead of Magha's 1215 invasion."
+    },
+    {
+      "name": "Lohara Kingdom of Kashmir",
+      "family": "indic",
+      "capital": "Srinagar",
+      "blurb": "Hindu dynasty of Kashmir descended from the lords of Lohara fort, chronicled in the Rajatarangini. Around 1200 CE Jagadeva ruled a valley kingdom weakened by feuding Damara barons yet still independent."
+    },
+    {
+      "name": "Maryul",
+      "family": "tibetan",
+      "capital": "Shey",
+      "blurb": "West Tibetan kingdom of Ladakh founded by Lhachen Palgyigon in the 10th century CE, ruling the upper Indus from Shey. A Buddhist dynasty tied to the Guge courts of Ngari."
+    },
+    {
+      "name": "Khasa Malla Kingdom",
+      "family": "indic",
+      "capital": "Sinja",
+      "blurb": "Khas kingdom of the Karnali basin in western Nepal, ruled from Sinja and Dullu. Its kings patronized both Shaiva shrines and Tibetan Buddhism, and in the 1200s CE raided into Kumaon and Tibet."
+    },
+    {
+      "name": "Karnats of Mithila",
+      "family": "indic",
+      "capital": "Simraungadh",
+      "blurb": "Karnata dynasty of Mithila founded by Nanyadeva in 1097 CE, ruling Tirhut and the eastern Terai from Simraungadh. It outlasted the Ghurid conquests, falling to Delhi only in 1324 CE."
+    },
+    {
+      "name": "Soomra Dynasty",
+      "family": "islamic",
+      "capital": "Thari",
+      "blurb": "Local Sindhi dynasty, likely Ismaili Muslim, ruling lower Sindh from Thari since the early 11th century CE. It weathered Ghurid claims of suzerainty and held the Indus delta into the 14th century."
+    },
+    {
+      "name": "Kingdom of Manipur",
+      "family": "seasia",
+      "capital": "Kangla (Imphal)",
+      "blurb": "Meitei kingdom of the Imphal valley under the Ningthouja dynasty. King Loiyumba's early 12th century CE code had organized the state; the hill tribes around the valley stayed outside its writ."
+    },
+    {
+      "name": "Venad",
+      "family": "indic",
+      "capital": "Kollam",
+      "blurb": "Post-Chera kingdom of far southern Kerala ruled from the port of Kollam. After the Chera collapse around 1124 CE the Malabar coast split among Venad, Kolathunad, and other rival chiefdoms."
+    },
+    {
+      "name": "Kalachuris of Ratnapura",
+      "family": "indic",
+      "capital": "Ratnapura",
+      "blurb": "Kalachuri branch ruling Dakshina Kosala, modern Chhattisgarh, from Ratnapura since the 11th century CE. A regional Hindu kingdom of the upper Mahanadi rice plains."
+    }
+  ]
+}

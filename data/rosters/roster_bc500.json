@@ -1,0 +1,140 @@
+{
+"era_title": "The Axial Age",
+"era_narrative": "Darius I rules the largest empire the world has yet seen, its satrapies running from Egypt and the Aegean to Gandhara on the Indus. On its flanks, Kush prospers as its weight shifts south to Meroe, and Saba grows rich on the incense roads of Arabia. In the Ganges basin the mahajanapadas contend, with Magadha under Bimbisara beginning its rise in the age of the Buddha and Mahavira. In China the Zhou king reigns in name alone while the great states of the late Spring and Autumn period maneuver around him; Confucius is teaching in Lu. Steppe herders and Austronesian seafarers hold the spaces between and beyond the kingdoms.",
+"polities": [
+{
+"name": "Achaemenid Empire",
+"family": "iranic",
+"capital": "Susa",
+"blurb": "Under Darius I, the largest empire yet seen, ruling from Egypt and the Aegean to the Indus through satraps, the Royal Road, and imperial coinage. Persepolis is "
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Millet and sorghum farming communities at the map's far western edge, part of the broad West African agricultural world, organized by kin and village rather tha"
+},
+{
+"name": "Proto-Altaic pastoralists",
+"family": "stateless",
+"blurb": "Mobile herding peoples of the eastern steppe and Mongolia. No confederation yet unites them; the great nomad empires such as the Xiongnu lie centuries ahead."
+},
+{
+"name": "Hindu kingdoms",
+"family": "indic",
+"blurb": "The janapadas and chiefdoms of the Deccan and outer South Asia beyond the sixteen great mahajanapadas, late Vedic societies expanding with iron tools and rice a"
+},
+{
+"name": "Zhou states",
+"family": "sinic",
+"capital": "Luoyi (Luoyang)",
+"blurb": "Eastern Zhou China in the late Spring and Autumn period. The king at Luoyi is a figurehead while great states like Jin, Qi, and Chu contend for hegemony; Confuc"
+},
+{
+"name": "Austronesians",
+"family": "stateless",
+"blurb": "Austronesian-speaking farmers, fishers, and seafarers of maritime Southeast Asia, linked by voyaging and exchange networks rather than by kings or courts."
+},
+{
+"name": "Khoisan peoples",
+"family": "african",
+"blurb": "Khoisan hunter-gatherers and herders, among the oldest population lineages in Africa, occupying the drylands of eastern and southern Africa ahead of the Bantu e"
+},
+{
+"name": "Iron Age megalith cultures",
+"family": "stateless",
+"blurb": "Megalith-building Iron Age communities of peninsular India, known from stone burial monuments and iron grave goods rather than from cities or kings."
+},
+{
+"name": "Saharan pastoral nomads",
+"family": "stateless",
+"blurb": "Cattle, sheep, and goat herders of the eastern Sahara and its oases, moving between desert pastures beyond Egyptian or Kushite control. The camel has not yet tr"
+},
+{
+"name": "Ethiopian highland farmers",
+"family": "stateless",
+"blurb": "Plough farmers of the Ethiopian highlands growing teff and barley. South Arabian contact shaped the kingdom of D'mt, now fading in these hills; Aksum lies centu"
+},
+{
+"name": "Magadha",
+"family": "indic",
+"capital": "Rajagriha",
+"blurb": "Rising mahajanapada of the lower Ganges under Bimbisara of the Haryanka line, annexing Anga and patronizing the Buddha. It will grow into the core of the Maurya"
+},
+{
+"name": "Meroe (Kush)",
+"family": "nile",
+"capital": "Meroe",
+"blurb": "The Kingdom of Kush, heir to the Nubian pharaohs of Egypt's 25th Dynasty. Its center of gravity is shifting south from Napata to Meroe, a hub of iron working an"
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomadic herders of the Eastern Desert between the Nile and the Red Sea, trading and raiding along the desert flank of Kush."
+},
+{
+"name": "Saba",
+"family": "neareast",
+"capital": "Marib",
+"blurb": "The dominant South Arabian kingdom, grown rich on frankincense and myrrh caravans. Its capital Marib commands a great irrigation dam watering the desert's edge."
+},
+{
+"name": "Kuru",
+"family": "indic",
+"capital": "Indraprastha",
+"blurb": "Once the heartland where the Vedas were compiled and the setting of the Mahabharata tradition, by 500 BCE a minor mahajanapada on the upper Ganges plain."
+},
+{
+"name": "Panchala",
+"family": "indic",
+"capital": "Ahichchhatra",
+"blurb": "Mahajanapada of the Ganga-Yamuna doab, twinned north and south around Ahichchhatra and Kampilya. With Kuru, an old center of late Vedic ritual and Brahmanical l"
+},
+{
+"name": "Simhala",
+"family": "indic",
+"blurb": "Early Sinhala settlement of Sri Lanka, a generation or two after the migration remembered in the Vijaya legend. The Anuradhapura kingdom takes shape in the foll"
+},
+{
+"name": "Avanti",
+"family": "indic",
+"capital": "Ujjayini",
+"blurb": "One of the four great powers among the mahajanapadas, ruled from Ujjayini by the Pradyota dynasty. It controls routes from the Ganges plain to the western ports"
+},
+{
+"name": "Surasena",
+"family": "indic",
+"capital": "Mathura",
+"blurb": "Mahajanapada on the Yamuna centered on Mathura, a crossroads of northern trade routes and later a great center of Krishna devotion and sculpture."
+},
+{
+"name": "Gandhara",
+"family": "indic",
+"capital": "Takshashila (Taxila)",
+"blurb": "Mahajanapada of the Peshawar valley and upper Indus, home to Takshashila, South Asia's famed seat of learning. It pays tribute to the Achaemenids as the satrapy"
+},
+{
+"name": "Kosala",
+"family": "indic",
+"capital": "Shravasti",
+"blurb": "Major mahajanapada of the middle Ganges holding Ayodhya and Shravasti, overlord of the Shakya clan into which the Buddha was born. Its rivalry with Magadha will"
+},
+{
+"name": "Kasi",
+"family": "indic",
+"capital": "Varanasi",
+"blurb": "Mahajanapada centered on Varanasi, famed for its cloth and wealth. Long contested by its neighbors, by 500 BCE it has largely fallen under Kosalan control."
+},
+{
+"name": "Malla",
+"family": "indic",
+"capital": "Kusinara and Pava",
+"blurb": "Republican confederacy (gana-sangha) of the eastern Gangetic plain with twin capitals at Kusinara and Pava. The Buddha will die in Malla territory at Kusinara."
+},
+{
+"name": "Vatsa",
+"family": "indic",
+"capital": "Kaushambi",
+"blurb": "Mahajanapada at the Ganges-Yamuna confluence ruled from Kaushambi by King Udayana, a contemporary of the Buddha and a stock figure of later Sanskrit romance."
+}
+]
+}

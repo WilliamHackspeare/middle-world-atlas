@@ -1,0 +1,49 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Minor states", "conf": "low"},
+    {"gid": 104, "owner": "Zhangzhung Kingdom", "conf": "low"},
+    {"gid": 106, "owner": "STATELESS", "conf": "high"},
+    {"gid": 114, "owner": "Xiongnu", "conf": "high"},
+    {"gid": 101, "owner": "Han Empire", "conf": "high"},
+    {"gid": 111, "owner": "Yuezhi", "conf": "high"},
+    {"gid": 95, "owner": "Dian Kingdom", "conf": "low"},
+    {"gid": 93, "owner": "Nanyue", "conf": "high"},
+    {"gid": 108, "owner": "Han Empire", "conf": "high"},
+    {"gid": 98, "owner": "Han Empire", "conf": "high"},
+    {"gid": 100, "owner": "Han Empire", "conf": "high"},
+    {"gid": 96, "owner": "Yelang", "conf": "low"},
+    {"gid": 103, "owner": "Han Empire", "conf": "high"},
+    {"gid": 109, "owner": "Han Empire", "conf": "high"},
+    {"gid": 116, "owner": "Nanyue", "conf": "high"},
+    {"gid": 112, "owner": "Han Empire", "conf": "high"},
+    {"gid": 97, "owner": "Han Empire", "conf": "high"},
+    {"gid": 99, "owner": "Han Empire", "conf": "high"},
+    {"gid": 107, "owner": "Xiongnu", "conf": "low"},
+    {"gid": 102, "owner": "Han Empire", "conf": "high"},
+    {"gid": 92, "owner": "Tai peoples", "conf": "low"},
+    {"gid": 105, "owner": "Han Empire", "conf": "high"},
+    {"gid": 110, "owner": "Han Empire", "conf": "high"},
+    {"gid": 94, "owner": "Minyue", "conf": "high"},
+    {"gid": 115, "owner": "Nanyue", "conf": "high"},
+    {"gid": 400, "owner": "Xiongnu", "conf": "high"},
+    {"gid": 395, "owner": "Xiongnu", "conf": "high"},
+    {"gid": 397, "owner": "Xiongnu", "conf": "high"},
+    {"gid": 398, "owner": "Xiongnu", "conf": "high"},
+    {"gid": 399, "owner": "Xiongnu", "conf": "high"},
+    {"gid": 401, "owner": "Xiongnu", "conf": "high"},
+    {"gid": 396, "owner": "Xiongnu", "conf": "high"},
+    {"gid": 394, "owner": "Xiongnu", "conf": "high"}
+  ],
+  "new_polities": [
+    {
+      "name": "Dian Kingdom",
+      "family": "seasia",
+      "blurb": "Bronze-working kingdom around Lake Dian in central Yunnan, known from the Shiji and the rich Shizhaishan tombs. Tradition credits its founding to the Chu general Zhuang Qiao; annexed by Han in 109 BCE."
+    },
+    {
+      "name": "Yelang",
+      "family": "seasia",
+      "blurb": "Largest of the southwestern chiefdoms described in the Shiji, based in the Guizhou uplands. Proverbial for its king asking whether Han was bigger than Yelang; absorbed by Han in the late 2nd century BCE."
+    }
+  ]
+}

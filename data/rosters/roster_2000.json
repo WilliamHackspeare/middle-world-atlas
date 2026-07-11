@@ -1,0 +1,323 @@
+{
+"era_title": "Nation-States at the Millennium",
+"era_narrative": "By 2000 the entire frame is carved into sovereign nation-states. In the west, Egypt, the Arab Gulf monarchies, and Syria flank a Jewish Israel as the second intifada erupts; Turkey and the Christian Caucasus meet an Islamic Iran and Taliban-held Afghanistan. Across Central Asia, five consolidated post-Soviet republics run from Kazakhstan to Tajikistan. Saddam's sanctioned Iraq, Bashir's Sudan, and a collapsed Somalia mark crisis zones, while Ethiopia and Eritrea end their border war. Eastward rise a fast-growing China, an IT-booming India, post-Suharto Indonesia, and the mainland states of Burma, Thailand, and Vietnam. Hong Kong, returned to China in 1997, closes the arc.",
+"polities": [
+{
+"name": "China",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "The People's Republic of China, the world's most populous state, entering rapid economic ascent under Jiang Zemin. Reform and export growth accelerate its retur"
+},
+{
+"name": "India",
+"family": "indic",
+"capital": "New Delhi",
+"blurb": "The Republic of India, the world's largest democracy, riding a software and IT-services boom. Vajpayee's NDA government leads a nuclear-armed state of over a bi"
+},
+{
+"name": "Saudi Arabia",
+"family": "islamic",
+"capital": "Riyadh",
+"blurb": "The Kingdom of Saudi Arabia, absolute monarchy of the Al Saud, custodian of Mecca and Medina and the world's largest oil exporter. A Wahhabi religious establish"
+},
+{
+"name": "Iran",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "The Islamic Republic of Iran under Supreme Leader Khamenei, with reformist president Khatami pushing a cautious opening. Heir to millennia of Persian statehood."
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"capital": "Addis Ababa",
+"blurb": "The Federal Democratic Republic of Ethiopia under Meles Zenawi, an ancient Christian highland civilization, locked in a bloody border war with Eritrea that ends"
+},
+{
+"name": "Kazakhstan",
+"family": "steppe",
+"capital": "Astana",
+"blurb": "The Republic of Kazakhstan under Nazarbayev, the largest Central Asian state, consolidating after the Soviet collapse. The capital moved from Almaty to Astana i"
+},
+{
+"name": "Pakistan",
+"family": "islamic",
+"capital": "Islamabad",
+"blurb": "The Islamic Republic of Pakistan, nuclear-armed since 1998, under General Musharraf following his 1999 coup. A front-line state bordering Taliban Afghanistan."
+},
+{
+"name": "Indonesia",
+"family": "islamic",
+"capital": "Jakarta",
+"blurb": "The Republic of Indonesia, the world's most populous Muslim-majority nation, in turbulent post-Suharto democratization. East Timor voted for independence in 199"
+},
+{
+"name": "Sudan",
+"family": "islamic",
+"capital": "Khartoum",
+"blurb": "The Republic of the Sudan under Omar al-Bashir's Islamist government, Africa's largest country by area, mired in a north-south civil war. Oil exports began in 1"
+},
+{
+"name": "Mongolia",
+"family": "steppe",
+"capital": "Ulaanbaatar",
+"blurb": "Mongolia, a democratic republic since 1990, the sparsely peopled successor to the Mongol heartland between Russia and China. Herding and mining anchor the econo"
+},
+{
+"name": "Afghanistan",
+"family": "iranic",
+"capital": "Kabul",
+"blurb": "Afghanistan under Taliban rule, an Islamic emirate holding most of the country while the Northern Alliance clings to the northeast. Persianate and Pashtun, it h"
+},
+{
+"name": "Turkey",
+"family": "islamic",
+"capital": "Ankara",
+"blurb": "The Republic of Turkey, a secular Muslim-majority state straddling Europe and Asia, NATO member and EU candidate. Heir to the Ottoman Empire, seeking Western in"
+},
+{
+"name": "Burma (Myanmar)",
+"family": "seasia",
+"capital": "Yangon",
+"blurb": "Burma, renamed Myanmar, under the military junta (SPDC), with Aung San Suu Kyi's opposition suppressed. Isolated and sanctioned; the capital remains at Yangon i"
+},
+{
+"name": "Somalia",
+"family": "african",
+"capital": "Mogadishu (nominal)",
+"blurb": "Somalia, a collapsed state divided among clan factions and the breakaway regions of Somaliland and Puntland. A transitional government formed in 2000 holds litt"
+},
+{
+"name": "Tanzania",
+"family": "african",
+"capital": "Dodoma",
+"blurb": "The United Republic of Tanzania, a stable multiparty state on the Swahili coast and Great Lakes, uniting mainland Tanganyika and Zanzibar. Dodoma is the officia"
+},
+{
+"name": "Turkmenistan",
+"family": "steppe",
+"capital": "Ashgabat",
+"blurb": "Turkmenistan under Saparmurat Niyazov's cult-of-personality dictatorship, a gas-rich desert republic pursuing formal neutrality. Turkic and post-Soviet."
+},
+{
+"name": "Uzbekistan",
+"family": "steppe",
+"capital": "Tashkent",
+"blurb": "The Republic of Uzbekistan under Islam Karimov, the most populous Central Asian state, ruling the old Silk Road cities of Samarkand and Bukhara. Authoritarian a"
+},
+{
+"name": "Kenya",
+"family": "african",
+"capital": "Nairobi",
+"blurb": "The Republic of Kenya under Daniel arap Moi, an East African commercial hub on the Indian Ocean. Multiparty since the early 1990s, with Nairobi a regional busin"
+},
+{
+"name": "Iraq",
+"family": "islamic",
+"capital": "Baghdad",
+"blurb": "The Republic of Iraq under Saddam Hussein, crushed by UN sanctions after the 1991 Gulf War and hemmed in by no-fly zones. The oil-for-food program sustains a ba"
+},
+{
+"name": "Thailand",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "The Kingdom of Thailand, a constitutional monarchy recovering from the 1997 Asian financial crisis it triggered. Southeast Asia's never-colonized Buddhist state"
+},
+{
+"name": "Yemen",
+"family": "islamic",
+"capital": "Sanaa",
+"blurb": "The Republic of Yemen, unified in 1990, among the poorest Arab states, on the peninsula's south. The USS Cole was bombed in Aden harbor in October 2000."
+},
+{
+"name": "Russia",
+"family": "colonial",
+"capital": "Moscow",
+"blurb": "The Russian Federation, successor to the USSR, with Vladimir Putin taking power in 2000. Only its Caucasus and Caspian fringe lies in frame; the second Chechen "
+},
+{
+"name": "Vietnam",
+"family": "seasia",
+"capital": "Hanoi",
+"blurb": "The Socialist Republic of Vietnam, a one-party communist state opening its economy through Doi Moi reforms. Reunified since 1975, normalizing ties with the Unit"
+},
+{
+"name": "Oman",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "The Sultanate of Oman under Qaboos bin Said, an Ibadi Muslim monarchy commanding the Strait of Hormuz. Heir to a former Indian Ocean maritime empire."
+},
+{
+"name": "Egypt",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "The Arab Republic of Egypt under Hosni Mubarak, the Arab world's most populous state and cultural heart. It controls the Suez Canal linking the Mediterranean an"
+},
+{
+"name": "Malaysia",
+"family": "islamic",
+"capital": "Kuala Lumpur",
+"blurb": "Malaysia under Mahathir Mohamad, a multiethnic Muslim-majority federation and rising manufacturing economy. The Petronas Towers, then the world's tallest, opene"
+},
+{
+"name": "Kyrgyzstan",
+"family": "steppe",
+"capital": "Bishkek",
+"blurb": "The Kyrgyz Republic under Askar Akayev, a mountainous, formerly nomadic Central Asian state. Post-Soviet and Turkic, poorer than its resource-rich neighbors."
+},
+{
+"name": "Laos",
+"family": "seasia",
+"capital": "Vientiane",
+"blurb": "The Lao People's Democratic Republic, a landlocked one-party communist state, among Southeast Asia's poorest. Buddhist and largely rural along the Mekong."
+},
+{
+"name": "Syria",
+"family": "islamic",
+"capital": "Damascus",
+"blurb": "The Syrian Arab Republic; Hafez al-Assad dies in 2000 and his son Bashar succeeds him. A Baathist state dominating Lebanon and confronting Israel."
+},
+{
+"name": "Tajikistan",
+"family": "iranic",
+"capital": "Dushanbe",
+"blurb": "The Republic of Tajikistan, Persian-speaking and mountainous, emerging from a 1992 to 1997 civil war. The poorest post-Soviet state, culturally tied to the Iran"
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"capital": "Phnom Penh",
+"blurb": "The Kingdom of Cambodia under Hun Sen, rebuilding after the Khmer Rouge genocide and years of war. Heir to the medieval Khmer Empire of Angkor."
+},
+{
+"name": "Nepal",
+"family": "indic",
+"capital": "Kathmandu",
+"blurb": "The Kingdom of Nepal, the world's only Hindu monarchy under the Shah dynasty, facing a growing Maoist insurgency. Home to Everest and the Himalaya's southern sl"
+},
+{
+"name": "Bangladesh",
+"family": "islamic",
+"capital": "Dhaka",
+"blurb": "The People's Republic of Bangladesh, a densely populated Muslim-majority delta nation under Sheikh Hasina. Low-lying and flood-prone, with a fast-growing garmen"
+},
+{
+"name": "Uganda",
+"family": "african",
+"capital": "Kampala",
+"blurb": "The Republic of Uganda under Yoweri Museveni, a Great Lakes state recovering from the Amin and Obote years and drawn into the Second Congo War."
+},
+{
+"name": "Eritrea",
+"family": "african",
+"capital": "Asmara",
+"blurb": "The State of Eritrea, independent from Ethiopia since 1993, on the Red Sea coast. A devastating border war with Ethiopia ends in 2000 under Isaias Afwerki's rul"
+},
+{
+"name": "Azerbaijan",
+"family": "islamic",
+"capital": "Baku",
+"blurb": "The Republic of Azerbaijan under Heydar Aliyev, a Turkic, Shia-majority Caspian state. Oil-rich Baku booms while Nagorno-Karabakh stays disputed with Armenia."
+},
+{
+"name": "United Arab Emirates",
+"family": "islamic",
+"capital": "Abu Dhabi",
+"blurb": "The United Arab Emirates, a federation of seven Gulf sheikhdoms led by Abu Dhabi under Sheikh Zayed. Oil wealth funds Dubai's rise as a global trade and finance"
+},
+{
+"name": "Jordan",
+"family": "islamic",
+"capital": "Amman",
+"blurb": "The Hashemite Kingdom of Jordan under King Abdullah II, who succeeded his father Hussein in 1999. A resource-poor, stable monarchy at peace with Israel."
+},
+{
+"name": "Georgia",
+"family": "hellenistic",
+"capital": "Tbilisi",
+"blurb": "Georgia under Eduard Shevardnadze, an ancient Orthodox Christian nation in the Caucasus. Post-Soviet and unstable, with the breakaway regions of Abkhazia and So"
+},
+{
+"name": "Sri Lanka",
+"family": "indic",
+"capital": "Colombo",
+"blurb": "The Democratic Socialist Republic of Sri Lanka, a Buddhist-majority island convulsed by civil war between the government and the Tamil Tiger separatists."
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Thimphu",
+"blurb": "The Kingdom of Bhutan, a Himalayan Buddhist monarchy under the Wangchuck dynasty pursuing Gross National Happiness. Isolationist, culturally Tibetan, and closed"
+},
+{
+"name": "Armenia",
+"family": "hellenistic",
+"capital": "Yerevan",
+"blurb": "The Republic of Armenia, the first nation to adopt Christianity as its state religion, landlocked in the Caucasus. Blockaded by Turkey and Azerbaijan over Nagor"
+},
+{
+"name": "Israel",
+"family": "neareast",
+"capital": "Jerusalem",
+"blurb": "The State of Israel, a Jewish nation-state on the ancient Levantine coast, heir to biblical Israel and Judah. The second intifada erupts in late 2000 as peace t"
+},
+{
+"name": "Ukraine",
+"family": "colonial",
+"capital": "Kyiv",
+"blurb": "Ukraine, independent since the 1991 Soviet collapse, under President Kuchma. Only its southern steppe and Crimea reach the frame; long within the Russian and So"
+},
+{
+"name": "Djibouti",
+"family": "african",
+"capital": "Djibouti City",
+"blurb": "The Republic of Djibouti, a tiny Muslim, Afar and Somali state guarding the Bab-el-Mandeb strait. Its port and French garrison give it strategic weight on the H"
+},
+{
+"name": "Kuwait",
+"family": "islamic",
+"capital": "Kuwait City",
+"blurb": "The State of Kuwait, an oil-rich Gulf emirate under the Al Sabah, rebuilt after Iraq's 1990 invasion and the 1991 liberation. A close US ally on Iraq's border."
+},
+{
+"name": "Lebanon",
+"family": "islamic",
+"capital": "Beirut",
+"blurb": "The Lebanese Republic, a religiously mixed Arab state recovering from civil war, under Syrian tutelage. Israel withdrew from its southern occupation zone in 200"
+},
+{
+"name": "Qatar",
+"family": "islamic",
+"capital": "Doha",
+"blurb": "The State of Qatar under Emir Hamad bin Khalifa, a gas-rich Gulf peninsula. Al Jazeera, launched from Doha in 1996, is reshaping Arab media."
+},
+{
+"name": "Cyprus",
+"family": "hellenistic",
+"capital": "Nicosia",
+"blurb": "The Republic of Cyprus, a Greek-majority Mediterranean island and EU candidate, divided since Turkey's 1974 invasion. It controls the Greek-Cypriot south."
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Bandar Seri Begawan",
+"blurb": "The Sultanate of Brunei on Borneo, a tiny, oil-rich Islamic absolute monarchy under Sultan Hassanal Bolkiah, one of the world's wealthiest rulers."
+},
+{
+"name": "Northern Cyprus (TRNC)",
+"family": "islamic",
+"capital": "North Nicosia",
+"blurb": "The Turkish Republic of Northern Cyprus, declared in 1983 and recognized only by Turkey, holds the island's north with Turkish troops. Turkish-speaking and Musl"
+},
+{
+"name": "Zambia",
+"family": "african",
+"capital": "Lusaka",
+"blurb": "The Republic of Zambia under Frederick Chiluba, a landlocked, copper-dependent southern African state. Only its far northern tip reaches the map frame."
+},
+{
+"name": "Hong Kong",
+"family": "sinic",
+"blurb": "Hong Kong, a Special Administrative Region of China since the 1997 handover from Britain, run under 'one country, two systems' with its own currency, courts, an"
+}
+]
+}

@@ -1,0 +1,353 @@
+{
+"era_title": "Crusaders, Seljuks, and Song Splendor",
+"era_narrative": "In 1100 the First Crusade has just stormed Jerusalem, seized from a Fatimid Egypt run by its viziers, while the Great Seljuk realm dissolves into succession wars after Malik-Shah's death in 1092. Byzantium rebuilds under Alexios Komnenos, and Christian Nubia and the Swahili ports anchor the Nile and ocean trades of Africa. Kara-Khanids and a reduced Ghaznavid state share the Persianate east, with Cumans and pre-Chinggis Mongols on the steppe. India belongs to regional dynasts: Chalukya, Chola, Pala, and Rajput houses. Song China under its new emperor Huizong is the world's richest economy, hemmed by Liao and Xixia, while Angkor, Dai Viet, Pagan, and Kediri order Southeast Asia.",
+"polities": [
+{
+"name": "Song Empire",
+"family": "sinic",
+"capital": "Kaifeng",
+"blurb": "Northern Song China, the world's richest and most inventive economy, with paper money, printing, and vast cities. Emperor Huizong took the throne in 1100, with "
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"blurb": "The plateau in its era of fragmentation, with no central empire since 842 CE. Valley lords and the western kingdom of Guge ruled locally while monastic orders d"
+},
+{
+"name": "Seljuk Empire",
+"family": "islamic",
+"capital": "Isfahan",
+"blurb": "Great Seljuk sultanate, the Turco-Persian superpower of Southwest Asia. After Malik-Shah died in 1092 its princes fell into succession wars, disunity that let t"
+},
+{
+"name": "Kara-Khanid Khanate",
+"family": "islamic",
+"capital": "Samarkand and Balasagun",
+"blurb": "The first Muslim Turkic dynasty of Central Asia, ruling Transoxiana and the Tarim oases. Split into western and eastern khanates, the western branch a Seljuk va"
+},
+{
+"name": "Cuman-Kipchak Confederation",
+"family": "steppe",
+"blurb": "Loose Turkic nomad confederation ranging the steppe from the Black Sea toward the Irtysh, raiding Rus and Byzantium and taxing caravan routes. No capital, no si"
+},
+{
+"name": "Ghaznavid Sultanate",
+"family": "islamic",
+"capital": "Ghazni",
+"blurb": "Turkic sultanate ruling from Ghazni over eastern Afghanistan, Baluchistan, and Punjab, having lost Khurasan to the Seljuks in 1040. Under Mas'ud III, still weal"
+},
+{
+"name": "Sudanic and Horn farming peoples",
+"family": "stateless",
+"blurb": "The dataset labels this belt 'West African cereal farmers'; its in-frame portion covers the upper Nile and Horn interior. Sorghum and millet villagers, with pos"
+},
+{
+"name": "Bantu peoples",
+"family": "african",
+"blurb": "Bantu-speaking farming and ironworking communities across the East African interior, organized at village and chiefdom scale and feeding ivory and iron into coa"
+},
+{
+"name": "Xixia (Western Xia)",
+"family": "sinic",
+"capital": "Xingqing (Yinchuan)",
+"blurb": "Tangut-ruled Western Xia controlling the Gansu corridor and Ordos, with its own script and a Buddhist court. It fought recurring border wars with Song while bal"
+},
+{
+"name": "Tai chiefdoms (later Sukhothai)",
+"family": "seasia",
+"blurb": "The dataset projects Sukhothai back onto 1100, but that kingdom rose only in the 1200s. At this date the region was a mosaic of Tai muang chiefdoms under Khmer "
+},
+{
+"name": "Oghuz",
+"family": "steppe",
+"blurb": "Oghuz Turkic nomads on the steppes east of the Caspian and around the Aral, kin of the Seljuk clans that marched into Iran, now pressed by expanding Kipchak pow"
+},
+{
+"name": "Western Chalukyas",
+"family": "indic",
+"capital": "Kalyani",
+"blurb": "Deccan empire at its height under Vikramaditya VI, ruling from Kalyani, sparring with the Cholas, and patronizing Kannada and Sanskrit letters."
+},
+{
+"name": "Fatimid Caliphate",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Ismaili Shia caliphate ruling Egypt from Cairo, with real power held by the vizier al-Afdal. It lost Jerusalem to the First Crusade in 1099 and now faces the Cr"
+},
+{
+"name": "Byzantine Empire",
+"family": "hellenistic",
+"capital": "Constantinople",
+"blurb": "Under Alexios I Komnenos the empire rebuilt after the disaster at Manzikert, using the First Crusade it had helped call forth to recover Nicaea and the western "
+},
+{
+"name": "Mongol tribes",
+"family": "steppe",
+"blurb": "Fragmented Mongolic tribes herding north of the Gobi under loose Liao oversight, a century before Chinggis Khan united them into a world power."
+},
+{
+"name": "Khmer Empire",
+"family": "seasia",
+"capital": "Yasodharapura (Angkor)",
+"blurb": "Angkorian empire dominating the Mekong basin with vast rice hydraulics, now under the new Mahidharapura dynasty. Suryavarman II, builder of Angkor Wat, would ta"
+},
+{
+"name": "Hindu kingdoms of the Northwest",
+"family": "indic",
+"blurb": "Hindu kingdoms of the northwest between Ghaznavid Punjab and the Ganges plain: the Tomaras of Delhi and Himalayan hill rajas of Kangra, Chamba, and Jammu."
+},
+{
+"name": "Srivijaya Empire",
+"family": "austronesian",
+"capital": "Jambi",
+"blurb": "Malay maritime empire taxing the straits of Malacca and Sunda. Diminished since the Chola raid of 1025, its center shifted from Palembang toward Jambi, yet it r"
+},
+{
+"name": "Makuria",
+"family": "nile",
+"capital": "Dongola",
+"blurb": "Christian Nubian kingdom on the middle Nile ruling from Dongola, holding a negotiated peace, the baqt, with Islamic Egypt for centuries."
+},
+{
+"name": "Dali Kingdom",
+"family": "sinic",
+"capital": "Dali",
+"blurb": "The Duan family's Buddhist Dali Kingdom in Yunnan, successor to Nanzhao (the dataset keeps the older name). Restored in 1096 after a usurpation, it sold horses "
+},
+{
+"name": "Minor Hindu and Buddhist states",
+"family": "austronesian",
+"blurb": "Small Hindu and Buddhist port polities of the Malay peninsula and Borneo, trading gold, camphor, and forest goods within Srivijayan and Javanese networks."
+},
+{
+"name": "Soomra Emirate",
+"family": "islamic",
+"blurb": "Local Muslim dynasty ruling Sindh from the lower Indus, of Sindhi origin claiming Rajput descent, with Ismaili leanings and nominal ties to Fatimid Cairo."
+},
+{
+"name": "Pala Empire",
+"family": "indic",
+"blurb": "Buddhist Pala dynasty of Bihar and Bengal under Ramapala, who had just recovered rebel Varendra. Patron of Nalanda and Vikramashila, in its last strong reign."
+},
+{
+"name": "Chola Empire",
+"family": "indic",
+"capital": "Gangaikonda Cholapuram",
+"blurb": "Tamil imperial power under Kulottunga I, still dominant in the south with envoys to Song China, though overseas holdings and Deccan ambitions were being trimmed"
+},
+{
+"name": "Swahili city-states",
+"family": "islamic",
+"blurb": "Muslim trading towns of the Swahili coast, Kilwa, Zanzibar, and Mogadishu among them, shipping gold, ivory, and iron into Indian Ocean commerce."
+},
+{
+"name": "Gahadavalas of Kannauj",
+"family": "indic",
+"capital": "Kannauj",
+"blurb": "The dataset keeps the Pratihara label, but that empire collapsed by the mid-1000s. In 1100 the Gahadavalas ruled Kannauj and Varanasi, with Nepal's valley kings"
+},
+{
+"name": "Chaulukyas (Solankis)",
+"family": "indic",
+"capital": "Anahilavada (Patan)",
+"blurb": "Chaulukya (Solanki) dynasty of Gujarat under Jayasimha Siddharaja, grown rich on Indian Ocean trade through ports like Cambay."
+},
+{
+"name": "Liao Empire",
+"family": "sinic",
+"capital": "Shangjing",
+"blurb": "Khitan empire spanning Mongolia and Manchuria plus the Sixteen Prefectures around modern Beijing, running dual steppe and Chinese administrations and drawing an"
+},
+{
+"name": "Alodia (Alwa)",
+"family": "nile",
+"capital": "Soba",
+"blurb": "Southern Christian Nubian kingdom with its capital at Soba near the junction of the Blue and White Niles, the richer but less documented partner of Makuria."
+},
+{
+"name": "Hadhramaut",
+"family": "islamic",
+"blurb": "Valley and port communities of Hadhramaut under local rulers, exporting frankincense and seafarers into the Indian Ocean trade."
+},
+{
+"name": "Sulayhid Yemen",
+"family": "islamic",
+"capital": "Jibla",
+"blurb": "Sulayhid Yemen under Queen Arwa, an Ismaili state ruling from Jibla and aligned with Fatimid Cairo. One of the medieval Islamic world's rare reigning queens."
+},
+{
+"name": "Senas",
+"family": "indic",
+"blurb": "Sena dynasty consolidating in Bengal under Vijaya Sena. This eastern tract also covers lands of the Varmans of Vikramapura, whom the Senas would displace along "
+},
+{
+"name": "Paramaras",
+"family": "indic",
+"capital": "Dhara",
+"blurb": "Paramara dynasty of Malwa ruling from Dhara, diminished since the polymath-king Bhoja but still a center of Sanskrit learning."
+},
+{
+"name": "Chandellas",
+"family": "indic",
+"capital": "Mahoba",
+"blurb": "Chandela dynasty of Bundelkhand, builders of the Khajuraho temples, holding strongholds like Kalinjar between the Ganges plain and the Deccan."
+},
+{
+"name": "Kediri (East Java)",
+"family": "austronesian",
+"capital": "Daha (Kediri)",
+"blurb": "Javanese kingdom of Kediri, heir to Airlangga's divided realm, rich in rice and tied into the spice trade, with Old Javanese kakawin court poetry flourishing."
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Thang Long (Hanoi)",
+"blurb": "Ly-dynasty Vietnam ruling from Thang Long under Ly Nhan Tong. It fought Song China to a standstill in the 1070s and pressed south against Champa."
+},
+{
+"name": "Armenia",
+"family": "hellenistic",
+"blurb": "Armenian plateau after the Bagratid kingdom's fall in 1045: Seljuk and Turkmen lords overran the highlands, while Byzantium, the nominal suzerain recorded here,"
+},
+{
+"name": "Chauhans (Chahamanas)",
+"family": "indic",
+"capital": "Shakambhari",
+"blurb": "Chahamana (Chauhan) Rajput dynasty of Shakambhari in Rajasthan, ancestors of Prithviraj Chauhan, holding the frontier facing Ghaznavid raids."
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Vijaya",
+"blurb": "Hindu Cham kingdom on the central Vietnamese coast ruling from Vijaya, trading sandalwood and slaves, squeezed between Dai Viet and the Khmer."
+},
+{
+"name": "Pagan Kingdom",
+"family": "seasia",
+"capital": "Bagan",
+"blurb": "The dataset labels this Pyu, but those city-states had faded centuries earlier. In 1100 the Burman kingdom of Pagan under Kyanzittha ruled the Irrawaddy amid a "
+},
+{
+"name": "Kalachuris",
+"family": "indic",
+"capital": "Tripuri",
+"blurb": "Kalachuri dynasty of Tripuri on the Narmada under Yashahkarna, past the mid-century peak it reached under king Karna."
+},
+{
+"name": "Mon country",
+"family": "seasia",
+"blurb": "Mon country of Lower Burma around Thaton and the delta, conquered by Pagan in 1057. Mon monks, script, and artisans went on to shape Pagan's Buddhist culture."
+},
+{
+"name": "Kingdom of Georgia",
+"family": "hellenistic",
+"capital": "Kutaisi",
+"blurb": "Christian Georgia under David IV the Builder, reforming army and church from Kutaisi to roll back Seljuk raiders. Tbilisi itself still belonged to a Muslim emir"
+},
+{
+"name": "Oman (Muscat)",
+"family": "islamic",
+"blurb": "Oman around Muscat, Ibadi in tradition, its ports serving dhows between the Gulf, India, and East Africa; the coast lay under the sway of the Seljuks of Kirman."
+},
+{
+"name": "Alania",
+"family": "steppe",
+"capital": "Maghas",
+"blurb": "Iranic-speaking Alans of the North Caucasus, a Christianized kingdom controlling the Darial pass and tied by marriage alliances to Georgia and Byzantium."
+},
+{
+"name": "Kievan Rus (Tmutarakan)",
+"family": "hellenistic",
+"blurb": "Southern outposts of the Rus around Tmutarakan on the Taman and Crimean shores, Orthodox and cut off from Kiev by the Cuman steppe, by 1100 passing under Byzant"
+},
+{
+"name": "Hainan",
+"family": "sinic",
+"blurb": "Hainan island, with Song prefectures on the coast while the indigenous Li peoples held the forested highlands of the interior."
+},
+{
+"name": "Shirvan",
+"family": "islamic",
+"capital": "Shamakhi",
+"blurb": "Persianized Shirvanshah dynasty at Shamakhi on the western Caspian, tributary to the Seljuks and later famed as patrons of Persian poetry."
+},
+{
+"name": "Syunik",
+"family": "hellenistic",
+"capital": "Kapan",
+"blurb": "Small Armenian kingdom of Syunik around Kapan, one of the last independent Armenian thrones after the Bagratid collapse, holding out under Seljuk pressure."
+},
+{
+"name": "Kakheti-Hereti",
+"family": "hellenistic",
+"capital": "Telavi",
+"blurb": "Eastern Georgian kingdom of Kakheti-Hereti, ruled separately from Telavi until David IV of Georgia absorbed it in 1104."
+},
+{
+"name": "Tashir-Dzoraget",
+"family": "hellenistic",
+"capital": "Lori",
+"blurb": "Armenian Kiurikian kingdom of Tashir-Dzoraget at Lori fortress, a Bagratid offshoot reduced to a mountain remnant under Seljuk pressure."
+},
+{
+"name": "Artsakh (Khachen)",
+"family": "hellenistic",
+"blurb": "Armenian mountain principality of Khachen in Artsakh, whose local Christian princes kept their rule intact through the Seljuk era."
+},
+{
+"name": "Maskut",
+"family": "islamic",
+"blurb": "Maskut, the Caspian coastal strip between Shirvan and Derbent, named for the Iranic Massagetae who settled it in antiquity. By 1100 a minor lordship in the orbi"
+},
+{
+"name": "Arran",
+"family": "islamic",
+"capital": "Ganja",
+"blurb": "Arran on the Kura plain around Ganja. Its Kurdish Shaddadid emirs gave way to direct Seljuk governors in 1075, and the region fed Seljuk campaigns into the Cauc"
+},
+{
+"name": "Cyprus",
+"family": "hellenistic",
+"capital": "Nicosia",
+"blurb": "Byzantine province and naval station, a staging point for grain and supplies to the newly founded Crusader states on the nearby Levantine coast."
+},
+{
+"name": "Leks (Lakz)",
+"family": "stateless",
+"blurb": "Lezgic highland communities (the Lakz of Arab geographers) in southern Dagestan, village confederations rather than a centralized state, partly Islamized throug"
+},
+{
+"name": "Lavo (Lopburi)",
+"family": "seasia",
+"capital": "Lopburi",
+"blurb": "Lavo kingdom at Lopburi in the Chao Phraya basin, heir to Mon Dvaravati traditions and increasingly drawn into the Khmer imperial orbit."
+},
+{
+"name": "Avars of Khunzakh",
+"family": "stateless",
+"blurb": "Avar highlanders around Khunzakh in Dagestan. The old Christian kingdom of Sarir was fading, leaving mountain communities under local lords."
+},
+{
+"name": "Durdzuks",
+"family": "stateless",
+"blurb": "Durdzuks, ancestors of the Chechens and Ingush, clan-based Vainakh highlanders of the central Caucasus with no centralized state."
+},
+{
+"name": "Goghtn",
+"family": "hellenistic",
+"blurb": "Small Armenian district of Goghtn on the Araxes near Nakhichevan, famous for its vineyards, under local princes amid Seljuk overlordship."
+},
+{
+"name": "Emirate of Tiflis",
+"family": "islamic",
+"capital": "Tbilisi",
+"blurb": "Muslim city-state at Tbilisi, ruled by emirs since the 8th century, now shrunk to the city and its environs. David IV of Georgia would take it in 1122."
+},
+{
+"name": "Emirate of Derbent",
+"family": "islamic",
+"capital": "Derbent",
+"blurb": "Fortress emirate of Bab al-Abwab at Derbent, guarding the Caspian Gates between the steppe and Islamic lands, under Seljuk influence."
+}
+]
+}

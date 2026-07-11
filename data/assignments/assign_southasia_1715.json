@@ -1,0 +1,183 @@
+{
+"assignments": [
+{"gid": 0, "owner": "Tibet", "conf": "low"},
+{"gid": 1, "owner": "Tibet", "conf": "low"},
+{"gid": 2, "owner": "Ladakh (Namgyal)", "conf": "low"},
+{"gid": 4, "owner": "Ladakh (Namgyal)", "conf": "low"},
+{"gid": 59, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 65, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 60, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 62, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 63, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 64, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 61, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 66, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 81, "owner": "Bhutan", "conf": "high"},
+{"gid": 84, "owner": "Bhutan", "conf": "high"},
+{"gid": 75, "owner": "Bhutan", "conf": "high"},
+{"gid": 76, "owner": "Bhutan", "conf": "high"},
+{"gid": 91, "owner": "Bhutan", "conf": "high"},
+{"gid": 72, "owner": "Bhutan", "conf": "high"},
+{"gid": 74, "owner": "Bhutan", "conf": "high"},
+{"gid": 78, "owner": "Bhutan", "conf": "high"},
+{"gid": 90, "owner": "Bhutan", "conf": "high"},
+{"gid": 83, "owner": "Bhutan", "conf": "high"},
+{"gid": 85, "owner": "Bhutan", "conf": "high"},
+{"gid": 87, "owner": "Bhutan", "conf": "high"},
+{"gid": 88, "owner": "Bhutan", "conf": "high"},
+{"gid": 73, "owner": "Bhutan", "conf": "high"},
+{"gid": 77, "owner": "Bhutan", "conf": "high"},
+{"gid": 80, "owner": "Bhutan", "conf": "high"},
+{"gid": 86, "owner": "Bhutan", "conf": "high"},
+{"gid": 79, "owner": "Bhutan", "conf": "high"},
+{"gid": 82, "owner": "Bhutan", "conf": "high"},
+{"gid": 89, "owner": "Bhutan", "conf": "high"},
+{"gid": 209, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 221, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 196, "owner": "Maratha Confederacy", "conf": "low"},
+{"gid": 198, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 201, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 218, "owner": "Hindu kingdoms (South India)", "conf": "low"},
+{"gid": 211, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 206, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 200, "owner": "Gond kingdoms", "conf": "low"},
+{"gid": 199, "owner": "Hindu kingdoms (South India)", "conf": "low"},
+{"gid": 210, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 207, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 213, "owner": "STATELESS", "conf": "high"},
+{"gid": 205, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 216, "owner": "Ahom Kingdom", "conf": "high"},
+{"gid": 215, "owner": "Mughal Empire", "conf": "low"},
+{"gid": 208, "owner": "Ladakh (Namgyal)", "conf": "high"},
+{"gid": 225, "owner": "Mughal Empire", "conf": "low"},
+{"gid": 219, "owner": "Garhwal and Kumaon", "conf": "high"},
+{"gid": 227, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 226, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 228, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 223, "owner": "Hindu kingdoms (Dutch-suzerain)", "conf": "low"},
+{"gid": 214, "owner": "Khasi and Jaintia states", "conf": "low"},
+{"gid": 217, "owner": "Manipur (Kangleipak)", "conf": "high"},
+{"gid": 212, "owner": "STATELESS", "conf": "high"},
+{"gid": 197, "owner": "STATELESS", "conf": "high"},
+{"gid": 203, "owner": "Sikkim", "conf": "high"},
+{"gid": 204, "owner": "Tripura (Manikya)", "conf": "high"},
+{"gid": 224, "owner": "STATELESS", "conf": "high"},
+{"gid": 222, "owner": "Portuguese India", "conf": "high"},
+{"gid": 202, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 220, "owner": "Portuguese India", "conf": "low"},
+{"gid": 195, "owner": "French India", "conf": "high"},
+{"gid": 374, "owner": "Kandy", "conf": "high"},
+{"gid": 372, "owner": "Kandy", "conf": "low"},
+{"gid": 371, "owner": "Dutch Ceylon", "conf": "high"},
+{"gid": 378, "owner": "Kandy", "conf": "high"},
+{"gid": 375, "owner": "Kandy", "conf": "low"},
+{"gid": 373, "owner": "Kandy", "conf": "high"},
+{"gid": 377, "owner": "Dutch Ceylon", "conf": "high"},
+{"gid": 376, "owner": "Kandy", "conf": "high"},
+{"gid": 379, "owner": "Dutch Ceylon", "conf": "high"},
+{"gid": 420, "owner": "Baise and Chaubise rajyas", "conf": "high"},
+{"gid": 415, "owner": "Sen kingdoms (Makwanpur and Vijayapur)", "conf": "low"},
+{"gid": 418, "owner": "Baise and Chaubise rajyas", "conf": "high"},
+{"gid": 417, "owner": "Malla kingdoms (Kathmandu Valley)", "conf": "high"},
+{"gid": 421, "owner": "Baise and Chaubise rajyas", "conf": "high"},
+{"gid": 419, "owner": "Baise and Chaubise rajyas", "conf": "high"},
+{"gid": 416, "owner": "Sen kingdoms (Makwanpur and Vijayapur)", "conf": "high"},
+{"gid": 429, "owner": "Khanate of Kalat", "conf": "low"},
+{"gid": 434, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 430, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 433, "owner": "Mughal Empire", "conf": "low"},
+{"gid": 431, "owner": "Baltistan (Maqpon)", "conf": "low"},
+{"gid": 432, "owner": "Mughal Empire", "conf": "high"},
+{"gid": 435, "owner": "Mughal Empire", "conf": "high"}
+],
+"new_polities": [
+{
+"name": "Ahom Kingdom",
+"family": "seasia",
+"capital": "Rangpur (Sivasagar)",
+"blurb": "Tai-Ahom kingdom of the Brahmaputra valley, ruled from Rangpur. It repelled repeated Mughal invasions in the 1600s CE and dominated Assam under Siva Singha in 1715 CE."
+},
+{
+"name": "Ladakh (Namgyal)",
+"family": "tibetan",
+"capital": "Leh",
+"blurb": "Buddhist Namgyal kingdom at Leh. After the Treaty of Tingmosgang in 1684 CE it stood between Tibet and Mughal Kashmir, paying tribute toward both."
+},
+{
+"name": "Sikkim",
+"family": "tibetan",
+"capital": "Rabdentse",
+"blurb": "Buddhist kingdom of the Namgyal Chogyals in the eastern Himalaya, ruled from Rabdentse, closely tied to Lhasa and pressed by Bhutan."
+},
+{
+"name": "Manipur (Kangleipak)",
+"family": "seasia",
+"capital": "Imphal",
+"blurb": "Meitei kingdom of the Imphal valley under Pamheiba (Garib Niwaz), who raided Burmese Ava and drew the court toward Hinduism."
+},
+{
+"name": "Tripura (Manikya)",
+"family": "indic",
+"capital": "Udaipur",
+"blurb": "Hindu kingdom of the Manikya dynasty in the Tripura hills, holding the uplands east of Mughal Bengal while its plains fringe fell under Mughal revenue claims."
+},
+{
+"name": "Khasi and Jaintia states",
+"family": "seasia",
+"capital": "Jaintiapur",
+"blurb": "The Jaintia kingdom of Jaintiapur and the petty Khasi syiemships of the Meghalaya plateau, upland polities between Mughal Bengal and Ahom Assam."
+},
+{
+"name": "Portuguese India",
+"family": "colonial",
+"capital": "Goa",
+"blurb": "The Estado da India's remaining enclaves, chiefly Goa, Daman, Diu, and Bassein, much reduced from its 16th-century CE peak but still ruling Goa in 1715 CE."
+},
+{
+"name": "French India",
+"family": "colonial",
+"capital": "Pondicherry",
+"blurb": "French East India Company holdings on the Coromandel coast, centered on Pondicherry, a rising rival to the English and Dutch companies."
+},
+{
+"name": "Malla kingdoms (Kathmandu Valley)",
+"family": "indic",
+"capital": "Kathmandu",
+"blurb": "The three Newar Malla city-kingdoms of Kathmandu, Patan, and Bhaktapur, wealthy rivals controlling the trans-Himalayan trade of the Nepal Valley."
+},
+{
+"name": "Baise and Chaubise rajyas",
+"family": "indic",
+"blurb": "The petty Hindu hill kingdoms of western Nepal, including Jumla, Doti, Palpa, and Gorkha, grouped into the Baise and Chaubise confederations."
+},
+{
+"name": "Sen kingdoms (Makwanpur and Vijayapur)",
+"family": "indic",
+"capital": "Makwanpur",
+"blurb": "Hindu Sen kingdoms holding the eastern Tarai and Kirat hills from Makwanpur and Vijayapur, heirs of the divided Sen line of Palpa."
+},
+{
+"name": "Gond kingdoms",
+"family": "indic",
+"blurb": "Gond and allied forest kingdoms of central India, including Deogarh, Chanda, Garha, and the Haihaiya raj of Ratanpur, nominal Mughal tributaries ruling the Satpura and Chhattisgarh uplands."
+},
+{
+"name": "Khanate of Kalat",
+"family": "iranic",
+"capital": "Kalat",
+"blurb": "Brahui-led khanate of the Ahmadzai khans at Kalat, dominating the Baloch highlands under loose Mughal and Persian suzerainty."
+},
+{
+"name": "Baltistan (Maqpon)",
+"family": "tibetan",
+"capital": "Skardu",
+"blurb": "Muslim Balti kingdom of the Maqpon dynasty at Skardu, with rival branches at Khaplu and Shigar, a loose Mughal tributary in the high Karakoram."
+},
+{
+"name": "Garhwal and Kumaon",
+"family": "indic",
+"capital": "Srinagar (Garhwal)",
+"blurb": "The Himalayan Rajput kingdoms of Garhwal, ruled from Srinagar, and Chand-dynasty Kumaon at Almora, independent rivals in the central Himalaya."
+}
+]
+}

@@ -1,0 +1,49 @@
+{
+"assignments": [
+{"gid": 113, "owner": "Central Asian Khanates", "conf": "high"},
+{"gid": 104, "owner": "Tibet", "conf": "high"},
+{"gid": 106, "owner": "Northern Yuan (Mongols)", "conf": "low"},
+{"gid": 114, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+{"gid": 101, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 111, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 95, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 93, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 108, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 98, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 100, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 96, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 103, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 109, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 116, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 112, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 97, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 99, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 107, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 102, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 92, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 105, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 110, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 94, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 115, "owner": "Ming Chinese Empire", "conf": "high"},
+{"gid": 400, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+{"gid": 395, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+{"gid": 397, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+{"gid": 398, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+{"gid": 399, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+{"gid": 401, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+{"gid": 396, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+{"gid": 394, "owner": "Oirat Confederation", "conf": "low"}
+],
+"new_polities": [
+{
+"name": "Northern Yuan (Mongols)",
+"family": "steppe",
+"blurb": "The Chinggisid Northern Yuan khans of the Chahar nominally led the Mongol tumens, Khalkha, Tumed, and Ordos among them, after Altan Khan's 1571 CE peace turned Ming border raiding into tribute trade."
+},
+{
+"name": "Oirat Confederation",
+"family": "steppe",
+"blurb": "The Four Oirat alliance of western Mongols (Choros, Dorbet, Torghut, Khoshut) roamed the Altai and Dzungaria, pressed by Khalkha khans. Their Dzungar and Kalmyk offshoots rose after 1620 CE."
+}
+]
+}

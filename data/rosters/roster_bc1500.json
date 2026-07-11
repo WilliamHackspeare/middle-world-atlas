@@ -1,0 +1,157 @@
+{
+"era_title": "The Age of Chariot Empires",
+"era_narrative": "The Late Bronze Age great powers are taking shape. New Kingdom Egypt under the 18th Dynasty pushes into Canaan and breaks Kerma-based Kush on the Nile. The Hittites rule Anatolia from Hattusa, Kassite kings hold Babylon, Assur sits quietly in Mitanni's shadow, and Elam watches from Susa. Eastward stretches a world of peoples rather than states: Indo-Iranian herders cross Central Asia, Vedic Aryans enter the Punjab centuries after the Indus cities crumbled, and Dravidian farming villages cover the peninsula. In China the Shang cast ritual bronzes on the Yellow River, while Austronesian seafarers spread through island Southeast Asia.",
+"polities": [
+{
+"name": "Dravidians",
+"family": "stateless",
+"blurb": "Farming and herding villages across peninsular India after the Indus cities faded. Chalcolithic and Neolithic communities without states, ancestral to South Ind"
+},
+{
+"name": "Tibetans",
+"family": "stateless",
+"blurb": "Early farming and herding communities scattered across the high Tibetan plateau. No organized state existed here in 1500 BCE; the Tibetan Empire lay over two mi"
+},
+{
+"name": "Iranian pastoralists",
+"family": "stateless",
+"blurb": "Indo-Iranian herding peoples moving across Central Asia and the Iranian plateau after the decline of the Oxus civilization, ancestors of the Medes, Persians, an"
+},
+{
+"name": "Arabian pastoral nomads",
+"family": "stateless",
+"blurb": "Nomadic herders of the Arabian interior, moving flocks between oases. No states existed in the peninsula's deserts, and the domesticated camel had not yet trans"
+},
+{
+"name": "African cereal farmers",
+"family": "stateless",
+"blurb": "Sorghum and millet cultivators of the savanna belt stretching from West Africa toward the Nile and the Horn. Village societies practicing early agriculture, wit"
+},
+{
+"name": "Proto-Altaic pastoralists",
+"family": "stateless",
+"blurb": "Herding communities of the Mongolian and eastern steppe zone, keeping cattle, sheep, and horses. Long before the mounted nomad confederations, these were disper"
+},
+{
+"name": "Austro-Asiatic rice farmers",
+"family": "stateless",
+"blurb": "Rice-growing village communities of mainland Southeast Asia, speakers of Austroasiatic languages ancestral to Mon, Khmer, and Vietnamese. States were still more"
+},
+{
+"name": "Sinic farming cultures",
+"family": "sinic",
+"blurb": "Bronze Age farming cultures on the fringes of the Shang world, from Sichuan to the southern hills. Sites like Sanxingdui show complex societies flourishing beyo"
+},
+{
+"name": "Karasuk culture",
+"family": "steppe",
+"blurb": "Late Bronze Age pastoralist culture of the south Siberian and Kazakh steppe, emerging around this time from Andronovo roots. Its herders and bronzesmiths fed th"
+},
+{
+"name": "Shang China",
+"family": "sinic",
+"blurb": "China's first historically attested dynasty, ruling the middle Yellow River from walled cities around 1500 BCE. The dataset labels this polygon Zhou, but the Zh"
+},
+{
+"name": "Austronesians",
+"family": "stateless",
+"blurb": "Austronesian seafarers expanding south through Borneo, Sulawesi, and the Indonesian archipelago around this time, carrying rice, pigs, and outrigger canoes from"
+},
+{
+"name": "Vedic Aryans",
+"family": "indic",
+"blurb": "Indo-Aryan pastoral clans entering the Punjab around 1500 BCE, herding cattle and composing the hymns of the Rigveda. Their arrival opens the Vedic age that sha"
+},
+{
+"name": "Tibeto-Burman peoples",
+"family": "stateless",
+"blurb": "Dataset label for the Irrawaddy basin and Yunnan uplands. In 1500 BCE these hills held Neolithic farming communities; Burmans by name entered the region only in"
+},
+{
+"name": "Khoisan",
+"family": "stateless",
+"blurb": "Hunter-gatherer bands of East Africa, related to southern Africa's click-language peoples. They held these lands for millennia before Bantu and Nilotic expansio"
+},
+{
+"name": "Cimmerians",
+"family": "steppe",
+"blurb": "Dataset label for the Bronze Age herders of the steppe north of the Caucasus. The historical Cimmerians, mounted raiders of Anatolia, appear in written records "
+},
+{
+"name": "Saharan pastoral nomads",
+"family": "stateless",
+"blurb": "Cattle and goat herders of the drying eastern Sahara and Sudanese steppe. As the desert expanded, these pastoralists pressed toward the Nile valley and its sett"
+},
+{
+"name": "Arameans",
+"family": "neareast",
+"blurb": "Dataset label for the Semitic-speaking nomads of the Syrian steppe. In 1500 BCE these were Amorite and Sutean herders; tribes called Aramaeans surface in record"
+},
+{
+"name": "Hittites",
+"family": "neareast",
+"capital": "Hattusa",
+"blurb": "Anatolian kingdom ruling from Hattusa. After Mursili I sacked Babylon around 1595 BCE, the Old Kingdom endured succession strife until Telipinu's reforms restor"
+},
+{
+"name": "Elam",
+"family": "iranic",
+"capital": "Susa",
+"blurb": "Kingdom of Susa and the Zagros entering its Middle Elamite phase under the Kidinuid kings, an old rival and trading partner of Mesopotamia with its own script a"
+},
+{
+"name": "Levantine and Syrian city-states",
+"family": "neareast",
+"blurb": "Belt of Canaanite, Amorite, and Hurrian city-states across Syria and the Levant, contested in 1500 BCE between Egypt, the Hittites, and the Hurrian kingdom of M"
+},
+{
+"name": "Ethiopian highland farmers",
+"family": "stateless",
+"blurb": "Farming communities of the Ethiopian highlands cultivating local crops such as teff and enset. Complex kingdoms like Aksum lay well over a millennium in the fut"
+},
+{
+"name": "Urartu",
+"family": "neareast",
+"blurb": "Dataset label for the Armenian highlands around Lake Van. In 1500 BCE the region held Hurrian-speaking tribes; the kingdom of Urartu itself formed only in the 9"
+},
+{
+"name": "Kush (Kerma)",
+"family": "nile",
+"capital": "Kerma",
+"blurb": "Nubian kingdom centered on Kerma, long Egypt's great southern rival. Around 1500 BCE Thutmose I's armies sacked Kerma and brought Upper Nubia under New Kingdom "
+},
+{
+"name": "Assyria",
+"family": "neareast",
+"capital": "Assur",
+"blurb": "The city-state of Assur on the Tigris, in 1500 BCE a modest trading power overshadowed by the rising Hurrian kingdom of Mitanni. Its imperial Middle Assyrian ri"
+},
+{
+"name": "Canaan",
+"family": "neareast",
+"blurb": "The dataset projects the kingdom of David and Solomon here five centuries early. In 1500 BCE the southern Levant was a mosaic of Canaanite city-states under Egy"
+},
+{
+"name": "Babylonia",
+"family": "neareast",
+"capital": "Babylon",
+"blurb": "Southern Mesopotamia under the Kassite dynasty, which took Babylon after the Hittite raid of 1595 BCE and ruled it as Karduniash. Kassite kings gave Babylonia f"
+},
+{
+"name": "Egypt",
+"family": "nile",
+"capital": "Thebes",
+"blurb": "New Kingdom Egypt of the 18th Dynasty at its imperial surge. Around 1500 BCE Thutmose I carried Egyptian arms to the Euphrates and deep into Nubia, building the"
+},
+{
+"name": "Saba",
+"family": "neareast",
+"blurb": "Dataset label for early South Arabia around Marib. In 1500 BCE Bronze Age oasis farmers worked these wadis; the Sabaean kingdom of incense and dam fame arose cl"
+},
+{
+"name": "Phrygians",
+"family": "neareast",
+"blurb": "Dataset label for the Pontic edge of northern Anatolia. In 1500 BCE its mountains held tribal peoples, soon known to the Hittites as the Kaska; Phrygian migrati"
+}
+]
+}

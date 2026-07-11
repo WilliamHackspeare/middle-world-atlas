@@ -1,0 +1,224 @@
+{
+"era_title": "The East India Company Ascendant",
+"era_narrative": "In 1815 the Ottoman Empire leaned on Muhammad Ali's Egypt to crush the Wahhabi Saudis of Nejd, Qajar Persia absorbed the loss of the Caucasus to Russia, and Omani Muscat tied Arabia to the East African coast. The Uzbek khanates and Kazakh hordes held Central Asia between advancing empires. In India the British East India Company, at war with Nepal, was now the strongest power, and the Maratha Confederacy's destruction came in 1818. Qing China remained vast but inward under the Jiaqing Emperor. Konbaung Burma, Siam, and Gia Long's newly unified Vietnam contested mainland Southeast Asia, while Java awaited its handover from British occupiers back to the Dutch.",
+"polities": [
+{
+"name": "Qing Empire",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "China under the Manchu Qing dynasty, still the world's most populous state. The Jiaqing Emperor faced White Lotus aftershocks and creeping fiscal decay behind a"
+},
+{
+"name": "Maratha Confederacy",
+"family": "indic",
+"capital": "Pune",
+"blurb": "Hindu confederacy under the Peshwa at Pune, once master of India. Defeated by the British in 1803 to 1805 and hemmed in, it was destroyed in the Third Anglo-Mar"
+},
+{
+"name": "Qajar Persia",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "Qajar Iran under Fath-Ali Shah. The Treaty of Gulistan in 1813 ceded Georgia and much of the Caucasus to Russia, exposing the dynasty's military weakness agains"
+},
+{
+"name": "Kazakh Steppe (Turan)",
+"family": "steppe",
+"blurb": "The Kazakh hordes of the Turkestan steppe, nominally under their own khans. Russian forts advanced steadily from the north, turning the Great, Middle, and Junio"
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "Sultan Mahmud II ruled a strained empire facing renewed Serbian revolt and provincial warlords. Muhammad Ali of Egypt, fighting the Wahhabis on his behalf, had "
+},
+{
+"name": "British East India Company",
+"family": "colonial",
+"capital": "Calcutta",
+"blurb": "British corporate empire ruling Bengal and the coasts from Calcutta. The strongest power in India after the Maratha war of 1803 to 1805, and at war with Nepal i"
+},
+{
+"name": "Rattanakosin Kingdom (Siam)",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "Siam under Rama II of the Chakri dynasty, rebuilt after Ayutthaya's fall in 1767. A confident regional power claiming suzerainty over Cambodia, the Lao states, "
+},
+{
+"name": "Durrani Empire",
+"family": "islamic",
+"capital": "Kabul",
+"blurb": "The Pashtun Durrani realm, fragmenting under dynastic civil war around Shah Mahmud. Its Indian provinces were slipping away, with the Sikhs taking Attock in 181"
+},
+{
+"name": "Emirate of Diriyah (First Saudi State)",
+"family": "islamic",
+"capital": "Diriyah",
+"blurb": "The Wahhabi Saudi state of central Arabia, having taken Mecca and Medina from the Ottomans. In 1815 Muhammad Ali's Egyptian army was rolling back its conquests;"
+},
+{
+"name": "Konbaung Burma",
+"family": "seasia",
+"capital": "Amarapura",
+"blurb": "Burma under King Bodawpaya of the Konbaung dynasty, ruling from Amarapura. The conquest of Arakan and meddling in Manipur pushed its frontier against British Be"
+},
+{
+"name": "Russian Empire",
+"family": "colonial",
+"capital": "Saint Petersburg",
+"blurb": "The tsarist empire, fresh from victory over Napoleon and the Congress of Vienna. Its southern edge here spans Caucasian conquests taken from Persia in 1813 and "
+},
+{
+"name": "Central Asian Khanates",
+"family": "steppe",
+"blurb": "The Uzbek states of Bukhara, Khiva, and Kokand along the old Silk Road oases. Slave raiding, caravan trade, and rivalry among the three defined the region befor"
+},
+{
+"name": "Egypt under Muhammad Ali",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Muhammad Ali's Egypt, nominally an Ottoman province. Having massacred the Mamluk elite in 1811, he built a modernizing army and fought the Wahhabis in Arabia on"
+},
+{
+"name": "Somali Sultanates and Clans",
+"family": "african",
+"blurb": "Somali clan confederations and coastal polities such as the Majeerteen sultanate, tied into Indian Ocean trade in livestock, gum, and slaves, largely beyond any"
+},
+{
+"name": "Nguyen Vietnam (Annam)",
+"family": "seasia",
+"capital": "Hue",
+"blurb": "Vietnam unified since 1802 under Emperor Gia Long of the Nguyen dynasty, ruling from Hue. A Confucian bureaucratic state that also asserted suzerainty over Camb"
+},
+{
+"name": "Malay Sultanates",
+"family": "islamic",
+"blurb": "A patchwork of sultanates including Johor, Kedah, and Perak, some tributary to Siam. British Penang and the contested straits ports foreshadowed deeper European"
+},
+{
+"name": "Ahom Kingdom (Assam)",
+"family": "indic",
+"capital": "Jorhat",
+"blurb": "The Ahom kingdom of the Brahmaputra valley, six centuries old but crippled by the Moamoria rebellion and court feuds. Burmese invasions from 1817 destroyed its "
+},
+{
+"name": "Ethiopian Empire",
+"family": "african",
+"capital": "Gondar",
+"blurb": "The Christian Ethiopian empire in the Zemene Mesafint, the Era of the Princes. Emperors at Gondar were figureheads while regional lords such as the rulers of Ti"
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"capital": "Phnom Penh",
+"blurb": "The weakened Khmer kingdom under Ang Chan II, squeezed between Siam and Vietnam. Restored by Vietnamese arms in 1813, he ruled from Phnom Penh under Hue's prote"
+},
+{
+"name": "Kingdom of Nepal",
+"family": "tibetan",
+"capital": "Kathmandu",
+"blurb": "The Gorkha kingdom of the Shah dynasty, at war with the East India Company in 1815. The Treaty of Sugauli, agreed that December, stripped Kumaon, Garhwal, and i"
+},
+{
+"name": "Zanzibar",
+"family": "islamic",
+"capital": "Zanzibar Town",
+"blurb": "Swahili coast entrepot under the Omani Busaidi dynasty. Ivory and the slave trade anchored its commerce, clove planting had just begun, and Said bin Sultan woul"
+},
+{
+"name": "Sultanate of Oman",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "The Busaidi sultanate of Said bin Sultan, a maritime power linking Muscat, the Persian Gulf, and East Africa. Its fleet and trade network made it the leading Ar"
+},
+{
+"name": "Awadh (Oudh)",
+"family": "islamic",
+"capital": "Lucknow",
+"blurb": "The Shia nawabi state of Awadh at Lucknow, a wealthy cultural center bound to the East India Company by subsidiary alliance and repeated forced loans."
+},
+{
+"name": "Zaidi Imamate of Yemen",
+"family": "islamic",
+"capital": "Sanaa",
+"blurb": "The Qasimid Zaidi imamate at Sanaa, much reduced from its 17th century CE extent. Coffee exports through Mocha declined as the state lost grip on the coast and "
+},
+{
+"name": "Mysore",
+"family": "indic",
+"capital": "Mysore",
+"blurb": "Princely state restored to the Hindu Wodeyar dynasty after Tipu Sultan's death in 1799, governed under tight British oversight. Krishnaraja Wodeyar III reigned "
+},
+{
+"name": "Arakan",
+"family": "seasia",
+"capital": "Mrauk U",
+"blurb": "The old kingdom of Mrauk U, annexed by Konbaung Burma in 1785. Refugee flight and rebel raids across the Naf River into British Bengal fed the friction that led"
+},
+{
+"name": "British Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "British crown colony covering the island. In 1815 the interior Kingdom of Kandy fell, its king deposed by the Kandyan Convention, ending the last independent Si"
+},
+{
+"name": "Buganda",
+"family": "african",
+"blurb": "Bantu kingdom on the northwest shore of Lake Victoria, ruled by its kabaka. Expanding at the expense of Bunyoro, it was becoming the dominant power of the Great"
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "Himalayan Buddhist state under the dual system of the Druk Desi and Je Khenpo established by the Zhabdrung. Border friction with British Bengal over the duars w"
+},
+{
+"name": "Cochinchina (Southern Vietnam)",
+"family": "seasia",
+"capital": "Saigon",
+"blurb": "The Mekong delta provinces of Gia Long's unified Nguyen realm, administered from Saigon. Rice wealth and long Nguyen loyalism made the south a pillar of the new"
+},
+{
+"name": "Travancore",
+"family": "indic",
+"capital": "Thiruvananthapuram",
+"blurb": "Hindu kingdom of the Kerala coast under a British subsidiary alliance. Its pepper trade and temple state survived under Company residents after a failed revolt "
+},
+{
+"name": "Kingdom of Burundi",
+"family": "african",
+"blurb": "Kingdom of the Great Lakes highlands under its mwami, expanding under Ntare IV Rugamba. It remained outside literate record, known through oral tradition and la"
+},
+{
+"name": "Kingdom of Rwanda",
+"family": "african",
+"blurb": "Highland kingdom under mwami Yuhi IV Gahindiro, with a centralized royal court and cattle-based aristocracy. One of the most tightly organized states of the Afr"
+},
+{
+"name": "Sikkim",
+"family": "tibetan",
+"blurb": "Buddhist Himalayan kingdom of the Chogyals, partly overrun by Nepal before 1815. The British war with the Gorkhas restored its lands and made it a buffer, forma"
+},
+{
+"name": "Dutch East Indies",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "Java and dependent posts, restored to the Netherlands by the 1814 Convention of London after Raffles' British interregnum. The actual handover of Batavia came i"
+},
+{
+"name": "Sultanate of Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "Malay sultanate on Borneo's north coast, long past its 16th century CE peak, living from trade and loose lordship over coastal dependencies later picked apart b"
+},
+{
+"name": "Portuguese Goa",
+"family": "colonial",
+"blurb": "Portugal's oldest Asian possession, held since 1510 CE. By 1815 a quiet administrative and Catholic enclave, garrisoned by British troops during the Napoleonic "
+},
+{
+"name": "Hong Kong",
+"family": "sinic",
+"blurb": "In 1815 a scatter of fishing and farming villages in Qing Xin'an County, frequented by traders and pirates on the Pearl River estuary. The British colony was de"
+}
+]
+}

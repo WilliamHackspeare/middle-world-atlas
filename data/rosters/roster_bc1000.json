@@ -1,0 +1,165 @@
+{
+"era_title": "After the Bronze Age Collapse",
+"era_narrative": "Two centuries after the Bronze Age collapse, new powers fill the wreckage of the old. Egypt of the 21st Dynasty rules a diminished realm from Tanis while Kush stands free upriver. Aramean kingdoms, Phoenician ports, Neo-Hittite states, and the Israel of David crowd the Levant, with Assyria and Babylonia at a low ebb before the great Assyrian resurgence. Iranian herders filter onto the plateau past an eclipsed Elam. In India, Vedic Aryan clans push into the Ganges plain with iron tools and Painted Grey Ware. In China, the young Western Zhou dynasty parcels out fiefs under the Mandate of Heaven, while rice farmers and Austronesian voyagers hold Southeast Asia's valleys and seas.",
+"polities": [
+{
+"name": "Tibetans",
+"family": "stateless",
+"blurb": "Pastoral and farming communities scattered across the high plateau, herding yaks and growing barley in sheltered valleys. No state united Tibet until the Yarlun"
+},
+{
+"name": "Dravidians",
+"family": "stateless",
+"blurb": "Dravidian-speaking farming and herding communities of peninsular India, known from ash mounds and early megalithic burials. Iron use was spreading through the s"
+},
+{
+"name": "Iranian Pastoralists",
+"family": "stateless",
+"blurb": "Iranian-speaking herders moving across the plateau that would take their name, ancestors of the Medes and Persians who first appear in Assyrian records in the 8"
+},
+{
+"name": "Arabian Pastoral Nomads",
+"family": "stateless",
+"blurb": "Nomadic herders of the Arabian interior. The domesticated camel was transforming desert life and opening the incense caravan routes that would enrich South Arab"
+},
+{
+"name": "West African Cereal Farmers",
+"family": "stateless",
+"blurb": "Sorghum and millet cultivators of the Sudanic belt at the map's African edge, living in village societies without centralized states."
+},
+{
+"name": "Proto-Altaic Pastoralists",
+"family": "stateless",
+"blurb": "Herding peoples of the eastern steppe and Mongolia, ancestral to later Turkic and Mongolic speakers. Mounted steppe nomadism was only beginning to take shape ar"
+},
+{
+"name": "Austroasiatic Rice Farmers",
+"family": "stateless",
+"blurb": "Austroasiatic-speaking rice growers of mainland Southeast Asia's river valleys, working bronze at sites like Ban Chiang. State formation lay centuries ahead."
+},
+{
+"name": "Sinic Peoples",
+"family": "stateless",
+"blurb": "Farming and bronze-working peoples of the wider Chinese culture zone beyond Zhou royal control, from the Sichuan basin, where the Jinsha culture flourished, to "
+},
+{
+"name": "Karasuk Culture",
+"family": "stateless",
+"blurb": "Late Bronze Age agro-pastoralists of southern Siberia and the Minusinsk basin, known for fine bronze knives and stockbreeding, forerunners of the mounted nomad "
+},
+{
+"name": "Zhou",
+"family": "sinic",
+"capital": "Haojing",
+"blurb": "The Western Zhou dynasty, which overthrew the Shang c. 1046 BCE and ruled from Haojing under the Mandate of Heaven, parceling out lands to royal kinsmen in the "
+},
+{
+"name": "Austronesians",
+"family": "stateless",
+"blurb": "Seafaring Austronesian communities of island Southeast Asia, spread south from Taiwan by canoe over previous millennia, while related Lapita voyagers were settl"
+},
+{
+"name": "Vedic Aryans",
+"family": "indic",
+"blurb": "Indo-Aryan clans of the Punjab and upper Ganges linked to Painted Grey Ware sites. The Kuru realm was taking shape, and iron tools and later Vedic texts were sp"
+},
+{
+"name": "Burmese",
+"family": "stateless",
+"blurb": "Village societies of the Irrawaddy basin, working bronze and growing rice long before the Pyu city-states arose there. Burmans proper would not arrive until the"
+},
+{
+"name": "Khoisan",
+"family": "stateless",
+"blurb": "Khoisan hunter-gatherers and foragers of eastern and southern Africa, click-language peoples who held these lands long before the Bantu expansion reached them."
+},
+{
+"name": "Cimmerians",
+"family": "steppe",
+"blurb": "Nomadic horsemen of the Pontic-Caspian steppe, among the first steppe nomads named in written sources. In the 8th and 7th centuries BCE they would ride south in"
+},
+{
+"name": "Saharan Pastoral Nomads",
+"family": "stateless",
+"blurb": "Cattle and goat herders of the Sahara, long past its green age. Centuries of aridification had already pushed most populations toward the Nile valley and the Sa"
+},
+{
+"name": "Arameans",
+"family": "neareast",
+"blurb": "Aramaic-speaking tribes who spread across Syria and Mesopotamia after the Bronze Age collapse, founding kingdoms like Aram-Damascus and Aram-Zobah. Their langua"
+},
+{
+"name": "Neo-Hittite States",
+"family": "neareast",
+"capital": "Carchemish",
+"blurb": "Luwian and Hittite successor kingdoms of southern Anatolia and north Syria, including Carchemish and Melid, keeping Hittite royal tradition alive after the empi"
+},
+{
+"name": "Elam",
+"family": "iranic",
+"capital": "Susa",
+"blurb": "Ancient kingdom of southwest Iran centered on Susa. Crushed by Babylon c. 1100 BCE, it lay in obscurity around 1000 BCE, centuries before the Neo-Elamite reviva"
+},
+{
+"name": "Aramean Kingdoms and City-States",
+"family": "neareast",
+"blurb": "A patchwork of small Iron Age states and tribal kingdoms, Aramean dynasts alongside older city-states, filling the space left across Syria and Mesopotamia by th"
+},
+{
+"name": "Ethiopian Highland Farmers",
+"family": "stateless",
+"blurb": "Plough farmers of the Ethiopian highlands cultivating teff and barley. Growing contact with South Arabia would later spark the pre-Aksumite kingdom of D'mt."
+},
+{
+"name": "Urartu",
+"family": "neareast",
+"blurb": "Hurrian-related highland peoples around Lake Van, known to Assyria as Uruatri and Nairi. Their tribes united into the kingdom of Urartu in the 9th century BCE."
+},
+{
+"name": "Kush",
+"family": "nile",
+"blurb": "Nubia, independent again after Egypt's New Kingdom withdrew c. 1070 BCE. Local dynasts around Napata and el-Kurru were laying foundations for the Kushite kingdo"
+},
+{
+"name": "Assyria",
+"family": "neareast",
+"capital": "Assur",
+"blurb": "The old Assyrian kingdom at low ebb, squeezed by Aramean migrations into its Tigris heartland around Assur and Nineveh. From the 930s BCE it would rebound into "
+},
+{
+"name": "Kingdom of David and Solomon",
+"family": "neareast",
+"capital": "Jerusalem",
+"blurb": "The united Israelite monarchy of biblical tradition, with David taking Jerusalem c. 1000 BCE. Its true extent is debated by archaeologists, but its memory shape"
+},
+{
+"name": "Babylonia",
+"family": "neareast",
+"capital": "Babylon",
+"blurb": "Southern Mesopotamia's ancient cultural heart, politically weak around 1000 BCE under short-lived dynasties and Aramean tribal pressure. Babylon's scribal and r"
+},
+{
+"name": "Gandhara Grave Culture",
+"family": "stateless",
+"blurb": "Iron Age burial culture of the Swat valley in the northwestern subcontinent, often linked to Indo-Aryan speakers. Its cemeteries precede the historic region of "
+},
+{
+"name": "Egypt",
+"family": "nile",
+"capital": "Tanis",
+"blurb": "Egypt of the 21st Dynasty in the Third Intermediate Period, ruled from Tanis while the high priests of Amun at Thebes governed the south. The empire was gone, b"
+},
+{
+"name": "Saba",
+"family": "neareast",
+"capital": "Marib",
+"blurb": "Early South Arabian kingdom remembered as the biblical Sheba, centered on Marib and growing rich on the frankincense and myrrh caravan trade."
+},
+{
+"name": "Phrygians",
+"family": "neareast",
+"capital": "Gordion",
+"blurb": "Migrants from the Balkans who settled central Anatolia after the Hittite collapse, centered on Gordion. Their kingdom would peak under Midas in the 8th century "
+}
+]
+}

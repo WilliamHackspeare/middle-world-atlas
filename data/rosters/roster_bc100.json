@@ -1,0 +1,166 @@
+{
+"era_title": "From Rome's Reach to Han's Zenith",
+"era_narrative": "In 100 BCE the Roman Republic pushed into the eastern Mediterranean while Ptolemaic Egypt and a shrunken Seleucid Syria declined. Nabatean and South Arabian caravan kingdoms, Saba, Qataban, Ma'in, and Hadramaut, grew rich on incense, and Meroe ruled the middle Nile. Parthia dominated Iran and Mesopotamia under Mithridates II, with Saka and Yuezhi nomads pressing its east. In India the Maurya were long gone, replaced by Shunga and Satavahana courts, while Anuradhapura held Sri Lanka. Across the steppe the Xiongnu battled Han China, which under Emperor Wu reached its zenith and had just swallowed Nanyue and Minyue in the south.",
+"polities": [
+{
+"name": "Yuezhi Confederation (proto-Kushan)",
+"family": "steppe",
+"blurb": "Yuezhi nomads, driven west from Gansu by the Xiongnu, settled north of the Oxus after overrunning Greco-Bactria. Not yet a unified state in 100 BCE, their desce"
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Agricultural communities of the Sahel and West Africa cultivating pearl millet and sorghum. A subsistence and cultural zone in 100 BCE, organized in villages an"
+},
+{
+"name": "Han Empire",
+"family": "sinic",
+"capital": "Chang'an",
+"blurb": "Han China under Emperor Wu at its height in 100 BCE, expanding into Central Asia, opening the Silk Road, and campaigning hard against the Xiongnu to the north."
+},
+{
+"name": "Shunga and successor kingdoms",
+"family": "indic",
+"capital": "Pataliputra",
+"blurb": "The Mauryan Empire fell around 185 BCE. In 100 BCE its Ganges heartland was held by the Shunga dynasty from Pataliputra, with the Kanva line to follow, amid a p"
+},
+{
+"name": "Seleucid Kingdom",
+"family": "hellenistic",
+"capital": "Antioch",
+"blurb": "The once vast Seleucid realm, reduced by 100 BCE to a rump in Syria and torn by dynastic civil war. It had lost Iran and Mesopotamia to Parthia. Capital at Anti"
+},
+{
+"name": "Xiongnu",
+"family": "steppe",
+"capital": "Longcheng",
+"blurb": "Nomadic confederation dominating the Mongolian steppe. In 100 BCE the Xiongnu were locked in decades of war with Han Emperor Wu, who pushed them back from the S"
+},
+{
+"name": "Scythians",
+"family": "steppe",
+"capital": "Scythian Neapolis",
+"blurb": "Iranian-speaking steppe nomads of the Pontic-Caspian grasslands, in decline by 100 BCE as Sarmatians displaced them. A late Scythian kingdom survived in Crimea "
+},
+{
+"name": "Khoisan",
+"family": "stateless",
+"blurb": "Khoisan-speaking hunter-gatherers and herders of eastern and southern Africa. A mobile foraging and pastoral zone in 100 BCE, without states, towns, or centrali"
+},
+{
+"name": "Minor states",
+"family": "stateless",
+"blurb": "Dataset filler marking a patchwork of small, individually unnamed polities and communities rather than one state. No unified rule in 100 BCE."
+},
+{
+"name": "Sakas (Saka)",
+"family": "steppe",
+"blurb": "Iranian-speaking Saka nomads of Central Asia. Pushed by the Yuezhi, by 100 BCE they were migrating south into Sistan and toward India, where they would found In"
+},
+{
+"name": "Zhangzhung Kingdom",
+"family": "tibetan",
+"capital": "Khyunglung",
+"blurb": "A kingdom of the western Tibetan plateau, cradle of the Bon religion. In 100 BCE it is known mainly through later tradition, predating the Tibetan Empire by cen"
+},
+{
+"name": "Parthia",
+"family": "iranic",
+"capital": "Ctesiphon",
+"blurb": "The Parthian (Arsacid) Empire near its height under Mithridates II in 100 BCE, ruling Iran and Mesopotamia, taxing Silk Road trade, and facing Armenia and the S"
+},
+{
+"name": "Sarmatians",
+"family": "steppe",
+"blurb": "Iranian-speaking steppe nomads advancing across the Pontic-Caspian grasslands in 100 BCE, displacing the Scythians and pressing on the Black Sea's Greek cities."
+},
+{
+"name": "Kingdom of Kush (Meroe)",
+"family": "nile",
+"capital": "Meroe",
+"blurb": "The Kushite kingdom of the middle Nile, ruled from Meroe in 100 BCE. Known for ironworking, pyramids, and trade linking sub-Saharan Africa to the Mediterranean."
+},
+{
+"name": "Qataban",
+"family": "neareast",
+"capital": "Timna",
+"blurb": "A South Arabian caravan kingdom in modern Yemen, grown rich on the frankincense and myrrh trade. Capital at Timna, a rival of neighboring Saba and Hadramaut in "
+},
+{
+"name": "Ptolemaic Kingdom",
+"family": "hellenistic",
+"capital": "Alexandria",
+"blurb": "Ptolemaic Egypt, Greek-ruled from Alexandria. By 100 BCE it was weakened by dynastic feuds and rising Roman influence, though still wealthy on Nile grain and Me"
+},
+{
+"name": "Ma'in (Minaean Kingdom)",
+"family": "neareast",
+"capital": "Qarnawu",
+"blurb": "The Minaean caravan kingdom of South Arabia, a hub of the incense trade. Long-lived but in decline by 100 BCE, its capital at Qarnawu in the Yemeni desert."
+},
+{
+"name": "Nabatean Kingdom",
+"family": "neareast",
+"capital": "Petra",
+"blurb": "Arab caravan kingdom controlling the incense routes of the northern Arabian and Jordanian deserts. Ruled from rock-cut Petra, prosperous and independent in 100 "
+},
+{
+"name": "Nanyue",
+"family": "sinic",
+"capital": "Panyu",
+"blurb": "A sinicized kingdom of southern China and northern Vietnam founded by Zhao Tuo, ruled from Panyu. Han Emperor Wu conquered it in 111 BCE, so by 100 BCE it was a"
+},
+{
+"name": "Hindu kingdoms",
+"family": "indic",
+"blurb": "Peninsular Indian kingdoms of 100 BCE, including the rising Satavahanas of the Deccan and the Tamil realms of the far south. Hindu and Buddhist courts trading a"
+},
+{
+"name": "Hadramaut",
+"family": "neareast",
+"capital": "Shabwa",
+"blurb": "A South Arabian kingdom of the Hadhramaut valley in modern Yemen, controlling frankincense groves and the port of Qana. Capital at Shabwa, a caravan power in 10"
+},
+{
+"name": "Minyue",
+"family": "sinic",
+"capital": "Dongye",
+"blurb": "A kingdom of the Yue peoples in modern Fujian, southeastern China. Han Emperor Wu dismantled it around 110 BCE and resettled its people, so by 100 BCE it was go"
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomadic pastoralists of the Eastern Desert between the Nile and the Red Sea, ancestors of the Beja. In 100 BCE they raided and traded along the frontiers of Mer"
+},
+{
+"name": "Saba",
+"family": "neareast",
+"capital": "Marib",
+"blurb": "The Kingdom of Saba (biblical Sheba) in the Yemeni highlands, famed for its great Marib dam and the incense trade. A leading South Arabian power in 100 BCE."
+},
+{
+"name": "Anuradhapura (Sinhala)",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "The Sinhalese kingdom of Sri Lanka, ruled from Anuradhapura, contested around 100 BCE by Tamil invaders before King Vattagamani's restoration. Tradition places "
+},
+{
+"name": "Bosporan Kingdom",
+"family": "hellenistic",
+"capital": "Panticapaeum",
+"blurb": "A Greek kingdom on the Crimean Bosporus and Sea of Azov, grain exporter to the Aegean. By 100 BCE it had fallen under Mithridates VI of Pontus. Capital at Panti"
+},
+{
+"name": "Arakan",
+"family": "seasia",
+"capital": "Dhanyawadi",
+"blurb": "The coastal region of Arakan (Rakhine) in western Myanmar, an early Indianized trading zone facing the Bay of Bengal. Its proto-historical polity centered on Dh"
+},
+{
+"name": "Roman Republic",
+"family": "hellenistic",
+"capital": "Rome",
+"blurb": "The expanding Roman Republic, whose eastern reach within this frame was the province of Asia in western Anatolia, bequeathed by Pergamon's last king in 133 BCE."
+}
+]
+}

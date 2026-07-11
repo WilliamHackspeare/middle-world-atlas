@@ -1,0 +1,184 @@
+{
+"era_title": "The Eve of Islam",
+"era_narrative": "In 600 CE the old world stands intact. Byzantium under Maurice and Khosrow II's Persia hold an uneasy peace that shatters in 602 into their final, ruinous war, while in Mecca a merchant named Muhammad, about thirty, is still unknown beyond his city. Christian Nubia holds the middle Nile, and Aksum, pushed from Yemen by Persia, turns toward its highlands. The Göktürks span the steppe and tax the Silk Road even as they split in two. India is a post-Gupta patchwork, with Kannauj, Gauda, the Chalukyas, and the Pallavas jostling before Harsha's rise. Sui China, reunified in 589, masses wealth and armies, and on the Mekong the Khmer of Chenla swallow ancient Funan.",
+"polities": [
+{
+"name": "Sasanian Empire",
+"family": "iranic",
+"capital": "Ctesiphon",
+"blurb": "Persia under Khosrow II, restored to his throne with Roman help in 591. In 600 CE the empire is strong and stable, on the eve of the final, ruinous war with Byz"
+},
+{
+"name": "Sui Empire",
+"family": "sinic",
+"capital": "Daxing (Chang'an)",
+"blurb": "China reunified in 589 after nearly three centuries of division. Emperor Wen's Sui state rebuilt canals, granaries, and the census, laying the groundwork the Ta"
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Millet and sorghum farming villages and chiefdoms of Africa's savanna belt, agricultural and populous but without centralized states in this era."
+},
+{
+"name": "Hindu kingdoms",
+"family": "indic",
+"blurb": "The post-Gupta patchwork of regional Hindu and Buddhist kingdoms across India. Harsha would begin stitching the north together after 606, but in 600 CE no param"
+},
+{
+"name": "Göktürks",
+"family": "steppe",
+"capital": "Ötüken",
+"blurb": "The First Turkic Khaganate, master of the steppe from Manchuria toward the Black Sea and broker of Silk Road trade, though by 600 CE it was splitting into rival"
+},
+{
+"name": "Eastern Roman Empire",
+"family": "hellenistic",
+"capital": "Constantinople",
+"blurb": "Byzantium under Emperor Maurice, at peace with Persia since 591 but bleeding on the Danube against Avars and Slavs. Maurice's murder in 602 would trigger the la"
+},
+{
+"name": "Khoisan peoples",
+"family": "stateless",
+"blurb": "Khoisan hunter-gatherers and herders of eastern and southern Africa, living beyond state structures as Bantu-speaking farming communities steadily expanded into"
+},
+{
+"name": "Kannauj (Maukhari)",
+"family": "indic",
+"capital": "Kannauj",
+"blurb": "Seat of the Maukhari kings who dominated the middle Ganges plain. Kannauj was becoming the imperial city of northern India, and Harsha would make it his capital"
+},
+{
+"name": "Chalukyas",
+"family": "indic",
+"capital": "Badami",
+"blurb": "Deccan dynasty ruled from Badami, under Mangalesha in 600 CE. Under Pulakeshin II, enthroned in 610, it would dominate peninsular India and halt Harsha at the N"
+},
+{
+"name": "Minor Indianized states",
+"family": "austronesian",
+"blurb": "Small Hindu-Buddhist trading polities of the archipelago and its fringes, adopting Sanskrit kingship, script, and religion through Indian Ocean trade, generatio"
+},
+{
+"name": "Gauda (Shashanka)",
+"family": "indic",
+"capital": "Karnasuvarna",
+"blurb": "The Gauda kingdom of Bengal under Shashanka, its first great king. A fierce rival of the Maukharis and later of Harsha, he is remembered darkly in Buddhist sour"
+},
+{
+"name": "Sasanian dependencies",
+"family": "iranic",
+"blurb": "Client lands on Persia's flanks, including the Lakhmid Arab kingdom at al-Hira and Yemen, conquered in the 570s, buffering the Sasanian core against desert and "
+},
+{
+"name": "Tai peoples",
+"family": "seasia",
+"blurb": "Tai-speaking communities of the southern Chinese and upland Southeast Asian frontier, organized in small muang chiefdoms, centuries before Tai power arose in th"
+},
+{
+"name": "Pallavas",
+"family": "indic",
+"capital": "Kanchipuram",
+"blurb": "Tamil dynasty ruled from Kanchipuram, a great center of Sanskrit learning. Around 600 CE the throne passed from Simhavishnu to Mahendravarman I, the poet-king w"
+},
+{
+"name": "Hejaz",
+"family": "neareast",
+"capital": "Mecca",
+"blurb": "Caravan country of western Arabia, where Quraysh-run Mecca grew rich on trade and pilgrimage. Muhammad, then a merchant of about thirty, would receive his first"
+},
+{
+"name": "Kamarupa",
+"family": "indic",
+"capital": "Pragjyotishpura",
+"blurb": "Kingdom of the Brahmaputra valley in Assam under the Varman dynasty. Bhaskaravarman, its greatest king, would ally with Harsha against Shashanka's Gauda."
+},
+{
+"name": "Chenla",
+"family": "seasia",
+"blurb": "Khmer kingdom of the middle Mekong, expanding under Bhavavarman I and his successors as it absorbed its old overlord Funan and laid the distant foundations of A"
+},
+{
+"name": "Makuria",
+"family": "nile",
+"capital": "Old Dongola",
+"blurb": "Christian Nubian kingdom of the middle Nile, ruled from Old Dongola. Converted in the later 500s, it would soon face and famously repel the Arab conquests."
+},
+{
+"name": "Alodia",
+"family": "nile",
+"capital": "Soba",
+"blurb": "Southernmost of the three Christian Nubian kingdoms, ruled from Soba near the junction of the Niles. Converted around 580 CE, it controlled the fertile Gezira p"
+},
+{
+"name": "Dvaravati",
+"family": "seasia",
+"blurb": "Mon Buddhist culture of moated city-states in the Chao Phraya basin, including Nakhon Pathom and U Thong, the main conduit of Indian Buddhism into mainland Sout"
+},
+{
+"name": "Funan",
+"family": "seasia",
+"blurb": "The oldest Indianized state of the Mekong delta, once master of the trade between India and China. By 600 CE it was in terminal decline, being absorbed by its f"
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Simhapura",
+"blurb": "Hindu kingdom of the Austronesian-speaking Cham on the central Vietnamese coast, seafaring traders and raiders. A Sui invasion sacked its capital in 605."
+},
+{
+"name": "Chauhans",
+"family": "indic",
+"capital": "Shakambhari",
+"blurb": "Early Chahamana (Chauhan) Rajput line ruling around Shakambhari in Rajasthan, in 600 CE a minor local dynasty, centuries before its fame under Prithviraj III."
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomads of the Eastern Desert between the Nile and the Red Sea, ancestors of the Beja. Once feared raiders of Roman Egypt, by 600 CE they were hemmed in by Chris"
+},
+{
+"name": "Aksum",
+"family": "african",
+"capital": "Aksum",
+"blurb": "Christian trading empire of the Ethiopian highlands, minting its own gold coinage. Its reach across the Red Sea ended when Persia seized Yemen in the 570s, begi"
+},
+{
+"name": "Nobatia",
+"family": "nile",
+"capital": "Faras",
+"blurb": "Northernmost Nubian kingdom, converted to Christianity in the 540s and ruled from Faras. It held the Nile between the First and Third Cataracts and checked the "
+},
+{
+"name": "Mataram",
+"family": "austronesian",
+"blurb": "Indianized rice-growing polities of central Java, precursors of the Mataram (Medang) kingdom founded in the 700s and of monuments like Borobudur."
+},
+{
+"name": "Simhala",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "The Sinhalese kingdom of Anuradhapura, a Buddhist stronghold of great reservoirs and stupas, guardian of the Theravada tradition and its Pali chronicles."
+},
+{
+"name": "Mazun",
+"family": "iranic",
+"blurb": "Sasanian Oman, called Mazun, guarding the mouth of the Gulf and Persia's Indian Ocean trade, administered through local Arab Julanda chiefs under Persian oversi"
+},
+{
+"name": "Bulgars",
+"family": "steppe",
+"blurb": "Turkic Bulgar nomads of the Pontic-Caspian steppe, in 600 CE subject to Avar and Göktürk power. Kubrat's Old Great Bulgaria would unite them a generation later."
+},
+{
+"name": "Arakan",
+"family": "seasia",
+"capital": "Vesali",
+"blurb": "Coastal Buddhist kingdom of Rakhine on the Bay of Bengal, centered at Vesali, an entrepot linking eastern India with Burma. Its Chandra kings struck coins on In"
+},
+{
+"name": "Khazars",
+"family": "steppe",
+"blurb": "Turkic Khazars of the Caspian steppe, in 600 CE subjects of the Western Göktürks. Their independent khaganate, the future great power of the western steppe, eme"
+}
+]
+}

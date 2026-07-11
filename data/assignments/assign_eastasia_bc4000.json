@@ -1,0 +1,54 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "STATELESS", "conf": "high"},
+    {"gid": 104, "owner": "STATELESS", "conf": "high"},
+    {"gid": 106, "owner": "STATELESS", "conf": "high"},
+    {"gid": 114, "owner": "STATELESS", "conf": "high"},
+    {"gid": 101, "owner": "STATELESS", "conf": "high"},
+    {"gid": 111, "owner": "Yangshao culture", "conf": "low"},
+    {"gid": 95, "owner": "STATELESS", "conf": "high"},
+    {"gid": 93, "owner": "STATELESS", "conf": "high"},
+    {"gid": 108, "owner": "Yangshao culture", "conf": "high"},
+    {"gid": 98, "owner": "Daxi culture", "conf": "low"},
+    {"gid": 100, "owner": "Daxi culture", "conf": "high"},
+    {"gid": 96, "owner": "STATELESS", "conf": "high"},
+    {"gid": 103, "owner": "Yangshao culture", "conf": "high"},
+    {"gid": 109, "owner": "Yangshao culture", "conf": "high"},
+    {"gid": 116, "owner": "STATELESS", "conf": "high"},
+    {"gid": 112, "owner": "Yangshao culture", "conf": "low"},
+    {"gid": 97, "owner": "STATELESS", "conf": "high"},
+    {"gid": 99, "owner": "Daxi culture", "conf": "high"},
+    {"gid": 107, "owner": "STATELESS", "conf": "low"},
+    {"gid": 102, "owner": "STATELESS", "conf": "low"},
+    {"gid": 92, "owner": "STATELESS", "conf": "high"},
+    {"gid": 105, "owner": "Dawenkou culture", "conf": "high"},
+    {"gid": 110, "owner": "STATELESS", "conf": "low"},
+    {"gid": 94, "owner": "STATELESS", "conf": "high"},
+    {"gid": 115, "owner": "STATELESS", "conf": "high"},
+    {"gid": 400, "owner": "STATELESS", "conf": "high"},
+    {"gid": 395, "owner": "STATELESS", "conf": "high"},
+    {"gid": 397, "owner": "STATELESS", "conf": "high"},
+    {"gid": 398, "owner": "STATELESS", "conf": "high"},
+    {"gid": 399, "owner": "STATELESS", "conf": "high"},
+    {"gid": 401, "owner": "STATELESS", "conf": "high"},
+    {"gid": 396, "owner": "STATELESS", "conf": "high"},
+    {"gid": 394, "owner": "STATELESS", "conf": "high"}
+  ],
+  "new_polities": [
+    {
+      "name": "Yangshao culture",
+      "family": "sinic",
+      "blurb": "Neolithic millet-farming culture of the middle Yellow River, c. 5000 to 3000 BCE, known for painted pottery villages like Banpo. Village and chiefdom level societies, no state organization."
+    },
+    {
+      "name": "Dawenkou culture",
+      "family": "sinic",
+      "blurb": "Neolithic culture of Shandong and the Huai region, c. 4300 to 2600 BCE, with fine pottery and increasingly ranked burials. Chiefdom-level communities, well short of statehood in 4000 BCE."
+    },
+    {
+      "name": "Daxi culture",
+      "family": "sinic",
+      "blurb": "Neolithic rice-farming culture of the middle Yangtze and Three Gorges, c. 4500 to 3300 BCE, with early moated settlements such as Chengtoushan. No state organization."
+    }
+  ]
+}

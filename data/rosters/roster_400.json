@@ -1,0 +1,127 @@
+{
+"era_title": "Guptas, Sasanians, and Divided China",
+"era_narrative": "In 400 CE the Eastern Roman Empire rules Egypt and the Levant from Constantinople, while Christian Aksum dominates Red Sea trade and old Meroe fades on the Nile. Himyar masters South Arabia. Sasanian Persia under Yazdegerd I stands at peace with Rome, watching Huns beyond the Caucasus and Hunnic pressure building past Sakastan. India enjoys its golden age: Chandragupta II's Gupta Empire spans the north, bound by marriage to the Vakataka Deccan, with Tamil kingdoms trading beyond. China is split between the Eastern Jin south and the fractured Sixteen Kingdoms north, the Rouran unite the Mongolian steppe, and in Southeast Asia Funan thrives on the sea road linking India to China.",
+"polities": [
+{
+"name": "Sasanian Empire",
+"family": "iranic",
+"capital": "Ctesiphon",
+"blurb": "Persia under the Sasanian dynasty, Rome's great rival. In 400 CE the new king Yazdegerd I kept peace with Constantinople and favored the Christians while guardi"
+},
+{
+"name": "Gupta Empire",
+"family": "indic",
+"capital": "Pataliputra",
+"blurb": "North India's paramount power at its golden age under Chandragupta II. Sanskrit court culture, Kalidasa's poetry, and mathematics flourished while Gupta arms re"
+},
+{
+"name": "Eastern Jin",
+"family": "sinic",
+"capital": "Jiankang",
+"blurb": "Chinese dynasty holding the south from Jiankang since 317 after the north was lost. Around 400 CE it faced the Sun En revolt and the warlord Huan Xuan, yet pres"
+},
+{
+"name": "African farming peoples",
+"family": "stateless",
+"blurb": "Non-state agricultural zone. Within this frame, Nilotic, Cushitic, and Bantu-speaking farming and herding communities of East Africa, organized by kinship and c"
+},
+{
+"name": "Rouran",
+"family": "steppe",
+"blurb": "Nomad confederation mastering the Mongolian steppe. Its ruler Shelun was uniting the tribes and soon took the title khagan, opening a century of rivalry with th"
+},
+{
+"name": "Suren Kingdom",
+"family": "iranic",
+"blurb": "Eastern Iranian realm in Sakastan linked to the Parthian noble house of Suren, holding Sistan and the Indo-Iranian borderlands in the Sasanian orbit as Hunnic p"
+},
+{
+"name": "Khoisan peoples",
+"family": "african",
+"blurb": "Hunter-gatherer and herder peoples of the East African interior, heirs of ancient forager traditions, being displaced and absorbed as Bantu-speaking farmers and"
+},
+{
+"name": "Sixteen Kingdoms",
+"family": "sinic",
+"blurb": "North China fractured among short-lived states founded mostly by Xiongnu, Xianbei, Di, and Qiang leaders. Around 400 CE Later Qin held Chang'an while the Tuoba "
+},
+{
+"name": "Eastern Roman Empire",
+"family": "hellenistic",
+"capital": "Constantinople",
+"blurb": "The Roman east under Arcadius, ruling Egypt, Syria, and Anatolia from Constantinople. In 400 CE it weathered the revolt of the Gothic general Gainas while ancho"
+},
+{
+"name": "Vakataka Kingdom",
+"family": "indic",
+"capital": "Nandivardhana",
+"blurb": "Deccan power that succeeded the Satavahanas. Around 400 CE Queen Prabhavatigupta, daughter of Chandragupta II, ruled as regent, binding the Vakatakas to the Gup"
+},
+{
+"name": "Himyarite Kingdom",
+"family": "neareast",
+"capital": "Zafar",
+"blurb": "Master of South Arabia after absorbing Saba, controlling the incense roads and Red Sea trade. Its kings had recently abandoned the old gods for a monotheism tie"
+},
+{
+"name": "Kingdom of Meroe",
+"family": "nile",
+"capital": "Meroe",
+"blurb": "The old Kushite kingdom on the middle Nile, famed for its pyramids and iron. By 400 CE it was in post-Meroitic collapse after Noba incursions and an Aksumite bl"
+},
+{
+"name": "Caucasian Alans",
+"family": "steppe",
+"blurb": "Iranian-speaking nomads of the North Caucasus, famed as cavalry. By 400 CE those who had not fled west rode as subjects of the Huns, who had shattered Alan powe"
+},
+{
+"name": "South Indian kingdoms",
+"family": "indic",
+"blurb": "The Tamil far south beyond Gupta reach: Pallavas at Kanchipuram, Pandyas at Madurai, and Chera and Chola lineages in a fluid post-Sangam order of temple towns a"
+},
+{
+"name": "Northern Liang",
+"family": "sinic",
+"capital": "Zhangye",
+"blurb": "Sixteen Kingdoms state astride the Hexi corridor, taxing Silk Road caravans. Founded in 397, it soon passed to the Xiongnu Juqu clan and became a center of Budd"
+},
+{
+"name": "Hadramawt",
+"family": "neareast",
+"capital": "Shabwa",
+"blurb": "Last of the old South Arabian incense kingdoms, grown rich on frankincense from its desert valleys. By 400 CE it had been broken and largely absorbed by Himyar."
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomads of the Eastern Desert between the Nile and the Red Sea. They raided Roman Egypt, held towns in Lower Nubia, and worshipped Isis at Philae long after the "
+},
+{
+"name": "Kingdom of Aksum",
+"family": "african",
+"capital": "Aksum",
+"blurb": "Christian trading empire of the Ethiopian highlands, converted under Ezana decades earlier. It minted gold coins, shipped ivory through the port of Adulis, and "
+},
+{
+"name": "Anuradhapura (Simhala)",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "Sinhalese kingdom of Sri Lanka centered on Anuradhapura, a great Theravada Buddhist center sustained by vast irrigation tanks. The Chinese pilgrim Faxian would "
+},
+{
+"name": "Hunnic Empire",
+"family": "steppe",
+"blurb": "Hun confederation on the Pontic-Caspian steppe at the edge of this frame. Having crushed Goths and Alans, Hun bands had lately raided through the Caucasus into "
+},
+{
+"name": "Yueban",
+"family": "steppe",
+"blurb": "Remnant of the Northern Xiongnu settled in Zhetysu after the flight west. A small steppe polity that later courted the Chinese dynasties against the Rouran."
+},
+{
+"name": "Hainan (Li peoples)",
+"family": "stateless",
+"blurb": "Tropical island of the indigenous Li (Hlai) peoples, outside Chinese administration since the Han commanderies were abandoned in 46 BCE. Imperial control return"
+}
+]
+}

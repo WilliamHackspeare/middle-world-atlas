@@ -1,0 +1,231 @@
+{
+"era_title": "The Age of Gunpowder Empires",
+"era_narrative": "In 1600 CE three Muslim gunpowder empires anchored the west: Mehmed III's Ottomans fought the Habsburgs while Celali revolts burned Anatolia, Abbas I rebuilt Safavid Persia from Isfahan, and Akbar's Mughals drove into the Deccan sultanates. Oromo migrations remade Ethiopia and Adal, and Portugal taxed the Swahili ports. Uzbek and Kazakh khanates traded and raided across Central Asia. Wanli's late Ming, victorious in Korea but strained, presided over East Asia. Burma lay shattered after Pegu's fall in 1599, Naresuan's Ayutthaya stood supreme on the mainland, and the English and Dutch East India Companies, founded in 1600 and 1602, were about to enter these seas.",
+"polities": [
+{
+"name": "Ming Chinese Empire",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "The Wanli Emperor's late Ming ruled the world's most populous state. Fresh from repelling Japan's invasion of Korea (1598), the court was wealthy but fiscally s"
+},
+{
+"name": "Central Asian Khanates",
+"family": "steppe",
+"blurb": "Uzbek Bukhara and the Chagatayid Yarkent Khanate ruled the old Silk Road cities from Transoxiana to the Tarim Basin. Bukhara's Shaybanid dynasty died out in 159"
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "Sultan Mehmed III's empire spanned three continents, fighting the Long War with the Habsburgs while Celali revolts shook Anatolia. Still the paramount power of "
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "Tibet was split among regional dynasties, with the Tsangpa kings ascendant and the Gelug school of the Dalai Lamas courting Mongol patrons. Unified Gelug rule u"
+},
+{
+"name": "Islamic and Hindu States",
+"family": "islamic",
+"blurb": "The Indonesian archipelago's patchwork in 1600: rising Islamic Mataram and Banten on Java, spice sultanates eastward, and Hindu Bali holding out, on the eve of "
+},
+{
+"name": "Safavid Empire",
+"family": "iranic",
+"capital": "Isfahan",
+"blurb": "Shah Abbas I was rebuilding Safavid power from his new capital at Isfahan, reforming the army with gunpowder corps to retake land lost to Ottomans and Uzbeks. T"
+},
+{
+"name": "Mughal Empire",
+"family": "islamic",
+"capital": "Agra",
+"blurb": "Akbar's empire dominated northern India with tolerant rule and formidable revenue machinery. In 1600 his armies were pushing into the Deccan, taking Ahmadnagar'"
+},
+{
+"name": "Khiva Khanate",
+"family": "steppe",
+"capital": "Urgench",
+"blurb": "The Arabshahid Uzbek khanate of Khwarazm, ruling the oasis towns south of the Aral Sea from Urgench. It lived by irrigation agriculture, caravan trade, and slav"
+},
+{
+"name": "Malay Sultanates",
+"family": "islamic",
+"blurb": "Johor, Patani, Kedah, Perak, and Pahang carried on Malacca's Malay-Muslim legacy, trading pepper and tin while maneuvering between Aceh, Siam, and the Portugues"
+},
+{
+"name": "Kazakh Khanate",
+"family": "steppe",
+"capital": "Turkistan",
+"blurb": "The Kazakh Khanate under Esim Khan dominated the eastern steppe, holding Tashkent seized from the Uzbeks in 1598. A nomadic cavalry power astride the northern c"
+},
+{
+"name": "Ayutthaya",
+"family": "seasia",
+"capital": "Ayutthaya",
+"blurb": "King Naresuan had thrown off Burmese overlordship and made Siam the strongest power on the mainland, defeating the Burmese crown prince in single elephant comba"
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"blurb": "The Christian Solomonic empire had survived Adal's jihad with Portuguese help but was now losing its southern provinces to Oromo migrations. Its emperors ruled "
+},
+{
+"name": "Vijayanagara",
+"family": "indic",
+"capital": "Chandragiri",
+"blurb": "The last great Hindu empire of the south, ruling from Chandragiri under Venkata II after the defeat at Talikota (1565) broke its old capital. Still suzerain ove"
+},
+{
+"name": "Rajputana",
+"family": "indic",
+"blurb": "The Rajput kingdoms of northwest India. Most, like Amber and Marwar, served Akbar as allies and generals, while Mewar under Amar Singh kept up armed resistance "
+},
+{
+"name": "Adal",
+"family": "islamic",
+"blurb": "Remnant of the sultanate whose jihad under Ahmad Gran nearly toppled Ethiopia in the 1530s. By 1600 it had splintered, with Harar an emirate and power shifted t"
+},
+{
+"name": "Oromo",
+"family": "african",
+"blurb": "Oromo pastoralists expanding north in great waves through the 1500s, organized by the gadaa age-grade system. Their migrations reshaped both highland Ethiopia a"
+},
+{
+"name": "Shan States",
+"family": "seasia",
+"blurb": "Tai-speaking upland principalities between Burma and China. Long tributary to the Toungoo kings, they slipped toward autonomy when the Burmese empire collapsed "
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Thăng Long (Hanoi)",
+"blurb": "The restored Lê dynasty reigned in Hanoi, but real power lay with the Trịnh lords, while the Nguyễn clan built a rival base in the south. The prelude to two cen"
+},
+{
+"name": "Ahmadnagar Sultanate",
+"family": "islamic",
+"capital": "Ahmadnagar",
+"blurb": "The Nizam Shahi Deccan sultanate, famed for Chand Bibi's defense against the Mughals. Its capital fell to Akbar's forces in 1600, though Malik Ambar fought on i"
+},
+{
+"name": "Islamic City-States",
+"family": "islamic",
+"blurb": "Muslim trading towns of the Somali and Swahili coasts such as Mogadishu, Mombasa, and Kilwa. Portugal enforced tribute here, building Fort Jesus at Mombasa in 1"
+},
+{
+"name": "Burmese Kingdoms",
+"family": "seasia",
+"capital": "Ava",
+"blurb": "Burma fragmented after Pegu's destruction in 1599 ended the First Toungoo Empire. Nyaungyan Min was rebuilding royal power from Ava while rivals held Prome, Tou"
+},
+{
+"name": "Portuguese Malacca",
+"family": "colonial",
+"capital": "Malacca",
+"blurb": "Portugal's fortress-port on the strait, held since 1511 and the linchpin of its spice trade. Besieged repeatedly by Aceh and Johor, and about to face Dutch comp"
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"blurb": "The post-Angkor kingdom, reeling from Ayutthaya's sack of the capital Lovek in 1594 and a brief intervention by Spanish adventurers. Its kings ruled on the suff"
+},
+{
+"name": "Lan Xang (Laos)",
+"family": "seasia",
+"capital": "Vientiane",
+"blurb": "The Lao kingdom of Lan Xang had shaken off Burmese overlordship and ruled the middle Mekong from Vientiane, prospering on the overland trade in benzoin, lac, an"
+},
+{
+"name": "Bengal",
+"family": "islamic",
+"blurb": "The rich delta was formally Mughal after 1576, but the Baro-Bhuiyan confederacy of local chieftains, led until 1599 by Isa Khan, still defied imperial control f"
+},
+{
+"name": "Lan Na",
+"family": "seasia",
+"capital": "Chiang Mai",
+"blurb": "The northern Tai kingdom of Chiang Mai, under Burmese overlordship since 1558. With Toungoo power broken in 1599, Lan Na became a prize contested between Burma "
+},
+{
+"name": "Hadhramaut",
+"family": "islamic",
+"blurb": "The Kathiri sultans dominated Hadhramaut's valley towns of Seiyun, Tarim, and Shibam and the port of al-Shihr. Kathiri scholars and merchants seeded a Hadhrami "
+},
+{
+"name": "Mahra",
+"family": "islamic",
+"capital": "Qishn",
+"blurb": "The Mahra sultanate of Qishn and Socotra, a tribal maritime state on Arabia's frankincense coast. Its rulers had contested Socotra with the Portuguese since 150"
+},
+{
+"name": "Pegu",
+"family": "seasia",
+"capital": "Pegu",
+"blurb": "The former Toungoo imperial capital, sacked and burned in 1599 by Arakan and Toungoo forces. Lower Burma collapsed into famine and warlordism, with Arakan's Por"
+},
+{
+"name": "Gharra",
+"family": "stateless",
+"blurb": "Tribal country on Arabia's southern fringe, likely the Qara highlands of Dhofar, its pastoral and frankincense-harvesting communities beyond firm control of any"
+},
+{
+"name": "Bijapur Sultanate",
+"family": "islamic",
+"capital": "Bijapur",
+"blurb": "The Adil Shahi sultanate of the western Deccan under Ibrahim Adil Shah II, a famed patron of music and painting who eased Shia-Sunni and Hindu-Muslim tensions a"
+},
+{
+"name": "Nogai Horde",
+"family": "steppe",
+"blurb": "Turkic nomads of the Caspian steppe between the Volga and Ural rivers. Once kingmakers of the post-Golden Horde world, weakened by Russian pressure, internal sp"
+},
+{
+"name": "Golkonda Sultanate",
+"family": "islamic",
+"capital": "Golconda",
+"blurb": "The Qutb Shahi sultanate of the eastern Deccan, rich from its diamond mines. Muhammad Quli Qutb Shah founded the new city of Hyderabad in 1591 beside the fortre"
+},
+{
+"name": "Tsardom of Muscovy",
+"family": "colonial",
+"capital": "Moscow",
+"blurb": "Boris Godunov's Russia pressed into Siberia and the steppe frontier, planting forts beyond the Volga. The Time of Troubles was about to test the young tsardom."
+},
+{
+"name": "Ceylon",
+"family": "indic",
+"capital": "Kandy",
+"blurb": "The island was split between the highland Sinhalese kingdom of Kandy under Vimaladharmasuriya I and Portuguese-held coastal lowlands, claimed by Lisbon after th"
+},
+{
+"name": "Crimean Khanate",
+"family": "steppe",
+"capital": "Bakhchisarai",
+"blurb": "Giray-ruled Tatar khanate and Ottoman vassal since 1478. Its cavalry campaigned for the sultan in Hungary and lived by slave raids into Muscovy and Poland-Lithu"
+},
+{
+"name": "Orissa",
+"family": "indic",
+"capital": "Khurda",
+"blurb": "After the Gajapati collapse, the Bhoi rajas of Khurda under Ramachandra Deva held interior Orissa as Mughal tributaries and custodians of the Jagannath temple a"
+},
+{
+"name": "Oman",
+"family": "islamic",
+"blurb": "Interior Oman under Ibadi tribal rule while Portugal held Muscat and the coast. The Ya'rubi imamate that would expel the Portuguese arose only in 1624."
+},
+{
+"name": "Bidar Sultanate",
+"family": "islamic",
+"capital": "Bidar",
+"blurb": "The Barid Shahi sultanate, smallest of the Deccan's five successor states to the Bahmanis. It survived on diplomacy until Bijapur annexed it in 1619."
+},
+{
+"name": "Aceh Sultanate",
+"family": "islamic",
+"capital": "Banda Aceh",
+"blurb": "The pepper-rich sultanate of north Sumatra, chief Muslim rival of Portuguese Malacca and a hub linking the Ottoman world to Southeast Asia. Its apogee under Isk"
+}
+]
+}

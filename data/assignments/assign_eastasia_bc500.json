@@ -1,0 +1,51 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "STATELESS", "conf": "high"},
+    {"gid": 104, "owner": "STATELESS", "conf": "high"},
+    {"gid": 106, "owner": "STATELESS", "conf": "high"},
+    {"gid": 114, "owner": "Proto-Altaic pastoralists", "conf": "high"},
+    {"gid": 101, "owner": "Shu", "conf": "low"},
+    {"gid": 111, "owner": "STATELESS", "conf": "low"},
+    {"gid": 95, "owner": "STATELESS", "conf": "high"},
+    {"gid": 93, "owner": "STATELESS", "conf": "high"},
+    {"gid": 108, "owner": "Zhou states", "conf": "high"},
+    {"gid": 98, "owner": "Zhou states", "conf": "low"},
+    {"gid": 100, "owner": "Zhou states", "conf": "high"},
+    {"gid": 96, "owner": "STATELESS", "conf": "high"},
+    {"gid": 103, "owner": "Zhou states", "conf": "high"},
+    {"gid": 109, "owner": "Zhou states", "conf": "high"},
+    {"gid": 116, "owner": "STATELESS", "conf": "high"},
+    {"gid": 112, "owner": "Zhou states", "conf": "high"},
+    {"gid": 97, "owner": "STATELESS", "conf": "low"},
+    {"gid": 99, "owner": "Ba", "conf": "high"},
+    {"gid": 107, "owner": "STATELESS", "conf": "high"},
+    {"gid": 102, "owner": "Zhou states", "conf": "high"},
+    {"gid": 92, "owner": "STATELESS", "conf": "high"},
+    {"gid": 105, "owner": "Zhou states", "conf": "high"},
+    {"gid": 110, "owner": "Zhou states", "conf": "high"},
+    {"gid": 94, "owner": "STATELESS", "conf": "high"},
+    {"gid": 115, "owner": "STATELESS", "conf": "high"},
+    {"gid": 400, "owner": "Proto-Altaic pastoralists", "conf": "high"},
+    {"gid": 395, "owner": "Proto-Altaic pastoralists", "conf": "high"},
+    {"gid": 397, "owner": "Proto-Altaic pastoralists", "conf": "high"},
+    {"gid": 398, "owner": "Proto-Altaic pastoralists", "conf": "high"},
+    {"gid": 399, "owner": "Proto-Altaic pastoralists", "conf": "high"},
+    {"gid": 401, "owner": "Proto-Altaic pastoralists", "conf": "high"},
+    {"gid": 396, "owner": "Proto-Altaic pastoralists", "conf": "high"},
+    {"gid": 394, "owner": "Proto-Altaic pastoralists", "conf": "high"}
+  ],
+  "new_polities": [
+    {
+      "name": "Shu",
+      "family": "sinic",
+      "capital": "Chengdu plain",
+      "blurb": "Kingdom of the Chengdu plain, heir to the Sanxingdui and Jinsha bronze traditions, ruled by its own kings outside the Zhou order until the Qin conquest of 316 BCE."
+    },
+    {
+      "name": "Ba",
+      "family": "sinic",
+      "capital": "Jiangzhou (Chongqing)",
+      "blurb": "Kingdom of the eastern Sichuan basin and Three Gorges, a riverine warrior culture trading salt and allying and warring with Chu and Shu. Conquered by Qin in 316 BCE."
+    }
+  ]
+}

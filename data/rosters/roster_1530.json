@@ -1,0 +1,231 @@
+{
+"era_title": "Gunpowder Empires and Portuguese Tides",
+"era_narrative": "In 1530 gunpowder empires dominate the frame. Ottoman power under Suleiman spans the Near East, with the Crimean Khanate as vassal and Nogai and Kazakh hordes on the steppe beyond. Safavid Persia under Tahmasp holds the Iranian plateau between Ottoman arms and the Uzbek khanates of Bukhara and Khiva. Babur dies in 1530, leaving Humayun a young Mughal realm on the north Indian plain above Rajputs, Deccan sultanates, and Vijayanagara. Ethiopia and Adal wage holy war in the Horn. Ming China stands under the Jiajing Emperor, Tibet lies fragmented, and Ayutthaya, Lan Xang, Dai Viet, and Burma divide the mainland, while Portuguese fleets hold Goa, Malacca, and Muscat, remaking Indian Ocean trade.",
+"polities": [
+{
+"name": "Ming Empire",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "The Ming dynasty ruled China under the Jiajing Emperor, a centralized bureaucratic empire facing renewed Mongol raids in the north and pirate raids along the co"
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Istanbul",
+"blurb": "At its height under Suleiman the Magnificent, the Ottomans spanned the Balkans, Anatolia, the Levant, Egypt, and the Hejaz, dominant power of the eastern Medite"
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"blurb": "Tibet was politically fragmented, central rule contested between the weakened Phagmodrupa dynasty and the Rinpungpa lords of Tsang, with Buddhist monastic order"
+},
+{
+"name": "Islamic and Hindu states of India",
+"family": "indic",
+"blurb": "A catch-all for the patchwork of Muslim sultanates such as Gujarat and Malwa and Hindu kingdoms across northern and central India not separately named on the ma"
+},
+{
+"name": "Safavid Empire",
+"family": "iranic",
+"capital": "Tabriz",
+"blurb": "Shi'a Safavid Persia under Shah Tahmasp I ruled the Iranian plateau, rivaling the Ottomans to the west and the Uzbek khanates to the northeast."
+},
+{
+"name": "Mughal Empire",
+"family": "islamic",
+"capital": "Agra",
+"blurb": "Babur founded the Mughal Empire at Panipat in 1526. He died in 1530, leaving his son Humayun a fragile new realm across the north Indian plain."
+},
+{
+"name": "Khanate of Khiva",
+"family": "steppe",
+"capital": "Urgench",
+"blurb": "The Uzbek Khanate of Khiva ruled Khwarazm south of the Aral Sea, a Shibanid state founded in 1511 controlling the lower Amu Darya oases."
+},
+{
+"name": "Malay Islamic states",
+"family": "islamic",
+"blurb": "Malay Muslim sultanates of the peninsula and Sumatran coasts, trading polities navigating the disruption of Portuguese seapower after the fall of Malacca in 151"
+},
+{
+"name": "Kazakh Khanate",
+"family": "steppe",
+"blurb": "The Kazakh Khanate, a Turkic nomad confederation of the central Eurasian steppe north of the Uzbek lands, weakened after Qasim Khan's death in 1521 yet ranging "
+},
+{
+"name": "Ayutthaya",
+"family": "seasia",
+"capital": "Ayutthaya",
+"blurb": "The Siamese kingdom of Ayutthaya dominated the Chao Phraya basin, a wealthy Theravada Buddhist trading power controlling much of the central mainland."
+},
+{
+"name": "Khanate of Bukhara",
+"family": "steppe",
+"capital": "Samarkand",
+"blurb": "The Uzbek Khanate of Bukhara under the Shaybanids ruled Transoxiana, in 1530 still seated at Samarkand, heir to Timurid Central Asia and persistent rival of Saf"
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"blurb": "The Christian Solomonic Empire of Ethiopia under Lebna Dengel, its roving court reeling from the opening of Ahmad Gragn's devastating invasion out of Adal."
+},
+{
+"name": "Vijayanagara",
+"family": "indic",
+"capital": "Vijayanagara",
+"blurb": "The Hindu empire of Vijayanagara dominated South India, near its zenith just after Krishnadevaraya, controlling the peninsula below the Deccan sultanates."
+},
+{
+"name": "Rajputana",
+"family": "indic",
+"capital": "Chittor",
+"blurb": "The Rajput kingdoms of northwestern India, chiefly Mewar, recently broken by Babur at Khanwa in 1527, Hindu warrior states resisting Mughal expansion."
+},
+{
+"name": "Adal Sultanate",
+"family": "islamic",
+"capital": "Harar",
+"blurb": "The Muslim Adal Sultanate of the Horn, whose armies under Ahmad ibn Ibrahim al-Ghazi (Gragn) were launching a devastating jihad against Christian Ethiopia."
+},
+{
+"name": "Oromo",
+"family": "african",
+"blurb": "Oromo pastoralist peoples of the southern Ethiopian highlands, organized by the gadaa age-grade system, on the eve of their great sixteenth-century expansion."
+},
+{
+"name": "Shan states",
+"family": "seasia",
+"blurb": "The Tai-speaking Shan principalities of the uplands between Burma and China, a patchwork of chiefdoms whose confederation seized Ava in 1527 and dominated Upper"
+},
+{
+"name": "Astrakhan Khanate",
+"family": "steppe",
+"capital": "Astrakhan",
+"blurb": "The Astrakhan Khanate, a Golden Horde successor at the mouth of the Volga on the Caspian, here dominated by the neighboring Nogai Horde."
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Đông Kinh (Hanoi)",
+"blurb": "The Vietnamese state of Dai Viet, seized by the Mac dynasty in 1527, sliding into civil war as Le loyalists in the south challenged Mac rule in the north."
+},
+{
+"name": "Ahmadnagar",
+"family": "islamic",
+"capital": "Ahmadnagar",
+"blurb": "The Nizam Shahi sultanate of Ahmadnagar, a Muslim successor of the Bahmani state in the western Deccan."
+},
+{
+"name": "Islamic city-states",
+"family": "islamic",
+"blurb": "A generic label for small Muslim port and trading city-states, coastal polities bound together by Indian Ocean commerce and Islamic law rather than a single rul"
+},
+{
+"name": "Burmese kingdoms",
+"family": "seasia",
+"capital": "Toungoo",
+"blurb": "The Burman kingdoms of the Irrawaddy after Shan conquerors seized Ava in 1527, chiefly Prome and the rising Toungoo dynasty, where Tabinshwehti took the throne "
+},
+{
+"name": "Malacca",
+"family": "islamic",
+"capital": "Malacca",
+"blurb": "The Malay Sultanate of Malacca lost its capital to Portugal in 1511. Its exiled dynasty regrouped toward Johor and the Riau isles while Portugal held the strait"
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"blurb": "The post-Angkor Khmer kingdom under Ang Chan I, its court shifted south from Angkor toward the Longvek region, a Theravada Buddhist state increasingly pressed b"
+},
+{
+"name": "Lan Xang (Laos)",
+"family": "seasia",
+"capital": "Luang Prabang",
+"blurb": "The Lao kingdom of Lan Xang, the land of a million elephants, a Theravada Buddhist realm of the middle Mekong under Photisarath."
+},
+{
+"name": "Bengal Sultanate",
+"family": "islamic",
+"capital": "Gaur",
+"blurb": "The Bengal Sultanate under the Hussain Shahi dynasty, a wealthy independent Muslim state of the eastern Ganges delta, soon to face Mughal and Afghan pressure."
+},
+{
+"name": "Hadramaut",
+"family": "islamic",
+"capital": "Tarim",
+"blurb": "The Hadramaut of southern Arabia, a region of Kathiri and tribal Muslim rule along the Wadi Hadramaut, tied into Indian Ocean trade."
+},
+{
+"name": "Mahra",
+"family": "islamic",
+"capital": "Qishn",
+"blurb": "The Mahra country of easternmost Yemen, a tribal Muslim sultanate holding the Arabian coast toward Oman together with the island of Socotra."
+},
+{
+"name": "Pegu",
+"family": "seasia",
+"capital": "Pegu (Bago)",
+"blurb": "The Mon kingdom of Pegu, or Hanthawaddy, in lower Burma under Takayutpi, a rich maritime realm soon conquered by the Toungoo Burmans."
+},
+{
+"name": "Garha (Gondwana)",
+"family": "indic",
+"capital": "Garha",
+"blurb": "Most likely the Gond kingdom of Garha-Katanga in central India, a tribal state of the forested Narmada highlands with a Hinduized ruling house."
+},
+{
+"name": "Nogai Horde",
+"family": "steppe",
+"capital": "Saraychik",
+"blurb": "The Nogai Horde, a Turkic-Mongol nomad confederation ranging the steppe between the Volga and the Ural rivers north of the Caspian Sea."
+},
+{
+"name": "Bijapur",
+"family": "islamic",
+"capital": "Bijapur",
+"blurb": "The Adil Shahi sultanate of Bijapur, among the strongest of the Deccan sultanates that succeeded the Bahmani kingdom, a Muslim power of the western Deccan."
+},
+{
+"name": "Golconda",
+"family": "islamic",
+"capital": "Golconda",
+"blurb": "The Qutb Shahi sultanate of Golconda in the eastern Deccan, a Muslim state famed for its diamonds and its formidable fortress capital."
+},
+{
+"name": "Ceylon (Saylan)",
+"family": "indic",
+"capital": "Kotte",
+"blurb": "Saylan is Ceylon. Its Sinhalese realm fragmented after 1521 into Kotte, Sitawaka, and other kingdoms as the Portuguese gained a coastal foothold."
+},
+{
+"name": "Crimean Khanate",
+"family": "steppe",
+"capital": "Salaçıq",
+"blurb": "The Crimean Khanate under the Giray dynasty, a Golden Horde successor and Ottoman vassal since 1475, raiding the Pontic steppe for slaves."
+},
+{
+"name": "Orissa",
+"family": "indic",
+"capital": "Cuttack",
+"blurb": "The Gajapati kingdom of Odisha under Prataparudra Deva, a Hindu state on India's eastern coast and last great power of the Kalinga tradition."
+},
+{
+"name": "Oman",
+"family": "islamic",
+"capital": "Nizwa",
+"blurb": "Interior Oman under Ibadi and Nabhani rule, while Portugal held the coastal ports of Muscat and Sohar, seized from 1507."
+},
+{
+"name": "Bidar",
+"family": "islamic",
+"capital": "Bidar",
+"blurb": "The Barid Shahi sultanate of Bidar, smallest of the Deccan sultanates carved from the Bahmani kingdom, ruled by the former Bahmani ministers."
+},
+{
+"name": "Aceh Sultanate",
+"family": "islamic",
+"capital": "Banda Aceh",
+"blurb": "The Sultanate of Aceh on northern Sumatra, a rising Muslim power and militant rival of Portuguese Malacca, expanding its hold over the pepper ports after taking"
+}
+]
+}

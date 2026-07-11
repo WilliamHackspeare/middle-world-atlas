@@ -1,0 +1,171 @@
+{
+"assignments": [
+{"gid": 0, "owner": "Tibet", "conf": "low"},
+{"gid": 1, "owner": "Tibet", "conf": "high"},
+{"gid": 2, "owner": "Kashmir and Ladakh", "conf": "low"},
+{"gid": 4, "owner": "STATELESS", "conf": "high"},
+{"gid": 59, "owner": "Arakan (Launggyet)", "conf": "low"},
+{"gid": 65, "owner": "Sultanate of Lakhnauti", "conf": "low"},
+{"gid": 60, "owner": "Sultanate of Lakhnauti", "conf": "low"},
+{"gid": 62, "owner": "Sultanate of Lakhnauti", "conf": "high"},
+{"gid": 63, "owner": "Kamata Kingdom", "conf": "high"},
+{"gid": 64, "owner": "Gour Kingdom (Sylhet)", "conf": "high"},
+{"gid": 61, "owner": "Sultanate of Lakhnauti", "conf": "low"},
+{"gid": 66, "owner": "Sultanate of Lakhnauti", "conf": "low"},
+{"gid": 81, "owner": "STATELESS", "conf": "low"},
+{"gid": 84, "owner": "STATELESS", "conf": "low"},
+{"gid": 75, "owner": "STATELESS", "conf": "low"},
+{"gid": 76, "owner": "STATELESS", "conf": "low"},
+{"gid": 91, "owner": "STATELESS", "conf": "low"},
+{"gid": 72, "owner": "STATELESS", "conf": "low"},
+{"gid": 74, "owner": "STATELESS", "conf": "low"},
+{"gid": 78, "owner": "STATELESS", "conf": "low"},
+{"gid": 90, "owner": "STATELESS", "conf": "low"},
+{"gid": 83, "owner": "STATELESS", "conf": "low"},
+{"gid": 85, "owner": "STATELESS", "conf": "low"},
+{"gid": 87, "owner": "STATELESS", "conf": "low"},
+{"gid": 88, "owner": "STATELESS", "conf": "low"},
+{"gid": 73, "owner": "STATELESS", "conf": "low"},
+{"gid": 77, "owner": "STATELESS", "conf": "low"},
+{"gid": 80, "owner": "STATELESS", "conf": "low"},
+{"gid": 86, "owner": "STATELESS", "conf": "low"},
+{"gid": 79, "owner": "STATELESS", "conf": "low"},
+{"gid": 82, "owner": "STATELESS", "conf": "low"},
+{"gid": 89, "owner": "STATELESS", "conf": "low"},
+{"gid": 209, "owner": "Rajput kingdoms", "conf": "high"},
+{"gid": 221, "owner": "Paramara Kingdom (Malwa)", "conf": "low"},
+{"gid": 196, "owner": "Minor Hindu kingdoms", "conf": "high"},
+{"gid": 198, "owner": "Sultanate of Delhi", "conf": "high"},
+{"gid": 201, "owner": "Sultanate of Delhi", "conf": "low"},
+{"gid": 218, "owner": "Minor Hindu kingdoms", "conf": "high"},
+{"gid": 211, "owner": "Minor Hindu kingdoms", "conf": "high"},
+{"gid": 206, "owner": "Orissa", "conf": "high"},
+{"gid": 200, "owner": "Minor Hindu kingdoms", "conf": "low"},
+{"gid": 199, "owner": "Pandya state", "conf": "high"},
+{"gid": 210, "owner": "Minor Hindu kingdoms", "conf": "high"},
+{"gid": 207, "owner": "Sultanate of Delhi", "conf": "low"},
+{"gid": 213, "owner": "STATELESS", "conf": "high"},
+{"gid": 205, "owner": "Sultanate of Lakhnauti", "conf": "high"},
+{"gid": 216, "owner": "Kamata Kingdom", "conf": "low"},
+{"gid": 215, "owner": "STATELESS", "conf": "low"},
+{"gid": 208, "owner": "Kashmir and Ladakh", "conf": "high"},
+{"gid": 225, "owner": "Kangra and hill states", "conf": "high"},
+{"gid": 219, "owner": "Khasa Malla Kingdom", "conf": "low"},
+{"gid": 227, "owner": "Sultanate of Delhi", "conf": "high"},
+{"gid": 226, "owner": "Kashmir and Ladakh", "conf": "high"},
+{"gid": 228, "owner": "Sultanate of Delhi", "conf": "high"},
+{"gid": 223, "owner": "Minor Hindu kingdoms", "conf": "high"},
+{"gid": 214, "owner": "STATELESS", "conf": "high"},
+{"gid": 217, "owner": "Kangleipak (Manipur)", "conf": "low"},
+{"gid": 212, "owner": "STATELESS", "conf": "high"},
+{"gid": 197, "owner": "STATELESS", "conf": "high"},
+{"gid": 203, "owner": "STATELESS", "conf": "low"},
+{"gid": 204, "owner": "Twipra Kingdom", "conf": "low"},
+{"gid": 224, "owner": "STATELESS", "conf": "high"},
+{"gid": 222, "owner": "Minor Hindu kingdoms", "conf": "high"},
+{"gid": 202, "owner": "Sultanate of Delhi", "conf": "high"},
+{"gid": 220, "owner": "Minor Hindu kingdoms", "conf": "low"},
+{"gid": 195, "owner": "Pandya state", "conf": "high"},
+{"gid": 374, "owner": "Jaffna Kingdom", "conf": "low"},
+{"gid": 372, "owner": "Sinhalese kingdom", "conf": "low"},
+{"gid": 371, "owner": "Jaffna Kingdom", "conf": "high"},
+{"gid": 378, "owner": "Sinhalese kingdom", "conf": "high"},
+{"gid": 375, "owner": "Sinhalese kingdom", "conf": "high"},
+{"gid": 373, "owner": "Sinhalese kingdom", "conf": "high"},
+{"gid": 377, "owner": "Sinhalese kingdom", "conf": "high"},
+{"gid": 376, "owner": "Sinhalese kingdom", "conf": "high"},
+{"gid": 379, "owner": "Sinhalese kingdom", "conf": "high"},
+{"gid": 420, "owner": "Khasa Malla Kingdom", "conf": "high"},
+{"gid": 415, "owner": "STATELESS", "conf": "low"},
+{"gid": 418, "owner": "Khasa Malla Kingdom", "conf": "low"},
+{"gid": 417, "owner": "Nepal (Malla)", "conf": "high"},
+{"gid": 421, "owner": "Khasa Malla Kingdom", "conf": "high"},
+{"gid": 419, "owner": "Khasa Malla Kingdom", "conf": "low"},
+{"gid": 416, "owner": "Tirhut (Karnat)", "conf": "high"},
+{"gid": 429, "owner": "STATELESS", "conf": "low"},
+{"gid": 434, "owner": "Sultanate of Delhi", "conf": "high"},
+{"gid": 430, "owner": "Sultanate of Delhi", "conf": "high"},
+{"gid": 433, "owner": "Chagatai Khanate", "conf": "low"},
+{"gid": 431, "owner": "Kashmir and Ladakh", "conf": "low"},
+{"gid": 432, "owner": "Kashmir and Ladakh", "conf": "low"},
+{"gid": 435, "owner": "Sultanate of Delhi", "conf": "low"}
+],
+"new_polities": [
+{
+"name": "Sultanate of Lakhnauti",
+"family": "islamic",
+"capital": "Lakhnauti (Gaur)",
+"blurb": "Bengal sultanate of the Balbanid house, independent of Delhi by 1300 CE under Rukn al-Din Kaikaus and then Shams al-Din Firuz Shah, ruling from Lakhnauti and expanding into eastern Bengal."
+},
+{
+"name": "Rajput kingdoms",
+"family": "indic",
+"blurb": "Rajput clan kingdoms of Rajasthan, the Chahamanas of Ranthambore, Guhilas of Chittor, Rathores of Marwar, and Bhatis of Jaisalmer, facing Alauddin Khalji's sieges after 1299 CE."
+},
+{
+"name": "Paramara Kingdom (Malwa)",
+"family": "indic",
+"capital": "Dhar",
+"blurb": "The old Paramara kingdom of Malwa seated at Dhar, a shadow of Bhoja's 11th century CE realm, annexed by Alauddin Khalji's Delhi in 1305 CE."
+},
+{
+"name": "Khasa Malla Kingdom",
+"family": "indic",
+"capital": "Sinja",
+"blurb": "Khasa kingdom of the Karnali basin ruled from Sinja, dominating western Nepal and reaching into Kumaon and western Tibet, its kings leaving inscriptions as far afield as Bodh Gaya."
+},
+{
+"name": "Nepal (Malla)",
+"family": "indic",
+"capital": "Bhaktapur",
+"blurb": "The Nepal Mandala of the Kathmandu Valley under the early Malla kings, a wealthy Newar realm of temple cities ruled by Ananta Malla around 1300 CE, harried by Khasa raids from the west."
+},
+{
+"name": "Tirhut (Karnat)",
+"family": "indic",
+"capital": "Simraongarh",
+"blurb": "Karnat dynasty kingdom of Mithila ruled from Simraongarh, holding the plains north of the Ganges between Delhi's domains and the Himalaya until Delhi destroyed it in 1324 CE."
+},
+{
+"name": "Kamata Kingdom",
+"family": "indic",
+"capital": "Kamatapur",
+"blurb": "Successor state to old Kamarupa, ruling the western Brahmaputra valley and northern Bengal from Kamatapur, with the young Ahom and Chutiya states upriver to its east."
+},
+{
+"name": "Gour Kingdom (Sylhet)",
+"family": "indic",
+"capital": "Gour (Sylhet)",
+"blurb": "Hindu kingdom of Srihatta under Raja Gour Govinda, conquered in 1303 CE by Bengal Muslim forces accompanied by the Sufi saint Shah Jalal."
+},
+{
+"name": "Twipra Kingdom",
+"family": "seasia",
+"blurb": "Tibeto-Burman kingdom of the Tripuri kings east of the Bengal delta, chronicled in the Rajmala, ruling hill country between Bengal and the Burmese frontier."
+},
+{
+"name": "Kangleipak (Manipur)",
+"family": "seasia",
+"capital": "Kangla",
+"blurb": "Meitei kingdom of the Imphal valley, its kings recorded in the Cheitharol Kumbaba chronicle, ruling wet-rice lands ringed by independent hill tribes."
+},
+{
+"name": "Arakan (Launggyet)",
+"family": "seasia",
+"capital": "Launggyet",
+"blurb": "Arakanese Buddhist kingdom of the Launggyet dynasty on the Bay of Bengal coast, independent between broken Pagan and Bengal, its influence reaching the Chittagong coast."
+},
+{
+"name": "Jaffna Kingdom",
+"family": "indic",
+"capital": "Nallur",
+"blurb": "Tamil kingdom of the Aryacakravarti dynasty in northern Sri Lanka, controlling the Palk Strait pearl fisheries and the Vanni chieftaincies, aligned with Pandya power."
+},
+{
+"name": "Kangra and hill states",
+"family": "indic",
+"capital": "Kangra",
+"blurb": "Rajput kingdoms of the western Himalayan foothills, Katoch-ruled Kangra chief among them with Chamba and Kullu, holding hill forts above the plains of Delhi's Punjab."
+}
+]
+}

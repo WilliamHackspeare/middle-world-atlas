@@ -1,0 +1,307 @@
+{
+"era_title": "Empires on the Eve of War",
+"era_narrative": "In 1938 the interwar order is cracking. Atatürk dies in Kemalist Turkey, Britain and France hold the Levant as restive mandates, and Italy digests conquered Ethiopia. Oil flows from Saudi wells for the first time while Reza Shah's Iran modernizes by decree. Stalin's purges convulse the USSR and its Central Asian republics. In India, Congress ministries govern provinces under the British Raj. Japan's invasion of China takes Wuhan and Canton, driving Chiang Kai-shek's government to Chongqing, while the Dutch Indies, French Indochina, and Siam mark out the colonial and independent southeast.",
+"polities": [
+{
+"name": "Republic of China",
+"family": "sinic",
+"capital": "Chongqing (wartime)",
+"blurb": "Chiang Kai-shek's Nationalist government, still leaning on regional warlords, fights Japan's full-scale invasion. Wuhan and Canton fell in October 1938 and the "
+},
+{
+"name": "British Raj",
+"family": "colonial",
+"capital": "New Delhi",
+"blurb": "Crown rule over the subcontinent. Under the 1935 Act, elected Congress ministries have run most provinces since 1937 while Britain keeps defense and foreign aff"
+},
+{
+"name": "Soviet Union",
+"family": "colonial",
+"capital": "Moscow",
+"blurb": "Stalin's USSR spans Central Asia and the Caucasus. The Great Purge peaks in 1938, collectivization has remade the steppe, and Soviet troops clash with Japan at "
+},
+{
+"name": "Saudi Arabia",
+"family": "islamic",
+"capital": "Riyadh",
+"blurb": "Ibn Saud's kingdom, unified in 1932 from Nejd and Hejaz. In March 1938 the Dammam No. 7 well strikes commercial oil, beginning the transformation of Arabian pow"
+},
+{
+"name": "Xinjiang",
+"family": "sinic",
+"capital": "Ürümqi (Dihua)",
+"blurb": "Nominally a Chinese province, actually the fief of warlord Sheng Shicai, who rules with Soviet advisers, loans, and troops. Moscow's influence here approaches o"
+},
+{
+"name": "Iran",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "Reza Shah Pahlavi's modernizing autocracy: the Trans-Iranian Railway is completed in 1938, secular courts and dress codes remake society, and the state balances"
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "De facto independent under the Reting Rinpoche's regency. The search for the 14th Dalai Lama has found a boy in Amdo, and Lhasa guards its autonomy between Brit"
+},
+{
+"name": "Emirate of the Al Sha'lan (Rwala)",
+"family": "islamic",
+"blurb": "Bedouin emirate of the Rwala camel nomads under the Al Sha'lan dynasty, ranging the Syrian and northern Arabian desert between French mandate authority and Ibn "
+},
+{
+"name": "Italian East Africa (Ethiopia)",
+"family": "colonial",
+"capital": "Addis Ababa",
+"blurb": "Ethiopia under Italian occupation since 1936, folded into Africa Orientale Italiana. Haile Selassie is in exile, and Arbegnoch patriot guerrillas keep resistanc"
+},
+{
+"name": "Dutch East Indies",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "The Netherlands' vast island colony, rich in oil, rubber, and tin. Nationalist leaders like Sukarno sit in internal exile while Japan eyes the archipelago's res"
+},
+{
+"name": "Anglo-Egyptian Sudan",
+"family": "colonial",
+"capital": "Khartoum",
+"blurb": "A condominium in name, British-run in practice since 1899. Cotton schemes on the Gezira plain anchor the economy, and an educated Sudanese elite is beginning to"
+},
+{
+"name": "Mongolian People's Republic",
+"family": "steppe",
+"capital": "Ulaanbaatar",
+"blurb": "Soviet satellite where strongman Choibalsan drives the 1937-39 purge devastating the Buddhist clergy and old elite. Soviet troops garrison the country against J"
+},
+{
+"name": "Afghanistan",
+"family": "iranic",
+"capital": "Kabul",
+"blurb": "Kingdom of Zahir Shah, with real power held by his uncles led by Prime Minister Hashim Khan. Cautious modernization and strict neutrality keep the buffer state "
+},
+{
+"name": "Kingdom of Iraq",
+"family": "islamic",
+"capital": "Baghdad",
+"blurb": "Independent since 1932 but bound to Britain by treaty, bases, and oil concessions, as the dataset's British tag reflects. King Ghazi reigns amid coup politics a"
+},
+{
+"name": "Tanganyika Territory",
+"family": "colonial",
+"capital": "Dar es Salaam",
+"blurb": "Former German East Africa, held by Britain as a League of Nations mandate. Sisal plantations lead exports, and Nazi Germany's demands for colonial restitution h"
+},
+{
+"name": "Kenya Colony",
+"family": "colonial",
+"capital": "Nairobi",
+"blurb": "British settler colony where white highland farmers hold the best land. African political associations, including Kikuyu activists, press grievances over land a"
+},
+{
+"name": "Siam",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "Constitutional monarchy since 1932, Southeast Asia's only uncolonized state. In December 1938 Phibunsongkhram becomes premier, steering toward militarist nation"
+},
+{
+"name": "Italian Somaliland",
+"family": "colonial",
+"capital": "Mogadishu",
+"blurb": "Italy's Somali colony, since 1936 a province of Africa Orientale Italiana. Mogadishu serves as port and administrative hub for the enlarged East African empire."
+},
+{
+"name": "Hejaz",
+"family": "islamic",
+"capital": "Mecca",
+"blurb": "The dataset still shows the Hashemite kingdom, but Ibn Saud conquered the Hejaz in 1924-25. By 1938 Mecca and Medina are Saudi provinces, and the hajj is the ki"
+},
+{
+"name": "French Mandate of Syria and Lebanon",
+"family": "colonial",
+"capital": "Beirut (High Commission)",
+"blurb": "French League of Nations mandate run from Beirut. The 1936 independence treaty dies unratified in Paris, and France cedes Alexandretta to Turkey in 1938-39, emb"
+},
+{
+"name": "Turkey",
+"family": "islamic",
+"capital": "Ankara",
+"blurb": "Kemalist republic, secularized and reformed at speed. Atatürk dies on 10 November 1938 and İsmet İnönü succeeds him, holding to neutrality as Europe slides towa"
+},
+{
+"name": "Sultanate of Muscat and Oman",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "Sultan Said bin Taimur's coastal realm, independent in form but under British protection and advisers, as the dataset's British tag records. Muscat guards the a"
+},
+{
+"name": "Imamate of Oman (interior)",
+"family": "islamic",
+"capital": "Nizwa",
+"blurb": "The tribal interior under Ibadi Imam Muhammad al-Khalili, autonomous from Muscat under the 1920 Treaty of Seeb while Britain oversees the coast from outside."
+},
+{
+"name": "Aden Colony and Protectorate",
+"family": "colonial",
+"capital": "Aden",
+"blurb": "Britain's foothold in south Arabia. Aden became a Crown Colony in 1937 after separation from British India, its bunkering port ringed by treaty-bound protectora"
+},
+{
+"name": "Kingdom of Yemen",
+"family": "islamic",
+"capital": "Sanaa",
+"blurb": "Mutawakkilite kingdom of Imam Yahya, a fiercely isolationist Zaydi state. The 1934 Treaty of Taif fixed the Saudi border after defeat, and the imam resists Brit"
+},
+{
+"name": "Kingdom of Egypt",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Nominally independent under young King Farouk. The 1936 Anglo-Egyptian Treaty keeps British troops on the Suez Canal, and the Wafd party duels the palace for co"
+},
+{
+"name": "British Malaya",
+"family": "colonial",
+"capital": "Singapore",
+"blurb": "British-ruled peninsula of the Straits Settlements and Malay states, producing much of the world's rubber and tin. The Singapore naval base, completed in 1938, "
+},
+{
+"name": "French Indochina",
+"family": "colonial",
+"capital": "Hanoi",
+"blurb": "France's Southeast Asian federation of Vietnam, Cambodia, and Laos. Popular Front reforms are receding, repression of nationalists resumes, and Japan's war in C"
+},
+{
+"name": "Laos (French protectorate)",
+"family": "seasia",
+"capital": "Vientiane",
+"blurb": "French protectorate administered from Vientiane, while King Sisavang Vong reigns at Luang Prabang over the northern kingdom. A lightly run backwater of Indochin"
+},
+{
+"name": "Armenian SSR",
+"family": "colonial",
+"capital": "Yerevan",
+"blurb": "Soviet Armenia, a full union republic since 1936. The Great Purge strikes its party and intelligentsia hard in 1937-38 even as Yerevan industrializes under the "
+},
+{
+"name": "Cambodia (French protectorate)",
+"family": "seasia",
+"capital": "Phnom Penh",
+"blurb": "Protectorate under King Sisowath Monivong within French Indochina. The Japanese overlordship in this dataset is premature: Japan's forces arrive only in 1940-41"
+},
+{
+"name": "Nepal",
+"family": "tibetan",
+"capital": "Kathmandu",
+"blurb": "Independent Himalayan kingdom run by the hereditary Rana prime ministers, with Juddha Shumsher in power. Gurkha recruitment ties it to British India, whose 1923"
+},
+{
+"name": "British Somaliland",
+"family": "colonial",
+"capital": "Berbera",
+"blurb": "British protectorate on the Gulf of Aden, a camel and livestock economy administered on a shoestring, now bordered on three sides by Italy's East African empire"
+},
+{
+"name": "Uganda Protectorate",
+"family": "colonial",
+"capital": "Entebbe",
+"blurb": "British protectorate governed through the Buganda kingdom and other native rulers. Cotton and coffee grown by African smallholders, not settlers, drive its econ"
+},
+{
+"name": "Italian Eritrea",
+"family": "colonial",
+"capital": "Asmara",
+"blurb": "Italy's oldest colony and the staging ground of the 1935-36 Ethiopian conquest. Asmara booms with Italian settlers and industry as the northern hub of Africa Or"
+},
+{
+"name": "Ha'il (Jabal Shammar)",
+"family": "islamic",
+"capital": "Ha'il",
+"blurb": "The Rashidi emirate of Jabal Shammar shown here fell to Ibn Saud in 1921. By 1938 Ha'il is a Saudi provincial town, its once-dominant dynasty absorbed into the "
+},
+{
+"name": "Trucial States",
+"family": "islamic",
+"blurb": "Gulf sheikhdoms from Abu Dhabi to Ras al-Khaimah, bound by truce treaties with Britain. The pearling economy has collapsed in the 1930s, and imperial air routes"
+},
+{
+"name": "Trucial States (British protection)",
+"family": "islamic",
+"blurb": "The same sheikhdoms viewed as British dependencies: exclusive treaties give Britain control of their foreign relations, run from the Gulf Residency, with oil co"
+},
+{
+"name": "Cochinchina",
+"family": "colonial",
+"capital": "Saigon",
+"blurb": "Directly ruled French colony around Saigon and the Mekong delta, the rice-exporting core of Indochina. The dataset's Japanese tag is early: Japan occupies Indoc"
+},
+{
+"name": "British Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "Crown colony with an elected State Council under the Donoughmore constitution, the first Asian territory with universal suffrage (1931). Tea, rubber, and coconu"
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "Himalayan kingdom under Jigme Wangchuck. The 1910 Treaty of Punakha lets British India guide its external affairs while the Druk monarchy rules a largely closed"
+},
+{
+"name": "Yishuv (Mandatory Palestine)",
+"family": "colonial",
+"blurb": "No Israel exists in 1938; this polygon marks the Jewish Yishuv within British Palestine, grown by immigration from Europe, amid the Arab Revolt and the Peel and"
+},
+{
+"name": "Mandatory Palestine",
+"family": "colonial",
+"capital": "Jerusalem",
+"blurb": "British League of Nations mandate convulsed by the 1936-39 Arab Revolt. The 1937 Peel partition plan and 1938 Woodhead review leave Britain caught between Arab "
+},
+{
+"name": "French Somaliland",
+"family": "colonial",
+"capital": "Djibouti",
+"blurb": "France's colony at the Bab el-Mandeb. Djibouti's port and the railway to Addis Ababa make it the commercial windpipe of Italian-occupied Ethiopia, and Italy cov"
+},
+{
+"name": "British Cyprus",
+"family": "colonial",
+"capital": "Nicosia",
+"blurb": "The dataset's United Kingdom sliver is Cyprus, a Crown Colony since 1925. Britain governs directly after the 1931 Greek Cypriot revolt led to suspended constitu"
+},
+{
+"name": "Qatar",
+"family": "islamic",
+"capital": "Doha",
+"blurb": "Sheikhdom of Abdullah bin Jassim Al Thani. Pearling has collapsed, and drilling begins at Dukhan in 1938 under the 1935 oil concession, striking oil the next ye"
+},
+{
+"name": "Qatar (British protection)",
+"family": "islamic",
+"capital": "Doha",
+"blurb": "The same sheikhdom as a British dependency: the 1916 treaty places Qatar's defense and foreign relations under Britain, managed through the Persian Gulf Residen"
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "Small Malay sultanate on Borneo under a British Resident. The Seria oilfield, found in 1929, is turning a shrunken realm into one of the empire's valuable petro"
+},
+{
+"name": "Northern Rhodesia",
+"family": "colonial",
+"capital": "Lusaka",
+"blurb": "British protectorate whose Copperbelt mines boom through the late 1930s. Only a sliver enters this frame; the 1935 miners' strike signaled rising African labor "
+},
+{
+"name": "India",
+"family": "colonial",
+"blurb": "Tiny dataset fragment labeled India. In 1938 the subcontinent is governed as the British Raj; no separate Indian state exists until 1947."
+},
+{
+"name": "Hong Kong",
+"family": "colonial",
+"capital": "Victoria",
+"blurb": "British Crown Colony and entrepot. After Canton falls to Japan in October 1938, refugees pour in and the colony becomes a nervous window on the China war."
+}
+]
+}

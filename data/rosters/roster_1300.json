@@ -1,0 +1,229 @@
+{
+"era_title": "The World the Mongols Made",
+"era_narrative": "In 1300 the Mongol world order defined the frame. Four khanates, the Golden Horde, Ghazan's newly Muslim Ilkhanate, Chagatai, and the Great Khan's Yuan, stretched from the Volga to the Pacific. Mamluk Egypt held the Levant against them, while Christian Makuria, Alodia, and Ethiopia guarded the Nile and the highlands. Alauddin Khalji's Delhi Sultanate drove into Gujarat and Rajasthan above Hindu Pandya lands and Buddhist Sri Lanka. Eastward lay Tibet's Sakya lamas, a broken Pagan, Sukhothai, Angkor, Dai Viet, and Champa, with Srivijaya fading as Majapahit rose over Java.",
+"polities": [
+{
+"name": "Great Khanate (Yuan)",
+"family": "steppe",
+"capital": "Dadu (Khanbaliq)",
+"blurb": "The Yuan realm of Temur Khan, Kublai's grandson and successor, senior of the Mongol khanates, ruling China and Mongolia and claiming nominal headship of the who"
+},
+{
+"name": "Ilkhanate",
+"family": "steppe",
+"capital": "Tabriz",
+"blurb": "Mongol Ilkhanate of Persia and Iraq under Ghazan Khan, who adopted Islam in 1295. Locked in a long war with Mamluk Egypt over Syria."
+},
+{
+"name": "Chagatai Khanate",
+"family": "steppe",
+"capital": "Almaliq",
+"blurb": "Central Asian Mongol khanate under Duwa, spanning Transoxiana to the Tarim, straddling the caravan towns and the open steppe."
+},
+{
+"name": "Sultanate of Delhi",
+"family": "islamic",
+"capital": "Delhi",
+"blurb": "Turco-Afghan sultanate under Alauddin Khalji, repelling Chagatai Mongol raids while seizing Gujarat and turning on the Rajput forts of Ranthambore and Chittor."
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Sakya",
+"blurb": "Tibetan plateau governed by the Sakya school under Mongol Yuan overlordship, bound to Khanbaliq by the patron-priest relationship."
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "A dataset label for Sudanic and Sahelian cereal-farming peoples. The frame shows its eastern end, farming and herding communities of the upper Nile and Horn int"
+},
+{
+"name": "Bantu peoples",
+"family": "african",
+"blurb": "Bantu-speaking farming and herding communities of East and Central Africa, organized in villages and chiefdoms rather than a unified polity."
+},
+{
+"name": "Minor Hindu kingdoms",
+"family": "indic",
+"blurb": "Hindu states of the Deccan and the western coast, the Yadavas of Devagiri, Kakatiyas of Warangal, and Hoysalas among them, already targets of Delhi's southern r"
+},
+{
+"name": "Khanate of the Golden Horde",
+"family": "steppe",
+"capital": "Sarai",
+"blurb": "Western Mongol khanate under Toqta, ruling the Pontic-Caspian steppe from Sarai; its southern edge reached into the Caucasus."
+},
+{
+"name": "Pagan",
+"family": "seasia",
+"capital": "Bagan",
+"blurb": "The Burmese kingdom of Pagan, broken by Mongol invasions in the 1280s and reduced to a rump as rival lords divided the Irrawaddy."
+},
+{
+"name": "Srivijaya Empire",
+"family": "austronesian",
+"blurb": "Once the great Sumatran maritime power seated at Palembang, by 1300 a spent force, its trade and vassals lost to Javanese expansion and earlier Chola raids."
+},
+{
+"name": "Mamluk Sultanate",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Mamluk sultanate of Egypt and Syria, the Islamic world's shield against the Mongols, soon to crush an Ilkhanid invasion at Marj al-Saffar in 1303."
+},
+{
+"name": "Sukhothai",
+"family": "seasia",
+"capital": "Sukhothai",
+"blurb": "Early Thai kingdom risen under Ram Khamhaeng, a center of Theravada Buddhism and of the young Thai script, holding a loose overlordship over Menam and Mekong to"
+},
+{
+"name": "Sultanate of Rum (Seljuk)",
+"family": "islamic",
+"capital": "Konya",
+"blurb": "The Anatolian Seljuk sultanate of Rum, now a fading Ilkhanid vassal fracturing into Turkish beyliks, among them the infant Ottoman state."
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"blurb": "The Christian Solomonic empire of the Ethiopian highlands, restored in 1270, ruled from a mobile court and pressing against Muslim frontier sultanates."
+},
+{
+"name": "Hadramaut",
+"family": "islamic",
+"blurb": "The Hadramawt coast of southern Arabia, a Muslim region of port towns and valley settlements tied into Indian Ocean trade."
+},
+{
+"name": "Kashmir and Ladakh",
+"family": "tibetan",
+"capital": "Srinagar",
+"blurb": "Himalayan kingdoms: Hindu-ruled Kashmir under its last local dynasty before Muslim rule, and Buddhist Ladakh in the high Indus valley."
+},
+{
+"name": "Makuria",
+"family": "nile",
+"capital": "Dongola",
+"blurb": "Christian Nubian kingdom of Makuria on the Nile, in steep decline under Mamluk pressure and internal dynastic strife."
+},
+{
+"name": "Islamic city-states",
+"family": "islamic",
+"blurb": "Muslim trading towns of the Somali and Swahili coasts, Mogadishu and Kilwa among them, autonomous port city-states linking African gold and ivory to Arabian and"
+},
+{
+"name": "Khmer Empire",
+"family": "seasia",
+"capital": "Angkor",
+"blurb": "The Khmer empire of Angkor, still vast though past its peak, visited by the Yuan envoy Zhou Daguan around 1296."
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Thang Long",
+"blurb": "Vietnamese kingdom under the Tran dynasty, fresh from repelling three Mongol invasions, the last at Bach Dang in 1288."
+},
+{
+"name": "Yemen",
+"family": "islamic",
+"capital": "Taiz",
+"blurb": "The Rasulid sultanate of Yemen, wealthy from Red Sea and Indian Ocean trade, with a cultured court at Taiz and the learned city of Zabid."
+},
+{
+"name": "Kediri",
+"family": "austronesian",
+"capital": "Trowulan (Majapahit)",
+"blurb": "Eastern Java, heartland of the old Kediri realm overthrown in 1293 by Majapahit, the rising Hindu-Buddhist power now dominating the island."
+},
+{
+"name": "Minor Hindu and Buddhist kingdoms",
+"family": "austronesian",
+"blurb": "The dataset's label for Borneo's coastal polities, Hindu-Buddhist harbor states such as Po-ni, forerunner of Brunei, tied by trade to Java and the Chinese marke"
+},
+{
+"name": "Orissa",
+"family": "indic",
+"capital": "Cuttack",
+"blurb": "The Eastern Ganga kingdom of Odisha, a Hindu power on the Bay of Bengal, builder of the great temples at Puri and Konark."
+},
+{
+"name": "Muscat",
+"family": "islamic",
+"blurb": "Oman under the Nabhani dynasty of Bahla, its coastal ports, Qalhat chief among them, dominated by the merchant kingdom of Hormuz and tied into Indian Ocean trad"
+},
+{
+"name": "Alodia",
+"family": "nile",
+"capital": "Soba",
+"blurb": "Christian Nubian kingdom of Alodia on the upper Nile, southernmost of the Nubian states, weakening as Arab and Muslim influence spread."
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Vijaya",
+"blurb": "The Cham kingdom on the central Vietnamese coast, a Hindu-influenced maritime state maneuvering between Dai Viet and the Khmer."
+},
+{
+"name": "Chola lands",
+"family": "indic",
+"blurb": "The Tamil Chola heartland around Thanjavur. The dynasty had fallen by 1279, and by 1300 these lands lay under Pandya rule."
+},
+{
+"name": "Aceh (Samudera Pasai)",
+"family": "islamic",
+"capital": "Pasai",
+"blurb": "Northern Sumatra, seat of Samudera Pasai, the first Muslim sultanate of the archipelago and a hub of the pepper and spice trade."
+},
+{
+"name": "Pandya state",
+"family": "indic",
+"capital": "Madurai",
+"blurb": "The Pandya kingdom of Madurai, dominant power of the Tamil south at its height, soon to be raided by Delhi's armies in 1311."
+},
+{
+"name": "Sinhalese kingdom",
+"family": "indic",
+"capital": "Kurunegala",
+"blurb": "The Buddhist Sinhalese kingdom of Sri Lanka, its capital shifted inland to Kurunegala after coastal invasions, with Tamil Jaffna rising in the north."
+},
+{
+"name": "Shewa (Ifat)",
+"family": "islamic",
+"blurb": "The dataset's Shoa, by 1300 part of the Walashma sultanate of Ifat, which absorbed the old Makhzumi Shewa in 1285, Muslim lowlands astride the caravan road to t"
+},
+{
+"name": "Byzantine Empire",
+"family": "hellenistic",
+"capital": "Constantinople",
+"blurb": "The restored Byzantine empire under Andronikos II Palaiologos, its Anatolian lands crumbling before Turkish beyliks as Ottoman power stirred."
+},
+{
+"name": "Georgia",
+"family": "hellenistic",
+"capital": "Tbilisi",
+"blurb": "The Christian kingdom of Georgia in the Caucasus, a vassal of the Mongol Ilkhanate, its old golden-age unity long fractured."
+},
+{
+"name": "Hainan",
+"family": "sinic",
+"capital": "Qiongzhou",
+"blurb": "The island of Hainan off south China, home to Han settlers and the indigenous Li, administered under the Mongol Yuan."
+},
+{
+"name": "Trebizond",
+"family": "hellenistic",
+"capital": "Trebizond",
+"blurb": "The Greek empire of Trebizond on the Black Sea coast, a Byzantine successor state thriving on Silk Road trade under the Komnenoi."
+},
+{
+"name": "Cyprus",
+"family": "hellenistic",
+"capital": "Nicosia",
+"blurb": "The Lusignan kingdom of Cyprus, chief refuge of the Crusaders after Acre fell in 1291 and a Latin Christian outpost off the Levant."
+},
+{
+"name": "Lavo",
+"family": "seasia",
+"capital": "Lopburi",
+"blurb": "Mon-Khmer kingdom of Lavo at Lopburi on the lower Chao Phraya, an old Angkorian provincial seat slipping out of the Khmer orbit, its line later feeding into the"
+}
+]
+}

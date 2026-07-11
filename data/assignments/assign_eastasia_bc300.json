@@ -1,0 +1,69 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "STATELESS", "conf": "low"},
+    {"gid": 104, "owner": "Zhangzhung Kingdom", "conf": "low"},
+    {"gid": 106, "owner": "STATELESS", "conf": "high"},
+    {"gid": 114, "owner": "Xiongnu", "conf": "low"},
+    {"gid": 101, "owner": "Qin", "conf": "high"},
+    {"gid": 111, "owner": "Yuezhi", "conf": "low"},
+    {"gid": 95, "owner": "Dian", "conf": "low"},
+    {"gid": 93, "owner": "Yue", "conf": "high"},
+    {"gid": 108, "owner": "Qin", "conf": "high"},
+    {"gid": 98, "owner": "Zhou states", "conf": "high"},
+    {"gid": 100, "owner": "Zhou states", "conf": "high"},
+    {"gid": 96, "owner": "Yelang", "conf": "low"},
+    {"gid": 103, "owner": "Zhou states", "conf": "high"},
+    {"gid": 109, "owner": "Zhou states", "conf": "high"},
+    {"gid": 116, "owner": "Yue", "conf": "high"},
+    {"gid": 112, "owner": "Zhou states", "conf": "high"},
+    {"gid": 97, "owner": "Zhou states", "conf": "high"},
+    {"gid": 99, "owner": "Qin", "conf": "high"},
+    {"gid": 107, "owner": "Yiqu", "conf": "low"},
+    {"gid": 102, "owner": "Zhou states", "conf": "high"},
+    {"gid": 92, "owner": "STATELESS", "conf": "high"},
+    {"gid": 105, "owner": "Zhou states", "conf": "high"},
+    {"gid": 110, "owner": "Zhou states", "conf": "high"},
+    {"gid": 94, "owner": "Yue", "conf": "high"},
+    {"gid": 115, "owner": "Yue", "conf": "high"},
+    {"gid": 400, "owner": "Xiongnu", "conf": "low"},
+    {"gid": 395, "owner": "Donghu", "conf": "low"},
+    {"gid": 397, "owner": "STATELESS", "conf": "low"},
+    {"gid": 398, "owner": "Xiongnu", "conf": "low"},
+    {"gid": 399, "owner": "Xiongnu", "conf": "low"},
+    {"gid": 401, "owner": "Xiongnu", "conf": "low"},
+    {"gid": 396, "owner": "Donghu", "conf": "low"},
+    {"gid": 394, "owner": "STATELESS", "conf": "low"}
+  ],
+  "new_polities": [
+    {
+      "name": "Xiongnu",
+      "family": "steppe",
+      "blurb": "Nomadic tribes of the Mongolian steppe and Ordos fringe, first noted in Chinese sources in the late 4th century BCE. In 300 BCE still a loose tribal grouping; Modu Chanyu's confederation formed only in 209 BCE."
+    },
+    {
+      "name": "Donghu",
+      "family": "steppe",
+      "blurb": "The 'Eastern Barbarians', a nomad confederation of eastern Mongolia and western Manchuria pressing on Yan's frontier around 300 BCE, later crushed by the Xiongnu under Modu Chanyu around 208 BCE."
+    },
+    {
+      "name": "Yuezhi",
+      "family": "steppe",
+      "blurb": "Powerful pastoralist people of the Hexi corridor and Gansu, controlling jade and horse trade to the Chinese states. Driven west by the Xiongnu in the 2nd century BCE, they later founded the Kushan realm."
+    },
+    {
+      "name": "Yiqu",
+      "family": "steppe",
+      "blurb": "Rong kingdom of the upper Jing valley in eastern Gansu and Ningxia, with walled towns and long wars against Qin. Weakened by 300 BCE and finally destroyed by Qin's Queen Dowager Xuan around 272 BCE."
+    },
+    {
+      "name": "Dian",
+      "family": "seasia",
+      "blurb": "Bronze Age polity of the Lake Dian basin in Yunnan, known from rich Shizhaishan burials. The Shiji dates its kingship to Zhuang Qiao around 278 BCE, but a complex chiefdom already existed by 300 BCE."
+    },
+    {
+      "name": "Yelang",
+      "family": "seasia",
+      "blurb": "Polity of the Guizhou plateau among the southwestern peoples, described in the Shiji as the largest of the region's chiefdoms. Attested by the time of Zhuang Qiao's march to Dian around 280 BCE."
+    }
+  ]
+}

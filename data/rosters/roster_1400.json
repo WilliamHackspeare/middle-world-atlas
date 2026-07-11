@@ -1,0 +1,226 @@
+{
+"era_title": "The Age of Timur",
+"era_narrative": "In 1400 one man bends the whole map: Timur, master of Iran and Central Asia from Samarkand, has sacked Delhi, wrecked the Golden Horde, and is burning Mamluk Syria; Ottoman Bayezid falls to him at Ankara in 1402. Cairo still rules Egypt, Ethiopia's Solomonic kings battle the sultanate of Ifat, and Swahili ports thrive on monsoon trade. Delhi's sultanate lies shattered while Vijayanagara holds India's south. Ming China, thirty years past the Yuan, fights the Jingnan civil war. Ayutthaya rises over Sukhothai and fading Angkor, Hồ Quý Ly usurps Đại Việt, and Majapahit's grip loosens as Melaka is founded on the strait.",
+"polities": [
+{
+"name": "Ming China",
+"family": "sinic",
+"capital": "Nanjing",
+"blurb": "The dataset keeps the Yuan 'Great Khanate' label, but the Ming dynasty had ruled China since 1368. In 1400 the Jingnan civil war raged between the Jianwen emper"
+},
+{
+"name": "Timurid Empire",
+"family": "steppe",
+"capital": "Samarkand",
+"blurb": "Timur's conquest empire at its zenith, ruling Iran and Central Asia from Samarkand. Fresh from sacking Delhi in 1398, he stormed Aleppo in 1400 and would crush "
+},
+{
+"name": "Sultanate of Delhi",
+"family": "islamic",
+"capital": "Delhi",
+"blurb": "Tughluq-ruled Turko-Afghan sultanate gutted by Timur's 1398 sack of Delhi. Under Mahmud Shah's nominal rule the provinces broke away, with Jaunpur, Gujarat, and"
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Nedong",
+"blurb": "Under the Phagmodrupa dynasty, Tibet was effectively independent by 1400; the Sakya-Mongol order had ended in the 1350s, and the Mongol suzerainty the dataset r"
+},
+{
+"name": "Chagatai Khanate (Moghulistan)",
+"family": "steppe",
+"blurb": "Eastern remnant of the Chagatai ulus, Moghulistan, holding the Tian Shan and Tarim fringes under Chinggisid khans. Timur absorbed the western half, raided the e"
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Generic atlas label for non-state farming peoples; the polygon here covers Sahel and Sudanic cultivators living in village and lineage societies beyond any king"
+},
+{
+"name": "Bantu peoples",
+"family": "african",
+"blurb": "Bantu-speaking farmers and herders across East and Central Africa, organized in chiefdoms and kin networks. On the Zimbabwe plateau their gold trade reached the"
+},
+{
+"name": "Ava and Pegu (Burma)",
+"family": "seasia",
+"capital": "Ava",
+"blurb": "The Pagan label is over a century stale by 1400. Upper Burma was ruled from Ava and the Mon delta from Pegu under Razadarit, the two locked in the Forty Years' "
+},
+{
+"name": "Srivijaya (residual)",
+"family": "austronesian",
+"blurb": "The label is anachronistic: Palembang's old thalassocracy had faded by the 1300s, its Sumatran ports under Majapahit's shadow. Around 1400 the exiled prince Par"
+},
+{
+"name": "Mamluk Sultanate",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Slave-soldier regime ruling Egypt, Syria, and the Hejaz from Cairo under the young Circassian Burji sultan Faraj. In 1400 Timur stormed Aleppo; Damascus burned "
+},
+{
+"name": "Blue Horde (Golden Horde)",
+"family": "steppe",
+"capital": "Sarai",
+"blurb": "Western wing of the Jochid ulus, the Golden Horde proper. Tokhtamysh's defeat by Timur on the Terek in 1395 wrecked Sarai and the steppe cities, leaving the kin"
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"blurb": "Solomonic Christian kingdom of the highlands under Dawit I, ruled from a mobile royal camp. It pressed the Muslim sultanate of Ifat and reached the Red Sea lane"
+},
+{
+"name": "Hadhramaut",
+"family": "islamic",
+"blurb": "Valley country of southern Arabia under local tribal sultanates, its port of al-Shihr trading frankincense and horses into the Indian Ocean; the Kathiri dynasty"
+},
+{
+"name": "Kashmir and Ladakh",
+"family": "islamic",
+"capital": "Srinagar",
+"blurb": "The Kashmir valley under the Shah Mir sultanate of Sikandar Shah, with Buddhist Ladakh a separate Tibetan-culture kingdom astride the high trade routes to Centr"
+},
+{
+"name": "Makuria",
+"family": "nile",
+"capital": "Old Dongola",
+"blurb": "Christian Nubian kingdom on the middle Nile, by 1400 a shrunken remnant after Mamluk invasions and bedouin migration; Dongola's throne had passed to Muslim rule"
+},
+{
+"name": "Swahili city-states",
+"family": "islamic",
+"blurb": "Mercantile Muslim ports of the East African coast, Kilwa, Mombasa, and Mogadishu among them, shipping gold, ivory, and mangrove timber into the Indian Ocean mon"
+},
+{
+"name": "Anatolian beyliks",
+"family": "islamic",
+"blurb": "The Seljuk label is a century dead by 1400. Central and eastern Anatolia was split among Turkoman beyliks, Karaman foremost, with the Qara Qoyunlu and Aq Qoyunl"
+},
+{
+"name": "Sukhothai",
+"family": "seasia",
+"capital": "Sukhothai",
+"blurb": "Early Tai kingdom of the upper Chao Phraya, famed a century before under Ram Khamhaeng. By 1400 it was a tributary of rising Ayutthaya, which absorbed it outrig"
+},
+{
+"name": "White Horde",
+"family": "steppe",
+"capital": "Sighnaq",
+"blurb": "Eastern Jochid wing on the Kazakh steppe, homeland of Tokhtamysh, who reunited the Horde in the 1380s before Timur shattered it; by 1400 Edigu's Manghit power b"
+},
+{
+"name": "Khmer Empire",
+"family": "seasia",
+"capital": "Angkor",
+"blurb": "The Angkorian Khmer state in late decline, its vast hydraulic capital still populous but losing wars and manpower to Ayutthaya, which would sack Angkor in 1431 "
+},
+{
+"name": "Ayutthaya",
+"family": "seasia",
+"capital": "Ayutthaya",
+"blurb": "Siamese kingdom founded in 1351 on the lower Chao Phraya, trading rice and forest goods under Ming tributary ties. By 1400 it had subordinated Sukhothai and was"
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Tây Đô",
+"blurb": "Vietnamese state at a dynastic break: in 1400 Hồ Quý Ly deposed the Trần, founded the Hồ dynasty, and renamed the realm Đại Ngu. His radical reforms could not p"
+},
+{
+"name": "Yemen (Rasulids)",
+"family": "islamic",
+"capital": "Taiz",
+"blurb": "Rasulid sultanate ruling lower Yemen from Taiz, enriched by the Aden spice transit between India and Cairo, and a leading patron of Sunni scholarship in Arabia."
+},
+{
+"name": "Majapahit",
+"family": "austronesian",
+"capital": "Trowulan",
+"blurb": "The dataset keeps the archaic Kediri label, but Java in 1400 answered to Majapahit, the Hindu-Buddhist thalassocracy ruled from Trowulan, past its Gajah Mada er"
+},
+{
+"name": "Minor Hindu and Buddhist kingdoms",
+"family": "indic",
+"blurb": "Atlas grouping for smaller Hindu and Buddhist polities outside the great empires, local dynasties ruling through temple, caste, and lineage networks across Sout"
+},
+{
+"name": "Orissa (Eastern Gangas)",
+"family": "indic",
+"capital": "Cuttack",
+"blurb": "Odisha under the Eastern Ganga dynasty, temple builders of Konark and Puri, holding the coast between Bengal and the Deccan; the Suryavamsa Gajapatis replaced t"
+},
+{
+"name": "Muscat",
+"family": "islamic",
+"blurb": "Omani harbor town in the era of Nabhani rule over the interior, drawn into the commercial orbit of Hormuz, the island kingdom that dominated Gulf trade around 1"
+},
+{
+"name": "Alwa",
+"family": "nile",
+"capital": "Soba",
+"blurb": "Southern Christian Nubian kingdom centered on Soba near the Nile confluence, weakened by Arab tribal migration and cut off from Egypt; it lingered until the Fun"
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Edirne",
+"blurb": "Bayezid the Thunderbolt's sultanate spanning the Balkans and Anatolia, victor of Nicopolis in 1396 and blockading Constantinople. Timur would crush it at Ankara"
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Vijaya",
+"blurb": "Hindu-influenced Cham kingdom of the central Vietnamese coast, ruling from Vijaya. After Che Bong Nga's raids on Thăng Long ended in 1390, it settled into marit"
+},
+{
+"name": "Tamil country (Vijayanagara)",
+"family": "indic",
+"capital": "Vijayanagara",
+"blurb": "The Chola label is over a century stale by 1400. The Tamil plains, freed from the Madurai Sultanate in the 1370s, lay under Vijayanagara, the Hindu empire domin"
+},
+{
+"name": "Samudera Pasai",
+"family": "islamic",
+"blurb": "The dataset's Aceh label is early: that sultanate coalesced around 1500. In 1400 the coast's power was Samudera Pasai, the archipelago's first Muslim sultanate,"
+},
+{
+"name": "Pandya remnants",
+"family": "indic",
+"blurb": "Rump of the ancient Pandya line in the far south, long past its 13th century power, squeezed first by the Madurai Sultanate and by 1400 overshadowed by Vijayana"
+},
+{
+"name": "Sinhalese kingdom",
+"family": "indic",
+"capital": "Gampola",
+"blurb": "Sinhalese Buddhist kingdom of the island's southwest in its Gampola era, with the Tamil kingdom of Jaffna dominant in the north; Zheng He's fleet would interven"
+},
+{
+"name": "Shewa",
+"family": "islamic",
+"blurb": "Muslim-settled Shewa plateau on Ethiopia's flank, land of the old Makhzumi sultanate, by 1400 under the Walashma sultans of Ifat and at war with Solomonic Ethio"
+},
+{
+"name": "Georgia",
+"family": "hellenistic",
+"capital": "Tbilisi",
+"blurb": "Orthodox Christian kingdom of the Caucasus under George VII, bearing the brunt of Timur's repeated invasions from 1386, which sacked Tbilisi and broke the medie"
+},
+{
+"name": "Hainan (Ming China)",
+"family": "sinic",
+"blurb": "Tropical island administered by the Ming as part of Guangdong, a frontier of Han settlement among the indigenous Li peoples and a stopover on South China Sea sh"
+},
+{
+"name": "Empire of Trebizond",
+"family": "hellenistic",
+"capital": "Trebizond",
+"blurb": "Last Byzantine splinter state, the Greek empire of the Grand Komnenoi on the Pontic coast. Manuel III paid tribute and steered between Timur and Bayezid; the ci"
+},
+{
+"name": "Kingdom of Cyprus",
+"family": "hellenistic",
+"capital": "Nicosia",
+"blurb": "Latin crusader kingdom under the Lusignan king Janus, its trade hub Famagusta held by Genoa since 1374. A Catholic outpost trading between Europe and the Mamluk"
+}
+]
+}

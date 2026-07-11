@@ -1,0 +1,293 @@
+{
+"era_title": "Empires Recede, Nations Stir",
+"era_narrative": "In 1945 Japan's surrender reorders the map. In the west sit Mandatory Palestine, Farouk's Egypt, and the Arab states of Syria, Lebanon, Iraq, Transjordan, Saudi Arabia, and Yemen, beside republican Turkey. Ethiopia stands independent amid British and French colonies across the Horn and East Africa. Iran and Afghanistan hold the plateau while the Soviet Union grips Central Asia and Mongolia. British India nears partition beside a de facto independent Tibet. The Republic of China absorbs Japan's collapse as civil war resumes and Xinjiang stirs. Eastward, Thailand, British Burma and Malaya, French Indochina in revolt, and an Indonesia proclaiming independence mark the twilight of empire.",
+"polities": [
+{
+"name": "China (Republic of China)",
+"family": "sinic",
+"capital": "Chongqing (wartime capital)",
+"blurb": "The Republic of China under Chiang Kai-shek's Nationalists. Japan surrendered in 1945, and the truce with the Communists was already unravelling into renewed ci"
+},
+{
+"name": "India",
+"family": "colonial",
+"capital": "New Delhi",
+"blurb": "The heartland of British India, still under the Raj in 1945 but on the eve of independence. Partition into India and Pakistan would follow in 1947."
+},
+{
+"name": "Soviet Union",
+"family": "colonial",
+"capital": "Moscow",
+"blurb": "The USSR, victorious in WWII, held the Central Asian and Caucasus republics within the frame. Its troops occupied northern Iran and pressed into Manchuria in 19"
+},
+{
+"name": "Saudi Arabia",
+"family": "islamic",
+"capital": "Riyadh",
+"blurb": "The Kingdom of Saudi Arabia under Ibn Saud. Oil wealth was emerging, and Ibn Saud met Roosevelt aboard USS Quincy in February 1945."
+},
+{
+"name": "Xinjiang",
+"family": "steppe",
+"capital": "Dihua (Urumqi)",
+"blurb": "A Turkic Muslim region nominally a province of the Republic of China. The Soviet-backed East Turkestan Republic held the northern Ili districts from 1944."
+},
+{
+"name": "Iran",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "Imperial Iran under the young Mohammad Reza Shah Pahlavi, occupied by Allied forces. Soviet reluctance to withdraw sparked the Azerbaijan crisis in late 1945."
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "De facto independent Tibet, governed from Lhasa under a regency for the young 14th Dalai Lama, five years before the Chinese invasion of 1950."
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"capital": "Addis Ababa",
+"blurb": "The Ethiopian Empire under Haile Selassie, restored in 1941 after Italian occupation. In 1945 it was one of Africa's few independent states and a founding membe"
+},
+{
+"name": "Indonesia",
+"family": "islamic",
+"capital": "Jakarta",
+"blurb": "Sukarno and Hatta proclaimed Indonesian independence on 17 August 1945 as Japan surrendered. The returning Dutch refused to recognize it, opening a four-year re"
+},
+{
+"name": "Pakistan",
+"family": "colonial",
+"capital": "Karachi",
+"blurb": "The Muslim-majority northwest of British India in 1945, still under the Raj. The Muslim League's demand for a separate Pakistan would be realized at partition i"
+},
+{
+"name": "Anglo-Egyptian Sudan",
+"family": "colonial",
+"capital": "Khartoum",
+"blurb": "A condominium jointly claimed by Britain and Egypt but run by British administrators. Independence would not come until 1956."
+},
+{
+"name": "Mongolia",
+"family": "steppe",
+"capital": "Ulaanbaatar",
+"blurb": "The Mongolian People's Republic, a Soviet satellite. An October 1945 plebiscite confirmed independence from China, which Chiang's government recognized soon aft"
+},
+{
+"name": "Afghanistan",
+"family": "iranic",
+"capital": "Kabul",
+"blurb": "The Kingdom of Afghanistan under Zahir Shah, a neutral Persianate monarchy that stayed out of WWII while bordered by British India and the Soviet Union."
+},
+{
+"name": "Turkey",
+"family": "islamic",
+"capital": "Ankara",
+"blurb": "The Republic of Turkey under Ismet Inonu, neutral through most of WWII before a token declaration of war in 1945 to join the UN. Soviet demands on its east loom"
+},
+{
+"name": "Burma",
+"family": "colonial",
+"capital": "Rangoon",
+"blurb": "British Burma, reconquered from Japan in 1945 as Aung San's forces switched sides. Nationalist pressure for independence, achieved in 1948, was already mounting"
+},
+{
+"name": "Tanganyika",
+"family": "colonial",
+"capital": "Dar es Salaam",
+"blurb": "British-administered Tanganyika, the former German East Africa, held as a mandate and then a UN trust territory. It merged with Zanzibar to form Tanzania in 196"
+},
+{
+"name": "Kenya",
+"family": "colonial",
+"capital": "Nairobi",
+"blurb": "The British Kenya Colony, a settler-dominated territory. Grievances over land and rule would erupt in the Mau Mau uprising the following decade."
+},
+{
+"name": "Iraq",
+"family": "islamic",
+"capital": "Baghdad",
+"blurb": "The Hashemite Kingdom of Iraq, independent since 1932 but tied to Britain by treaty. A founding member of the Arab League and the United Nations in 1945."
+},
+{
+"name": "Thailand",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "The Kingdom of Thailand, the one Southeast Asian state never colonized. Allied with Japan during the war, it repudiated its wartime declarations as Japan fell i"
+},
+{
+"name": "Italian Somaliland (British-administered)",
+"family": "colonial",
+"capital": "Mogadishu",
+"blurb": "Former Italian Somaliland, under British Military Administration since 1941. It later passed to Italian trusteeship and united with British Somaliland in 1960 t"
+},
+{
+"name": "Yemen",
+"family": "islamic",
+"capital": "Sana'a",
+"blurb": "The Mutawakkilite Kingdom of Yemen, a Zaydi imamate ruled by Imam Yahya. Isolationist and independent, it joined the Arab League in 1945."
+},
+{
+"name": "Muscat and Oman",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "The Sultanate of Muscat and Oman under Said bin Taimur, nominally independent but bound to Britain by treaty. The interior imamate remained a rival authority."
+},
+{
+"name": "Egypt",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "The Kingdom of Egypt under King Farouk, sovereign since 1922 but with British troops guarding the Suez Canal. Cairo hosted the founding of the Arab League in 19"
+},
+{
+"name": "British Malaya",
+"family": "colonial",
+"capital": "Kuala Lumpur",
+"blurb": "The Malay states and Straits Settlements, retaken from Japan in 1945 under a British Military Administration. A patchwork of sultanates that became independent "
+},
+{
+"name": "Laos",
+"family": "colonial",
+"capital": "Vientiane",
+"blurb": "A French protectorate within Indochina. As Japan collapsed in 1945, the Lao Issara movement briefly declared independence before France returned."
+},
+{
+"name": "Syria",
+"family": "islamic",
+"capital": "Damascus",
+"blurb": "The Syrian Republic, throwing off the French mandate. French bombardment of Damascus in 1945 hastened the withdrawal, and full independence came in 1946."
+},
+{
+"name": "British Somaliland",
+"family": "colonial",
+"capital": "Hargeisa",
+"blurb": "A British protectorate on the Horn, briefly overrun by Italy in 1940 and retaken in 1941. It united with the south to form Somalia in 1960."
+},
+{
+"name": "Cambodia",
+"family": "colonial",
+"capital": "Phnom Penh",
+"blurb": "A French protectorate within Indochina under King Norodom Sihanouk. Japan's 1945 occupation prompted a brief declaration of independence before France reasserte"
+},
+{
+"name": "Nepal",
+"family": "indic",
+"capital": "Kathmandu",
+"blurb": "The Kingdom of Nepal, a Hindu monarchy under the Shah kings but governed in practice by the hereditary Rana prime ministers. It was independent, with close trea"
+},
+{
+"name": "Annam",
+"family": "colonial",
+"capital": "Hue",
+"blurb": "Central Vietnam, a French protectorate under Emperor Bao Dai. He abdicated in August 1945 to Ho Chi Minh's Viet Minh, who declared the Democratic Republic of Vi"
+},
+{
+"name": "Bangladesh",
+"family": "colonial",
+"capital": "Dhaka",
+"blurb": "Muslim-majority East Bengal within British India in 1945. It became East Pakistan at the 1947 partition and won independence as Bangladesh in 1971."
+},
+{
+"name": "Uganda",
+"family": "colonial",
+"capital": "Entebbe",
+"blurb": "The British Uganda Protectorate, governed partly through the kingdom of Buganda. It remained under British rule until independence in 1962."
+},
+{
+"name": "Eritrea",
+"family": "colonial",
+"capital": "Asmara",
+"blurb": "The former Italian colony of Eritrea, under British Military Administration since 1941. Its future was unresolved in 1945, later federated with Ethiopia in 1952"
+},
+{
+"name": "Tonkin",
+"family": "colonial",
+"capital": "Hanoi",
+"blurb": "Northern Vietnam, a French protectorate. In Hanoi on 2 September 1945 Ho Chi Minh proclaimed the Democratic Republic of Vietnam as Japanese rule collapsed."
+},
+{
+"name": "Trucial States",
+"family": "islamic",
+"blurb": "The Trucial sheikhdoms of the lower Gulf, British-protected states bound by maritime truces. They federated as the United Arab Emirates only in 1971."
+},
+{
+"name": "Transjordan",
+"family": "islamic",
+"capital": "Amman",
+"blurb": "The Emirate of Transjordan under Abdullah I, a British-mandated territory. It gained full independence in 1946 and took the name Jordan in 1949."
+},
+{
+"name": "Cochin China",
+"family": "colonial",
+"capital": "Saigon",
+"blurb": "Southern Vietnam, a directly ruled French colony centered on Saigon. In 1945 it became a battleground between the returning French and the Viet Minh."
+},
+{
+"name": "Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "British Ceylon, a Buddhist-majority island colony. It gained independence peacefully in 1948 and took the name Sri Lanka in 1972."
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "The Buddhist Himalayan Kingdom of Bhutan under the Wangchuck monarchy, its external affairs guided by British India through subsidy treaties."
+},
+{
+"name": "Palestine (British Mandate)",
+"family": "colonial",
+"capital": "Jerusalem",
+"blurb": "Mandatory Palestine under British rule, with mounting tension between Arab and Jewish communities over Zionist immigration. The state of Israel would be declare"
+},
+{
+"name": "French Somaliland",
+"family": "colonial",
+"capital": "Djibouti",
+"blurb": "The French colony around the port of Djibouti, held by Vichy and blockaded until 1942. It later became the independent Republic of Djibouti in 1977."
+},
+{
+"name": "Kuwait",
+"family": "islamic",
+"capital": "Kuwait City",
+"blurb": "The Sheikhdom of Kuwait under the Al Sabah, a British-protected state. Oil exports began after the war and would transform the emirate."
+},
+{
+"name": "Lebanon",
+"family": "islamic",
+"capital": "Beirut",
+"blurb": "The Lebanese Republic, a multiconfessional state of Christians and Muslims that won independence from France in 1943. The last French troops left in 1946."
+},
+{
+"name": "Cyprus (British colony)",
+"family": "colonial",
+"capital": "Nicosia",
+"blurb": "The British Crown Colony of Cyprus, at the frame's western edge. Greek Cypriot demands for union with Greece were rising in the postwar years."
+},
+{
+"name": "Qatar",
+"family": "islamic",
+"capital": "Doha",
+"blurb": "The Sheikhdom of Qatar under the Al Thani, a British-protected state on a poor pearling peninsula. Oil exports began in 1949, remaking its fortunes."
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "The Sultanate of Brunei on Borneo, a British protectorate liberated from Japanese occupation in June 1945 by Australian forces."
+},
+{
+"name": "Northern Rhodesia",
+"family": "colonial",
+"capital": "Lusaka",
+"blurb": "British Northern Rhodesia, its economy built on the Copperbelt mines. Only its northern edge falls within the frame. It became independent Zambia in 1964."
+},
+{
+"name": "Hong Kong",
+"family": "colonial",
+"capital": "Victoria",
+"blurb": "The British Crown Colony of Hong Kong, occupied by Japan from 1941 and returned to British administration in August 1945 rather than to the Republic of China."
+}
+]
+}

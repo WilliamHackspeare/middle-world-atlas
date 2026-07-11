@@ -1,0 +1,49 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Tarim Basin kingdoms", "conf": "low"},
+    {"gid": 104, "owner": "STATELESS", "conf": "low"},
+    {"gid": 106, "owner": "Tuyuhun", "conf": "high"},
+    {"gid": 114, "owner": "Sixteen Kingdoms", "conf": "low"},
+    {"gid": 101, "owner": "Eastern Jin", "conf": "high"},
+    {"gid": 111, "owner": "Northern Liang", "conf": "low"},
+    {"gid": 95, "owner": "Eastern Jin", "conf": "low"},
+    {"gid": 93, "owner": "Eastern Jin", "conf": "high"},
+    {"gid": 108, "owner": "Sixteen Kingdoms", "conf": "high"},
+    {"gid": 98, "owner": "Eastern Jin", "conf": "high"},
+    {"gid": 100, "owner": "Eastern Jin", "conf": "high"},
+    {"gid": 96, "owner": "Eastern Jin", "conf": "low"},
+    {"gid": 103, "owner": "Sixteen Kingdoms", "conf": "low"},
+    {"gid": 109, "owner": "Sixteen Kingdoms", "conf": "high"},
+    {"gid": 116, "owner": "Eastern Jin", "conf": "high"},
+    {"gid": 112, "owner": "Sixteen Kingdoms", "conf": "high"},
+    {"gid": 97, "owner": "Eastern Jin", "conf": "high"},
+    {"gid": 99, "owner": "Eastern Jin", "conf": "high"},
+    {"gid": 107, "owner": "Sixteen Kingdoms", "conf": "high"},
+    {"gid": 102, "owner": "Eastern Jin", "conf": "high"},
+    {"gid": 92, "owner": "Hainan (Li peoples)", "conf": "high"},
+    {"gid": 105, "owner": "Sixteen Kingdoms", "conf": "high"},
+    {"gid": 110, "owner": "Sixteen Kingdoms", "conf": "high"},
+    {"gid": 94, "owner": "Eastern Jin", "conf": "high"},
+    {"gid": 115, "owner": "Eastern Jin", "conf": "high"},
+    {"gid": 400, "owner": "Rouran", "conf": "high"},
+    {"gid": 395, "owner": "Rouran", "conf": "high"},
+    {"gid": 397, "owner": "Rouran", "conf": "high"},
+    {"gid": 398, "owner": "Rouran", "conf": "high"},
+    {"gid": 399, "owner": "Rouran", "conf": "high"},
+    {"gid": 401, "owner": "Rouran", "conf": "high"},
+    {"gid": 396, "owner": "Rouran", "conf": "high"},
+    {"gid": 394, "owner": "Rouran", "conf": "low"}
+  ],
+  "new_polities": [
+    {
+      "name": "Tuyuhun",
+      "family": "steppe",
+      "blurb": "Kingdom founded by Murong Xianbei migrants around Koko Nor in the early 300s CE, ruling Qiang herders of the northeastern Tibetan plateau and taxing Silk Road byways through the Qaidam."
+    },
+    {
+      "name": "Tarim Basin kingdoms",
+      "family": "iranic",
+      "blurb": "Buddhist oasis city-states ringing the Taklamakan: Shanshan, Khotan, Kucha, Karasahr, and Kashgar. Tocharian and Saka speaking traders on the Silk Road, soon to pay tribute to the Rouran."
+    }
+  ]
+}

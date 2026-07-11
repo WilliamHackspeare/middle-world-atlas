@@ -1,0 +1,268 @@
+{
+"era_title": "Empires at the Millennium",
+"era_narrative": "At the millennium the Islamic world is split three ways. Fatimid Cairo claims the caliphate, the Shia Buyids hold Baghdad and its Abbasid figurehead, and Mahmud of Ghazni turns his cavalry toward India. Basil II's Byzantium is resurgent, with Bagratid Armenia and Georgia thriving in its orbit, while Christian Nubia and the Swahili trading towns anchor the African flank. Rajaraja Chola builds South Asia's great naval power as Rajput clans brace for Ghaznavid raids. Song China faces the Khitan Liao across a tense frontier, Angkor dominates the Mekong, and Srivijaya still commands the straits against its Javanese rival.",
+"polities": [
+{
+"name": "Song Empire",
+"family": "sinic",
+"capital": "Kaifeng",
+"blurb": "Northern Song under Emperor Zhenzong, the era's richest and most urbanized state, thriving on trade, printing, and iron, while fighting the Khitan Liao in the n"
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"blurb": "The Tibetan plateau in its age of fragmentation after the empire's collapse in 842 CE, split among local lords and kingdoms such as Guge, where a Buddhist reviv"
+},
+{
+"name": "Buyid Emirates",
+"family": "iranic",
+"capital": "Baghdad",
+"blurb": "Confederation of Daylamite Shia emirs from Iran ruling Iraq and western Persia, holding the Abbasid caliph in Baghdad as a figurehead. Under Baha al-Dawla the f"
+},
+{
+"name": "Rajput kingdoms",
+"family": "indic",
+"blurb": "Hindu warrior clans of northern and western India, heirs to the fractured Pratihara order. Mahmud of Ghazni's raids, which began on the Kabul frontier in 1000 C"
+},
+{
+"name": "Ghaznavid Emirate",
+"family": "islamic",
+"capital": "Ghazni",
+"blurb": "Turkic Muslim state under Mahmud of Ghazni (r. 998-1030), nominally loyal to the Abbasid caliph. In 1000 CE he launched the first of his devastating expeditions"
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Atlas label for Sudanic farming peoples west of the Nile, growing sorghum and millet in village societies without centralized states."
+},
+{
+"name": "Bantu peoples",
+"family": "african",
+"blurb": "Bantu-speaking farming and ironworking communities across the East African interior, expanding and absorbing older forager populations, organized in chiefdoms r"
+},
+{
+"name": "Tangut Xia (Xixia)",
+"family": "sinic",
+"blurb": "Tangut state on the Ordos frontier under Li Jiqian, breaking free of Song control while playing Song against Liao. It was formally proclaimed as the Western Xia"
+},
+{
+"name": "Srivijaya Empire",
+"family": "austronesian",
+"capital": "Palembang",
+"blurb": "Malay Buddhist thalassocracy commanding the Malacca and Sunda straits and the China trade. Around 1000 CE it fought off Javanese Medang, then faced Chola naval "
+},
+{
+"name": "Fatimid Caliphate",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Ismaili Shia caliphate ruling Egypt, the Levant, and the Hejaz from Cairo under the erratic caliph al-Hakim, the chief rival to Abbasid legitimacy and patron of"
+},
+{
+"name": "Chalukya Empire",
+"family": "indic",
+"capital": "Manyakheta",
+"blurb": "Western Chalukya empire of the Deccan, restored by Tailapa II in 973 CE. Under Satyashraya it fought Rajaraja Chola's armies in a long struggle for the peninsul"
+},
+{
+"name": "Byzantine Empire",
+"family": "hellenistic",
+"capital": "Constantinople",
+"blurb": "Resurgent East Roman empire under Basil II, grinding down Bulgaria and pushing its frontier deep into Syria, Armenia, and the Caucasus. This was its medieval ap"
+},
+{
+"name": "Khmer Empire",
+"family": "seasia",
+"capital": "Angkor",
+"blurb": "Dominant power of mainland Southeast Asia ruled from Angkor. Jayavarman V's long reign was ending in 1000 CE; the succession war that followed brought Suryavarm"
+},
+{
+"name": "Makuria",
+"family": "nile",
+"capital": "Dongola",
+"blurb": "Christian Nubian kingdom on the middle Nile, trading with Fatimid Egypt under the long-standing Baqt pact. A literate Christian society that endured into the 14"
+},
+{
+"name": "Kingdom of Dali",
+"family": "seasia",
+"capital": "Dali",
+"blurb": "Buddhist kingdom of the Bai people in Yunnan, successor to Nanzhao since 937 CE. It traded horses to Song China and bridged the Chinese and Southeast Asian worl"
+},
+{
+"name": "Pala Empire",
+"family": "indic",
+"blurb": "Buddhist Pala dynasty of Bengal and Bihar, patrons of the great monasteries of Nalanda and Vikramashila. Mahipala I (r. c. 988-1038) restored the realm after de"
+},
+{
+"name": "Buyid Emirate",
+"family": "iranic",
+"blurb": "One of the semi-independent emirates of the Buyid family confederation, which divided Iraq and western Iran among Daylamite kinsmen under a loosely acknowledged"
+},
+{
+"name": "Pechenegs",
+"family": "steppe",
+"blurb": "Turkic nomad confederation of the Pontic-Caspian steppe, raiding and trading with Kyivan Rus and Byzantium. They killed Sviatoslav of Kyiv in 972 and pressed th"
+},
+{
+"name": "Chola Empire",
+"family": "indic",
+"capital": "Thanjavur",
+"blurb": "Tamil imperial power at its zenith under Rajaraja I (r. 985-1014), conqueror of northern Sri Lanka. The great Brihadishvara temple soon rose at Thanjavur, and C"
+},
+{
+"name": "Islamic city-states",
+"family": "islamic",
+"blurb": "Muslim trading towns of the Swahili and Somali coasts such as Mogadishu, Mombasa, and Kilwa, exporting gold and ivory into Indian Ocean commercial networks."
+},
+{
+"name": "Gurjara-Pratiharas",
+"family": "indic",
+"capital": "Kannauj",
+"blurb": "Once the paramount power of northern India, now shrunken to the country around Kannauj. Weakened by Rashtrakuta wars, the dynasty was easy prey for Mahmud of Gh"
+},
+{
+"name": "Khazars",
+"family": "steppe",
+"blurb": "Remnant of the Khazar Khaganate, the Turkic steppe empire whose elite had adopted Judaism, shattered when Sviatoslav of Kyiv sacked Atil in the 960s. By 1000 CE"
+},
+{
+"name": "Liao Empire",
+"family": "sinic",
+"capital": "Shangjing",
+"blurb": "Khitan empire ruling Mongolia, Manchuria, and the Sixteen Prefectures of north China through a dual steppe-Chinese administration. Under Emperor Shengzong it fo"
+},
+{
+"name": "Kingdom of Pagan",
+"family": "seasia",
+"capital": "Pagan",
+"blurb": "Burman kingdom on the middle Irrawaddy, still one power among several in Burma. Its unification of the country came under Anawrahta after 1044 CE."
+},
+{
+"name": "Alodia (Alwa)",
+"family": "nile",
+"capital": "Soba",
+"blurb": "Southern of the two Christian Nubian kingdoms, ruling the fertile Gezira from Soba near the Nile confluence. Medieval visitors described it as richer than Makur"
+},
+{
+"name": "Hadramaut",
+"family": "islamic",
+"blurb": "Incense and trade valley of southern Arabia around Shibam and Tarim, under local rulers loosely tied to the larger Yemeni and Omani powers."
+},
+{
+"name": "Yemen",
+"family": "islamic",
+"blurb": "Politically fragmented in 1000 CE, split between the Zaydi imamate founded at Sa'da in 897 CE, the fading Ziyadid dynasty at Zabid, and contending highland lord"
+},
+{
+"name": "Kalinga",
+"family": "indic",
+"capital": "Kalinganagara",
+"blurb": "Coastal realm on the Bay of Bengal ruled by the Eastern Ganga dynasty from Kalinganagara, a maritime and temple-building culture linking India with Southeast As"
+},
+{
+"name": "Haripunjaya",
+"family": "seasia",
+"capital": "Lamphun",
+"blurb": "Mon Buddhist kingdom of the upper Ping valley in northern Thailand, an outpost of Dvaravati culture that kept its independence until Lan Na absorbed it in 1292 "
+},
+{
+"name": "Senas",
+"family": "indic",
+"blurb": "Family of Karnataka origin that settled in western Bengal, still obscure around 1000 CE. Over the following century and a half the Senas rose from Pala vassals "
+},
+{
+"name": "Bagratid Armenia",
+"family": "hellenistic",
+"capital": "Ani",
+"blurb": "Christian kingdom in its golden age under Gagik I (r. 989-1020). Ani, the city of a thousand and one churches, flourished until Byzantine annexation in 1045."
+},
+{
+"name": "Kimek-Kipchak Khaganate",
+"family": "steppe",
+"blurb": "Turkic nomad confederation of the Irtysh basin and central steppe. Its Kipchak wing later spread west to dominate the Eurasian steppe as the Cumans."
+},
+{
+"name": "Minor Hindu and Buddhist states",
+"family": "indic",
+"blurb": "Patchwork of small Hindu and Buddhist kingdoms and hill rajas recorded collectively in historical atlases, local dynasties outside the era's major imperial syst"
+},
+{
+"name": "Kingdom of Medang (East Java)",
+"family": "austronesian",
+"blurb": "Javanese Hindu-Buddhist kingdom under Dharmawangsa, who attacked Srivijaya in the 990s. Srivijayan-backed revenge destroyed his court in 1016, before Airlangga "
+},
+{
+"name": "Dai Co Viet (Annam)",
+"family": "seasia",
+"capital": "Hoa Lu",
+"blurb": "Vietnamese kingdom independent of China since 939 CE, ruled in 1000 by the Early Le dynasty from Hoa Lu. The Ly dynasty and the new capital Thang Long (Hanoi) f"
+},
+{
+"name": "Chahamanas (Chauhans)",
+"family": "indic",
+"capital": "Shakambhari",
+"blurb": "Rajput clan ruling from Shakambhari near the salt lakes of Rajasthan, one of the successor powers to Pratihara dominance, later famous under Prithviraj III."
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Vijaya",
+"blurb": "Hindu kingdom of the Cham on Vietnam's coast. After Viet forces sacked Indrapura in 982 CE, its center shifted south to Vijaya around 1000."
+},
+{
+"name": "Kingdom of Georgia",
+"family": "hellenistic",
+"capital": "Kutaisi",
+"blurb": "Bagrat III was uniting Abkhazia and the Georgian lands into a single Christian kingdom, formally achieved by 1008 CE, the foundation of Georgia's medieval golde"
+},
+{
+"name": "Muscat",
+"family": "islamic",
+"blurb": "Omani port on the Gulf of Oman, prospering on Indian Ocean trade. Around 1000 CE the coast lay under Buyid overlordship while Ibadi imams held the interior."
+},
+{
+"name": "Dvaravati",
+"family": "seasia",
+"blurb": "Aging network of Mon Buddhist city-states in the Chao Phraya plain, heirs of an older Buddhist civilization. Khmer power absorbed its eastern cities such as Lav"
+},
+{
+"name": "Alania",
+"family": "steppe",
+"capital": "Maghas",
+"blurb": "Kingdom of the Iranic-speaking Alans in the North Caucasus, Christianized around 900 CE under Byzantine influence, controlling the Darial pass on the mountain t"
+},
+{
+"name": "Somavamshi kingdom (Orissa)",
+"family": "indic",
+"capital": "Yayatinagara",
+"blurb": "Hindu kingdom of the Somavamshi dynasty in the Mahanadi delta, unifier of coastal and inland Odisha and patron of the great temple building at Bhubaneswar."
+},
+{
+"name": "Hainan",
+"family": "sinic",
+"blurb": "Tropical island administered as a Song prefecture, with Chinese settlement on the coasts and the indigenous Li people holding the mountainous interior."
+},
+{
+"name": "Shirvanshahs",
+"family": "islamic",
+"capital": "Shamakhi",
+"blurb": "Persianized Muslim dynasty of Arab origin ruling Shirvan in the eastern Caucasus from Shamakhi, prospering on Caspian silk and trade routes."
+},
+{
+"name": "Kyivan Rus",
+"family": "hellenistic",
+"capital": "Kyiv",
+"blurb": "East Slavic realm under Vladimir the Great, which adopted Byzantine Christianity in 988 CE. Only its steppe fringe enters this frame."
+},
+{
+"name": "Arran",
+"family": "islamic",
+"capital": "Ganja",
+"blurb": "Caucasian region between the Kura and Aras rivers, ruled from Ganja by the Kurdish Shaddadid dynasty from the 970s CE."
+},
+{
+"name": "Cyprus",
+"family": "hellenistic",
+"blurb": "Byzantine island province, restored to full imperial control in 965 CE after three centuries of shared Arab-Byzantine rule and repeated raids."
+}
+]
+}

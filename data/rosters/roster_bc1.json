@@ -1,0 +1,142 @@
+{
+"era_title": "Rome, Parthia, and Han",
+"era_narrative": "In 1 BCE the Old World's great powers stand linked by the young Silk Road. Augustus rules Egypt and Syria at the frame's western edge, with client kings in Judea and the Bosporus, Armenia's throne in dispute, and Meroe and rising Aksum trading along the Nile and Red Sea. Nabatea, Himyar, and Hadramaut grow rich on incense. Arsacid Parthia holds Iran between Rome and the steppe, its Suren vassal lands reaching toward India, where Indo-Scythian Sakas rule the Indus and the Satavahanas the Deccan. Han China, its Xiongnu rivals bound in tributary peace, anchors the east, though this year a child emperor's accession returns the regent Wang Mang to power.",
+"polities": [
+{
+"name": "Han Dynasty",
+"family": "sinic",
+"capital": "Chang'an",
+"blurb": "The Western Han, ruling a vast realm from Chang'an. Its Protectorate of the Western Regions, established 60 BCE, guarded the Silk Road; in 1 BCE the emperor's d"
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Millet and sorghum farmers of the Sudanic belt at the frame's African edge, living in villages and chiefdoms without centralized states."
+},
+{
+"name": "Parthian Empire",
+"family": "iranic",
+"capital": "Ctesiphon",
+"blurb": "The Arsacid empire spanning Iran and Mesopotamia, Rome's great eastern rival since crushing Crassus at Carrhae in 53 BCE. Its armored cavalry and Silk Road toll"
+},
+{
+"name": "Xiongnu",
+"family": "steppe",
+"blurb": "Nomad confederation of the Mongolian steppe, once Han's terror, now humbled. Since Huhanye's submission in 53 BCE its chanyus kept a tributary peace with the Ha"
+},
+{
+"name": "Saka (Indo-Scythian) Kingdom",
+"family": "steppe",
+"capital": "Taxila",
+"blurb": "Indo-Scythian realm of steppe origin ruling the Indus valley and Gandhara. The Azes dynasty at Taxila blended Saka, Greek, and Indian traditions in the wake of "
+},
+{
+"name": "Hindu kingdoms",
+"family": "indic",
+"blurb": "Mosaic of regional Hindu and Buddhist kingdoms across the Ganges plain after Mauryan and Shunga power dissolved, contested by local dynasties and pressed by Sak"
+},
+{
+"name": "Suren Kingdom",
+"family": "iranic",
+"blurb": "Domain of the Suren clan, the Parthian noble house that supplied the empire's greatest generals, ruling Sakastan and Arachosia with wide autonomy. Forerunner of"
+},
+{
+"name": "Khoisan peoples",
+"family": "african",
+"blurb": "Forager and herder peoples of eastern and southern Africa, holding lands the Bantu expansion had not yet reached. Click-language hunters and, in the south, earl"
+},
+{
+"name": "Roman Empire",
+"family": "hellenistic",
+"capital": "Rome",
+"blurb": "Augustus's empire at the frame's western edge: Egypt annexed in 30 BCE, Syria garrisoned against Parthia, and a ring of client kings managing the eastern fronti"
+},
+{
+"name": "Satavahana Empire",
+"family": "indic",
+"capital": "Pratishthana",
+"blurb": "Deccan dynasty ruling from Pratishthana, controlling the routes between north India and the peninsular coasts. Patrons of Buddhist monuments and of the growing "
+},
+{
+"name": "Himyarite Kingdom",
+"family": "neareast",
+"capital": "Zafar",
+"blurb": "Rising South Arabian kingdom ruling from Zafar and expanding at Saba's expense. Its position commanded the Red Sea incense and spice traffic that Rome's annexat"
+},
+{
+"name": "Kingdom of Meroe (Kush)",
+"family": "nile",
+"capital": "Meroe",
+"blurb": "The Kushite kingdom on the middle Nile, ruled by powerful queens. After fighting Rome to a favorable treaty in 21/20 BCE it prospered on iron, gold, and trade, "
+},
+{
+"name": "Kalinga",
+"family": "indic",
+"capital": "Kalinganagara",
+"blurb": "East-coast Indian kingdom revived under the Mahameghavahana dynasty in the centuries after Ashoka's devastating conquest of 261 BCE. Its kings, most famously Kh"
+},
+{
+"name": "Muscat",
+"family": "neareast",
+"blurb": "Coastal Oman polity on the Gulf of Oman, a landfall on the monsoon sea route linking Arabia, Persia, and India. Recorded in historical atlases; little is known "
+},
+{
+"name": "Kingdom of Armenia",
+"family": "iranic",
+"capital": "Artaxata",
+"blurb": "The Artaxiad kingdom, buffer between Rome and Parthia. In 1 BCE its disputed throne, held by Tigranes IV and Erato, drew Augustus to dispatch Gaius Caesar to se"
+},
+{
+"name": "Nabatean Kingdom",
+"family": "neareast",
+"capital": "Petra",
+"blurb": "Arab caravan kingdom ruling from Petra under Aretas IV, taxing the incense road from South Arabia to the Mediterranean and carving its famous rock-cut capital."
+},
+{
+"name": "Hadramaut",
+"family": "neareast",
+"capital": "Shabwa",
+"blurb": "South Arabian kingdom ruling from Shabwa, controlling the frankincense country and the port of Qana. Its incense fed temples from Rome to India."
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomadic people of the Eastern Desert between the Nile and the Red Sea, raiding and trading along the frontiers of Kushite Meroe and Roman Egypt."
+},
+{
+"name": "Aksum",
+"family": "african",
+"capital": "Aksum",
+"blurb": "Emerging kingdom of the northern Ethiopian highlands. Within a century its port at Adulis would make it the Red Sea's chief African trading power."
+},
+{
+"name": "Simhala (Anuradhapura Kingdom)",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "The Sinhalese kingdom of Sri Lanka centered on Anuradhapura, a stronghold of Theravada Buddhism. The Pali canon had just been committed to writing here in the l"
+},
+{
+"name": "Judea",
+"family": "neareast",
+"capital": "Jerusalem",
+"blurb": "Herodian client state under Roman suzerainty. After Herod the Great's death in 4 BCE, his son Archelaus ruled Judea as ethnarch, answerable to Augustus."
+},
+{
+"name": "Hainan (Li peoples)",
+"family": "stateless",
+"blurb": "Island of the indigenous Li peoples. Han commanderies planted here in 110 BCE were abandoned by 46 BCE after repeated revolts, leaving the island outside imperi"
+},
+{
+"name": "Arakan",
+"family": "seasia",
+"capital": "Dhanyawadi",
+"blurb": "Early polity of the Rakhine coast of western Burma, traditionally centered at Dhanyawadi, trading by sea with eastern India and absorbing early Indian cultural "
+},
+{
+"name": "Bosporan Kingdom",
+"family": "hellenistic",
+"capital": "Panticapaeum",
+"blurb": "Hellenistic kingdom on the Cimmerian Bosporus exporting Black Sea grain, a Roman client ruled from Panticapaeum, in this era under Queen Dynamis."
+}
+]
+}

@@ -1,0 +1,102 @@
+{
+"era_title": "Persia's Shadow, Kingdoms Stirring",
+"era_narrative": "In 400 BCE the Achaemenid Empire under Artaxerxes II still spans the Near East and Iran, past its peak after failed wars with Greece yet unmatched in scale. To its west lie Greek colonies of the fractious Hellenic world; on the Nile, Kush carries the pharaonic legacy while the Blemmyes roam the desert, and farming and pastoral zones ring the Horn and Sahara. Eastward, Magadha under the Shishunaga dynasty rises over the Ganges plain beside other Hindu kingdoms and island Simhala. Zhangzhung holds western Tibet, steppe horse nomads press the north, Warring States China fragments under a nominal Zhou king, and Austronesian, Austroasiatic, and Tai peoples spread across the south.",
+"polities": [
+{
+"name": "Achaemenid Empire",
+"family": "iranic",
+"capital": "Persepolis",
+"blurb": "The dominant world power, spanning Anatolia to the Indus under Artaxerxes II. Past its zenith after failed campaigns against Greece, yet still unmatched in scal"
+},
+{
+"name": "Austroasiatic rice farmers",
+"family": "stateless",
+"blurb": "Wet-rice farming communities across mainland Southeast Asia speaking Austroasiatic languages. Village societies without states, ancestral to later Mon and Khmer"
+},
+{
+"name": "Proto-Tibetan cultures",
+"family": "stateless",
+"blurb": "Pastoral and farming communities of the Tibetan plateau. Loosely organized culture zones, not yet a unified state, ancestral to later Tibetan populations."
+},
+{
+"name": "Hindu kingdoms",
+"family": "indic",
+"blurb": "Cluster of post-Vedic kingdoms and republics across northern and central India. Urbanizing societies of the second urbanization, rivals and neighbors of rising "
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Millet and sorghum farming societies at the western edge of the map frame. Settled agricultural communities without centralized states in 400 BCE."
+},
+{
+"name": "Xiongnu",
+"family": "steppe",
+"blurb": "Northern steppe pastoral nomads ancestral to the Xiongnu. The unified confederation formed later under Modu around 209 BCE; in 400 BCE these were dispersed hors"
+},
+{
+"name": "Zhou states",
+"family": "sinic",
+"capital": "Luoyang (nominal Zhou seat)",
+"blurb": "Warring States China, where powerful states like Qin, Chu, and Qi contend under a nominal Eastern Zhou king at Luoyang. An era of war, philosophy, and centraliz"
+},
+{
+"name": "Austronesians",
+"family": "stateless",
+"blurb": "Austronesian-speaking seafarers spreading through maritime Southeast Asia. Village and clan societies without states, expanding by sea across the archipelagos."
+},
+{
+"name": "Khoisan",
+"family": "stateless",
+"blurb": "Khoisan hunter-gatherer peoples at the southern margin of the frame. Mobile foraging bands without state organization in 400 BCE."
+},
+{
+"name": "Zhangzhung Kingdom",
+"family": "tibetan",
+"capital": "Khyunglung",
+"blurb": "Early kingdom of western Tibet centered on the Bon religion, predating the Tibetan Empire. Its heartland lay around Khyunglung near Mount Kailash."
+},
+{
+"name": "Magadha",
+"family": "indic",
+"capital": "Pataliputra",
+"blurb": "The rising power of the Ganges plain, ruled by the Shishunaga dynasty in 400 BCE. Its wealth and armies set the stage for the later Nanda and Mauryan empires."
+},
+{
+"name": "Proto-Thai cultures",
+"family": "stateless",
+"blurb": "Tai-speaking communities in the uplands of southern China and northern mainland Southeast Asia. Culture zones without states in 400 BCE."
+},
+{
+"name": "Saharan Pastoral Nomads",
+"family": "stateless",
+"blurb": "Cattle and goat herders of the drying Sahara and its eastern margins. Mobile pastoral peoples without centralized states."
+},
+{
+"name": "Ethiopian highland farmers",
+"family": "stateless",
+"blurb": "Plow and cereal farming societies of the Ethiopian highlands, following the decline of the D'mt kingdom. Settled communities without a unified state in 400 BCE."
+},
+{
+"name": "Kush",
+"family": "nile",
+"capital": "Napata",
+"blurb": "Nubian kingdom of Kush and heir to pharaonic Egypt, in its Napatan period. Centered on Napata on the Nile, with Meroe rising to the south."
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomadic desert people of Lower Nubia and the Eastern Desert, ancestral to the Beja. Herders and raiders on the fringes of Kush and Egypt."
+},
+{
+"name": "Simhala (Sri Lanka)",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "Early Sinhalese kingdom of Sri Lanka centered on Anuradhapura, established by tradition under Pandukabhaya. An island polity of the Indic world."
+},
+{
+"name": "Greek colonies",
+"family": "hellenistic",
+"blurb": "Colonial settlements of independent Greek city-states at the western edge of the frame. Trading outposts of the wider Hellenic world after the Peloponnesian War"
+}
+]
+}

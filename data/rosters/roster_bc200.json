@@ -1,0 +1,178 @@
+{
+"era_title": "Heirs of Alexander and Qin",
+"era_narrative": "In 200 BCE the Hellenistic order is being tested. Antiochus III has just crushed Ptolemaic Egypt at Panium and restored Seleucid reach, while Parthia and Greco-Bactria, lately humbled on his eastern anabasis, wait to slip the leash. Meroe and the incense kingdoms of South Arabia prosper on caravan and Nile trade. In India the Mauryan Empire decays a generation after Ashoka, fifteen years from its final coup. In China the new Han dynasty, besieged by Modu Chanyu's Xiongnu at Baideng, prepares to buy peace on the steppe frontier while Nanyue and Minyue hold the south. Southeast Asia remains a world of rice-farming peoples before kingdoms.",
+"polities": [
+{
+"name": "Mauryan Empire",
+"family": "indic",
+"capital": "Pataliputra",
+"blurb": "India's first great empire, ruled from Pataliputra. A generation after Ashoka it still spans the subcontinent on paper, but weak successors are losing the provi"
+},
+{
+"name": "Yuezhi",
+"family": "steppe",
+"blurb": "Indo-European pastoral confederation of the Gansu corridor, rich from the jade and horse trade. Within a generation Xiongnu defeats will drive them west, settin"
+},
+{
+"name": "Tai peoples",
+"family": "seasia",
+"blurb": "Tai-speaking rice farmers of the uplands of southern China and northern Southeast Asia, organized in villages and small chiefdoms rather than states in this era"
+},
+{
+"name": "Scythians",
+"family": "steppe",
+"blurb": "Saka and Scythian horse nomads ranging across the Central Asian steppe. Their pressure bears on the settled frontier from the Black Sea to Bactria, and their ca"
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Farming peoples of the Sahel and savanna cultivating millet and sorghum, living in villages without state organization. They mark the western edge of this map."
+},
+{
+"name": "Han Empire",
+"family": "sinic",
+"capital": "Chang'an",
+"blurb": "China's new dynasty under Gaozu, founded 202 BCE from the wreck of Qin. Besieged by the Xiongnu at Baideng in 200 BCE, it will buy peace through heqin marriage "
+},
+{
+"name": "Arab pastoral nomads",
+"family": "stateless",
+"blurb": "Camel-herding nomads of the Arabian interior. They guard and tax the caravan routes linking the incense kingdoms of the south to the Levant and Mesopotamia."
+},
+{
+"name": "Greco-Bactrian Kingdom",
+"family": "hellenistic",
+"capital": "Bactra",
+"blurb": "Hellenistic kingdom under Euthydemus I, who survived Antiochus III's siege of Bactra and kept his crown. The atlas marks the region under Scythian sway, reflect"
+},
+{
+"name": "Seleucid Kingdom",
+"family": "hellenistic",
+"capital": "Antioch",
+"blurb": "Largest Hellenistic power, ruled by Antiochus III the Great from Antioch. Fresh from his eastern anabasis and victory over Egypt at Panium in 200 BCE, he has re"
+},
+{
+"name": "Xiongnu",
+"family": "steppe",
+"blurb": "Steppe confederation forged by Modu Chanyu, master of Mongolia. Its trapping of Han Gaozu at Baideng in 200 BCE will force the new dynasty into tribute, making "
+},
+{
+"name": "Mon-Khmer peoples",
+"family": "seasia",
+"blurb": "Austroasiatic-speaking rice farmers of the Mekong and Irrawaddy lowlands. Their village societies are the base from which Funan and the later Khmer states will "
+},
+{
+"name": "Malay peoples",
+"family": "austronesian",
+"blurb": "Austronesian seafaring peoples of the Malay Peninsula and archipelago. Skilled sailors already linking the region into maritime exchange networks that reach tow"
+},
+{
+"name": "Khoisan",
+"family": "african",
+"blurb": "Hunter-gatherer bands of eastern and southern Africa, speakers of click languages, living in small mobile groups ahead of the advancing Bantu farming frontier."
+},
+{
+"name": "Minor states",
+"family": "stateless",
+"blurb": "A patchwork of small local polities recorded in historical atlases without individual names, filling the space between the era's major powers."
+},
+{
+"name": "Zhangzhung Kingdom",
+"family": "tibetan",
+"capital": "Khyunglung",
+"blurb": "Kingdom of the high western Tibetan plateau, associated with the Bon religion and remembered in tradition as the predecessor of imperial Tibet. Known mainly fro"
+},
+{
+"name": "Parthia",
+"family": "iranic",
+"capital": "Nisa",
+"blurb": "Arsacid kingdom in northeastern Iran. Recently forced to acknowledge Antiochus III's overlordship, it kept its dynasty and its base at Nisa, and will rebuild to"
+},
+{
+"name": "Meroe",
+"family": "nile",
+"capital": "Meroe",
+"blurb": "The Kingdom of Kush ruled from Meroe on the middle Nile, prospering on iron working, gold, and trade with Ptolemaic Egypt, and burying its rulers under steep py"
+},
+{
+"name": "Qataban",
+"family": "neareast",
+"capital": "Timna",
+"blurb": "South Arabian kingdom centered on Timna, grown wealthy on the frankincense and myrrh caravan trade, and in 200 BCE among the strongest of the incense states."
+},
+{
+"name": "Ptolemaic Kingdom",
+"family": "hellenistic",
+"capital": "Alexandria",
+"blurb": "Macedonian dynasty ruling Egypt from Alexandria. Under the boy king Ptolemy V it has just lost Coele-Syria to Antiochus III at Panium, while native revolt split"
+},
+{
+"name": "Ma'in",
+"family": "neareast",
+"capital": "Qarnaw",
+"blurb": "The Minaean kingdom of South Arabia, ruled from Qarnaw. Its merchants ran the incense caravan route north through Arabia, with trading colonies as far as Dedan."
+},
+{
+"name": "Nabatean Kingdom",
+"family": "neareast",
+"capital": "Petra",
+"blurb": "Arab caravan kingdom at Petra controlling the northern end of the incense route. Its tolls on aromatics moving from Arabia to the Mediterranean make it rich and"
+},
+{
+"name": "Nanyue",
+"family": "sinic",
+"capital": "Panyu",
+"blurb": "Kingdom founded around 204 BCE by the Qin general Zhao Tuo at Panyu, modern Guangzhou. It rules the Yue peoples of the far south as a Chinese-style court outsid"
+},
+{
+"name": "Iron Age chieftainships",
+"family": "stateless",
+"blurb": "Iron-using farming and herding communities organized as chiefdoms rather than states, a generic atlas label for regions without recorded kingdoms in this era."
+},
+{
+"name": "Hadramaut",
+"family": "neareast",
+"capital": "Shabwa",
+"blurb": "South Arabian kingdom ruled from Shabwa. It controls the chief frankincense-growing lands of the ancient world and feeds the caravan road that carries incense n"
+},
+{
+"name": "Minyue",
+"family": "sinic",
+"capital": "Dongye",
+"blurb": "Kingdom of the Yue peoples in the Fujian hills. Its king Wuzhu, restored by Han Gaozu around 202 BCE for aid against Qin, rules as a nominal Han client."
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomadic people of the Eastern Desert between the Nile and the Red Sea, raiding and trading on the fringes of Meroe and Ptolemaic Egypt."
+},
+{
+"name": "Saba",
+"family": "neareast",
+"capital": "Marib",
+"blurb": "Ancient South Arabian kingdom at Marib, where the great dam waters its oasis. Once the dominant incense power, in 200 BCE it shares the trade with Qataban, Ma'i"
+},
+{
+"name": "Simhala",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "The Sinhalese kingdom of Anuradhapura in Sri Lanka, converted to Buddhism through Mauryan missions in the previous century and already an important center of Bu"
+},
+{
+"name": "Bosporan Kingdom",
+"family": "hellenistic",
+"capital": "Panticapaeum",
+"blurb": "Greek kingdom under the Spartocids at Panticapaeum on the Kerch strait, exporting Black Sea grain while paying off the surrounding Scythian nomads who hold the "
+},
+{
+"name": "Arakan",
+"family": "seasia",
+"blurb": "Coastal strip of western Myanmar facing India across the Bay of Bengal. Early urban life here later centers on Dhanyawadi, in a zone shaped by Indian trade and "
+},
+{
+"name": "Saharan pastoral nomads",
+"family": "stateless",
+"blurb": "Pastoral herders moving across the desert and its fringes without state organization, linking scattered oases through seasonal migration."
+}
+]
+}

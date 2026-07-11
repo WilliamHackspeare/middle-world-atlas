@@ -1,0 +1,49 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Chagatai Khanate (Moghulistan)", "conf": "high"},
+    {"gid": 104, "owner": "Tibet", "conf": "high"},
+    {"gid": 106, "owner": "Tibet", "conf": "low"},
+    {"gid": 114, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+    {"gid": 101, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 111, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 95, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 93, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 108, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 98, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 100, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 96, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 103, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 109, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 116, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 112, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 97, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 99, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 107, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 102, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 92, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 105, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 110, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 94, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 115, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 400, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+    {"gid": 395, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+    {"gid": 397, "owner": "Oirat Confederation", "conf": "low"},
+    {"gid": 398, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+    {"gid": 399, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+    {"gid": 401, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+    {"gid": 396, "owner": "Northern Yuan (Mongols)", "conf": "high"},
+    {"gid": 394, "owner": "Oirat Confederation", "conf": "high"}
+  ],
+  "new_polities": [
+    {
+      "name": "Northern Yuan (Mongols)",
+      "family": "steppe",
+      "blurb": "The Mongol khanate descended from the Yuan, reunified by Batumongke Dayan Khan around 1500 CE. His six tumens held the Mongolian steppe and the Ordos, raiding the Ming frontier from beyond the Great Wall."
+    },
+    {
+      "name": "Oirat Confederation",
+      "family": "steppe",
+      "blurb": "The Four Oirat confederation of western Mongols in the Altai and Dzungaria. Dominant in the 1400s under Esen, by 1500 CE pushed westward by Dayan Khan's eastern Mongols but still ruling the far northwest."
+    }
+  ]
+}

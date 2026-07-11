@@ -1,0 +1,277 @@
+{
+"era_title": "Fragmenting Empires, Rising Kingdoms",
+"era_narrative": "In the west the Byzantine Empire of Leo VI ruled Greek Christendom from Constantinople while the Abbasid Caliphate fragmented, its provinces slipping to Tulunids, Samanids, Saffarids, and the Arab emirates of Sindh and Multan. Christian Nubia and a fading Aksum held the Nile and Horn, Khazars, Oghuz, and Karluks ranged the steppe, and post-imperial Tibet lay shattered. India split among Gurjara-Pratihara, Pala, and Rashtrakuta, with the Cholas resurgent in the far south. Srivijaya ruled the straits, Java's Mataram its temple-rich heartland, and Angkor and Champa the mainland, while the Tang slid toward the Five Dynasties as the Khitans rose.",
+"polities": [
+{
+"name": "Tibetan Empire",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "The Tibetan Empire had shattered after Langdarma's assassination in 842, and by 900 the plateau was splintered among rival lords in its Era of Fragmentation."
+},
+{
+"name": "Abbasid Caliphate",
+"family": "islamic",
+"capital": "Baghdad",
+"blurb": "Sunni caliphate ruled from Baghdad, still the nominal heart of Islam but hollowed out as Samanids, Saffarids, Tulunids, and others seized real power."
+},
+{
+"name": "Tang Empire",
+"family": "sinic",
+"capital": "Chang'an",
+"blurb": "China's Tang dynasty, once cosmopolitan and vast, was disintegrating after the Huang Chao rebellion as regional warlords eclipsed the court. It fell in 907."
+},
+{
+"name": "Samanid Empire",
+"family": "islamic",
+"capital": "Bukhara",
+"blurb": "Persianate Sunni dynasty ruling Transoxiana and Khurasan from Bukhara, a center of the Persian literary revival. In 900 it crushed the Saffarids at Balkh."
+},
+{
+"name": "Saffarids",
+"family": "islamic",
+"capital": "Zaranj",
+"blurb": "Persianate Muslim dynasty risen from Sistan, once masters of eastern Iran, defeated by the Samanids at Balkh in 900 and reduced to their Sistan homeland."
+},
+{
+"name": "Uyghurs",
+"family": "steppe",
+"capital": "Qocho",
+"blurb": "After their Mongolian khaganate fell to the Kyrgyz in 840, the Uyghurs regrouped into Silk Road oasis states such as Ganzhou and Qocho."
+},
+{
+"name": "Bantu peoples",
+"family": "african",
+"blurb": "Bantu-speaking farming and herding peoples spread across sub-equatorial Africa, organized in villages and chiefdoms rather than a single state."
+},
+{
+"name": "Karluks",
+"family": "steppe",
+"capital": "Balasagun",
+"blurb": "Turkic confederation of the Semirechye and Tian Shan. Its ruling clans coalesced into the Kara-Khanid state, whose khans embraced Islam later in the 10th centur"
+},
+{
+"name": "Oghuz Turks",
+"family": "steppe",
+"capital": "Yangikent",
+"blurb": "Turkic pastoral confederation around the lower Syr Darya and Aral Sea. Their Yabgu state was the reservoir from which the Seljuks later emerged."
+},
+{
+"name": "Khmer Empire",
+"family": "seasia",
+"capital": "Yasodharapura (Angkor)",
+"blurb": "The Angkorian Khmer state. Around 900 Yasovarman I founded his new capital Yasodharapura, anchoring the Hindu-Buddhist empire that dominated mainland Southeast "
+},
+{
+"name": "Cushitic peoples",
+"family": "african",
+"blurb": "Cushitic-speaking pastoral and farming peoples of the Horn and northeast Africa, living in stateless communities and small chiefdoms."
+},
+{
+"name": "Srivijaya Empire",
+"family": "austronesian",
+"capital": "Palembang",
+"blurb": "Buddhist maritime power based at Palembang in Sumatra, controlling the Malacca and Sunda straits and the lucrative China-India sea trade."
+},
+{
+"name": "Rashtrakuta Empire",
+"family": "indic",
+"capital": "Manyakheta",
+"blurb": "Dominant Deccan empire ruling from Manyakheta, a leading power of India whose kings patronized Jain and Hindu art, including the Kailasa temple at Ellora."
+},
+{
+"name": "Azande peoples",
+"family": "african",
+"blurb": "Broad zone of central African farming and forest peoples, ancestral to the later Azande, organized in clans and chiefdoms rather than states."
+},
+{
+"name": "Gurjara-Pratihara Empire",
+"family": "indic",
+"capital": "Kannauj",
+"blurb": "The Pratihara empire of northern India, ruling the Gangetic plain from Kannauj and standing as the chief bulwark against Arab expansion from Sindh."
+},
+{
+"name": "Khazar Khaganate",
+"family": "steppe",
+"capital": "Atil",
+"blurb": "Turkic khaganate of the Pontic-Caspian steppe whose elite had adopted Judaism, controlling trade between the Abbasids, Byzantium, and the Rus."
+},
+{
+"name": "Pala Empire",
+"family": "indic",
+"capital": "Mudgagiri (Munger)",
+"blurb": "Buddhist dynasty of Bengal and Bihar, patrons of Nalanda and Vikramashila. Past its peak by 900 but still a major eastern Indian power."
+},
+{
+"name": "Makuria",
+"family": "nile",
+"capital": "Old Dongola",
+"blurb": "Christian Nubian kingdom of the middle Nile, ruled from Old Dongola, holding the frontier with Muslim Egypt under the terms of the baqt treaty."
+},
+{
+"name": "Malay states",
+"family": "austronesian",
+"blurb": "Malay-speaking coastal peoples and port polities of the peninsula and eastern Sumatra, largely within the Srivijayan trade orbit."
+},
+{
+"name": "Nanzhao",
+"family": "seasia",
+"capital": "Dali (Taihe)",
+"blurb": "Powerful Tibeto-Burman kingdom of Yunnan that fought Tang and Tibet and raided the Pyu of Burma, controlling the uplands between China and Southeast Asia."
+},
+{
+"name": "Beja",
+"family": "african",
+"blurb": "Beja pastoral nomads of the desert between the Nile and the Red Sea, herders and gold-region raiders straddling Egypt, Nubia, and the Aksumite frontier."
+},
+{
+"name": "Byzantine Empire",
+"family": "hellenistic",
+"capital": "Constantinople",
+"blurb": "The Eastern Roman Empire under Leo VI of the Macedonian dynasty, ruling Greek Christendom from Constantinople and holding Anatolia while Arab fleets harried the"
+},
+{
+"name": "Aksum",
+"family": "african",
+"capital": "Aksum",
+"blurb": "Once a great Red Sea trading empire, Christian Aksum was in decline by 900, its coast shrunk and its center shifting inland toward the Ethiopian highlands."
+},
+{
+"name": "Hindu Shahis",
+"family": "indic",
+"capital": "Udabhandapura",
+"blurb": "Hindu dynasty of Gandhara and the Kabul frontier, ruling from Udabhandapura on the Indus and guarding the northwest passes against Muslim raids from the west."
+},
+{
+"name": "Alodia",
+"family": "nile",
+"capital": "Soba",
+"blurb": "Southernmost of the Christian Nubian kingdoms, ruled from Soba near the confluence of the Blue and White Niles."
+},
+{
+"name": "Bana dynasty",
+"family": "indic",
+"blurb": "A minor Hindu lineage of the southern Deccan, ruling as feudatories amid the Pallavas, Cholas, and Rashtrakutas."
+},
+{
+"name": "Sindh",
+"family": "islamic",
+"capital": "Al-Mansura",
+"blurb": "The Arab Muslim country of Sindh, by 900 the Habbarid emirate at al-Mansura on the lower Indus, an outpost of Islam on the subcontinent."
+},
+{
+"name": "Chahamanas (Chauhans)",
+"family": "indic",
+"capital": "Shakambhari",
+"blurb": "Chahamana (Chauhan) Rajput dynasty of Shakambhari in Rajasthan, at this time vassals of the Gurjara-Pratiharas."
+},
+{
+"name": "Pallava",
+"family": "indic",
+"capital": "Kanchipuram",
+"blurb": "Ancient Hindu dynasty of Kanchipuram in the Tamil country, fading by 900 as the resurgent Cholas overran its heartland after 897."
+},
+{
+"name": "Mataram (Medang)",
+"family": "austronesian",
+"capital": "Central Java",
+"blurb": "The Hindu-Buddhist Medang (Mataram) kingdom of central Java, builders of Borobudur and Prambanan, a rice and temple power of the archipelago."
+},
+{
+"name": "Multan",
+"family": "islamic",
+"capital": "Multan",
+"blurb": "Arab Muslim emirate on the upper Indus centered on Multan and its famous Sun temple, a wealthy frontier state nominally tied to the Abbasids."
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Indrapura",
+"blurb": "Hindu Cham kingdoms of the central Vietnamese coast, a maritime and trading power whose center around 900 lay at Indrapura in the north."
+},
+{
+"name": "Pagan",
+"family": "seasia",
+"capital": "Pagan (Bagan)",
+"blurb": "The early Bagan (Pagan) kingdom of the Burmese in the Irrawaddy dry zone, founded in 849 and still small before its later imperial rise."
+},
+{
+"name": "Mon States",
+"family": "seasia",
+"capital": "Thaton",
+"blurb": "Mon-speaking Buddhist city-states of lower Burma and the Chao Phraya, heirs of Dvaravati and conduits of Theravada Buddhism and Indian culture."
+},
+{
+"name": "Vallabhi",
+"family": "indic",
+"capital": "Vallabhi",
+"blurb": "The Saurashtra region of Gujarat centered on the old Maitraka seat of Vallabhi, ruled after that dynasty's fall by local Hindu chiefs."
+},
+{
+"name": "Arakan",
+"family": "seasia",
+"capital": "Vesali",
+"blurb": "Indianized Buddhist kingdom of the Rakhine coast on the Bay of Bengal, its old royal center at Vesali, a bridge between India and Burma."
+},
+{
+"name": "Somavamshi dynasty",
+"family": "indic",
+"capital": "Suvarnapura",
+"blurb": "The Somavamshi dynasty rising in Dakshina Kosala from Suvarnapura, temple-building Hindu kings who later pushed into coastal Odisha."
+},
+{
+"name": "Lambakanna dynasty",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "The second Lambakanna dynasty ruling Sinhalese Sri Lanka from Anuradhapura, a Theravada Buddhist kingdom of great tanks and monasteries."
+},
+{
+"name": "Minor Hindu and Buddhist states",
+"family": "indic",
+"blurb": "A patchwork of small Hindu and Buddhist principalities across the subcontinent, subordinate to or wedged between the larger regional powers."
+},
+{
+"name": "Kalinga",
+"family": "indic",
+"blurb": "The Kalinga country of coastal Odisha, ruled by lines such as the Eastern Gangas, a Hindu maritime and temple region on the Bay of Bengal."
+},
+{
+"name": "Pandya kingdom",
+"family": "indic",
+"capital": "Madurai",
+"blurb": "The Pandya kingdom of Madurai in the far Tamil south, an ancient dynasty then contending with the rising Cholas for supremacy."
+},
+{
+"name": "Cholas",
+"family": "indic",
+"capital": "Thanjavur",
+"blurb": "The Chola dynasty resurgent under Aditya I, who around 897 crushed the Pallavas from Thanjavur, beginning the rise of the great imperial Cholas."
+},
+{
+"name": "Hainan",
+"family": "sinic",
+"blurb": "The island of Hainan off the south China coast, administered as part of the Chinese empire and passing to the Southern Han as the Tang collapsed."
+},
+{
+"name": "Eastern Chalukyas of Vengi",
+"family": "indic",
+"capital": "Vengi",
+"blurb": "The Eastern Chalukya kingdom of Vengi in the Andhra deltas, a Hindu power long caught between the Rashtrakutas and the Tamil south."
+},
+{
+"name": "Cyprus",
+"family": "hellenistic",
+"capital": "Constantia",
+"blurb": "Strategic Mediterranean island, since 688 a demilitarized Byzantine-Arab condominium jointly taxed by Constantinople and the caliphate."
+},
+{
+"name": "Khitans",
+"family": "steppe",
+"blurb": "Khitan nomad confederation of Manchuria and eastern Mongolia, unifying under Abaoji, who became khagan in 907 and went on to found the imperial dynasty known as"
+},
+{
+"name": "Hindu states",
+"family": "indic",
+"blurb": "Assorted minor Hindu kingdoms and chiefly lineages of the subcontinent, local powers below the great dynasties of the age."
+}
+]
+}

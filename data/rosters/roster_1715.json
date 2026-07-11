@@ -1,0 +1,218 @@
+{
+"era_title": "Empires at Zenith and Dusk",
+"era_narrative": "From the Nile to Borneo the frame is a patchwork of empires cresting and cracking. The Ottomans under Ahmed III hold the west and retake the Morea from Venice, while Gondarine Ethiopia and the expanding Oromo share the Horn. Safavid Persia is near collapse. Uzbek, Khivan, and Kazakh khanates ride the steppe. Mughal India fractures after Aurangzeb as the Marathas rise. Tibet sits under Khoshut Mongol control, and Kangxi's Qing towers at its height. Ayutthaya, Ava, Đại Việt, Cambodia, and the Lao states divide the mainland, while the Dutch VOC entrenches at Batavia and across coastal Ceylon.",
+"polities": [
+{
+"name": "Qing Empire (Manchu)",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "The Manchu Qing under the Kangxi Emperor stood at its height in 1715, ruling China proper, Manchuria, and Mongolia while pressing influence toward Tibet and Cen"
+},
+{
+"name": "Mughal Empire",
+"family": "islamic",
+"capital": "Delhi (Shahjahanabad)",
+"blurb": "The Mughal realm was fragmenting after Aurangzeb's death in 1707. In 1715 the weak emperor Farrukhsiyar reigned as provincial governors and the Marathas eroded "
+},
+{
+"name": "Central Asian khanates (Bukhara)",
+"family": "steppe",
+"capital": "Bukhara",
+"blurb": "The Uzbek Astrakhanid (Janid) khanate centered on Bukhara, chief of the Central Asian khanates ruling Transoxiana's oasis cities amid growing tribal fragmentati"
+},
+{
+"name": "Safavid Empire",
+"family": "iranic",
+"capital": "Isfahan",
+"blurb": "Safavid Persia under Shah Sultan Husayn was tottering toward collapse. Revolts and Afghan pressure mounted, and Isfahan would fall to the Ghilzai Afghans in 172"
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "Tibet in 1715 lay under the Khoshut Mongol ruler Lhazang Khan after his ousting of the sixth Dalai Lama. A Dzungar invasion would upend Lhasa in 1717."
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "The Ottoman Empire under Ahmed III was recovering from the losses of Karlowitz. In 1715 it reconquered the Morea from Venice, on the eve of renewed war with Hab"
+},
+{
+"name": "Khiva Khanate",
+"family": "steppe",
+"capital": "Khiva",
+"blurb": "The Uzbek khanate of Khiva ruled Khwarazm south of the Aral Sea, a fractious oasis state weakened by Turkmen and tribal rivalries."
+},
+{
+"name": "Dutch East Indies (VOC)",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "The Dutch East India Company (VOC) ran a trading empire across the Indonesian archipelago from Batavia, dominating the spice trade and coastal Java."
+},
+{
+"name": "Kazakh Khanate",
+"family": "steppe",
+"capital": "Turkistan",
+"blurb": "The Kazakh Khanate of the steppe, organized in three zhuzes, faced intensifying Dzungar raids in the era of Tauke Khan."
+},
+{
+"name": "Oromo peoples",
+"family": "african",
+"blurb": "Oromo pastoral and agropastoral communities, governed by the gadaa age-set system, spread across the Ethiopian highlands and Horn rather than forming a single s"
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"capital": "Gondar",
+"blurb": "The Christian Solomonic kingdom of Ethiopia in its Gondarine era, ruled from Gondar, pressed by Oromo expansion and rivalries among its nobles."
+},
+{
+"name": "Ayutthaya",
+"family": "seasia",
+"capital": "Ayutthaya",
+"blurb": "The Siamese kingdom of Ayutthaya, a wealthy Theravada Buddhist trading power on the Chao Phraya, dominant across the central Thai lands."
+},
+{
+"name": "Ava (Toungoo Burma)",
+"family": "seasia",
+"capital": "Ava",
+"blurb": "The Burmese Toungoo dynasty ruled the Irrawaddy valley from Ava, weakening in 1715 toward the collapse that would come in the 1750s."
+},
+{
+"name": "Shan states",
+"family": "seasia",
+"blurb": "A patchwork of Tai Shan principalities in the uplands between Burma and China, nominally under Burmese or Chinese overlordship."
+},
+{
+"name": "Egypt (Ottoman)",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Egypt was an Ottoman eyalet governed in practice by rival Mamluk bey households from Cairo, a rich Nile province semi-detached from Istanbul's control."
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Thăng Long (Hanoi)",
+"blurb": "Vietnam under the nominal Lê dynasty was split between the Trịnh lords ruling the north from Thăng Long and the Nguyễn lords holding the south."
+},
+{
+"name": "Malay sultanates",
+"family": "islamic",
+"blurb": "The Muslim Malay sultanates of the peninsula, led by Johor, heir to Malacca, alongside Kedah, Perak, and others astride the Straits trade."
+},
+{
+"name": "Laotian states",
+"family": "seasia",
+"blurb": "The Lao lands after the breakup of Lan Xang, divided among the kingdoms of Vientiane, Luang Prabang, and emerging Champasak."
+},
+{
+"name": "Swahili coast (Zanzibar)",
+"family": "african",
+"blurb": "The Swahili Muslim city-states of the East African coast, including Zanzibar, falling under Omani Arab overlordship after Portugal's expulsion from Mombasa."
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"capital": "Oudong",
+"blurb": "Post-Angkor Cambodia, ruled from Oudong, a weakened Khmer kingdom squeezed between Siam and the advancing Vietnamese Nguyễn lords."
+},
+{
+"name": "Imamate of Aussa",
+"family": "islamic",
+"capital": "Aussa",
+"blurb": "The Muslim Afar imamate of Aussa in the lower Awash valley, a remnant successor of the Adal Sultanate on Ethiopia's eastern desert edge."
+},
+{
+"name": "Lan Na",
+"family": "seasia",
+"capital": "Chiang Mai",
+"blurb": "The northern Thai kingdom of Lan Na, centered on Chiang Mai, held as a tributary under Burmese Toungoo control in 1715."
+},
+{
+"name": "Hindu kingdoms (Dutch-suzerain)",
+"family": "indic",
+"blurb": "Hindu rajas of the Indian coast under nominal Dutch VOC suzerainty, chiefly the Malabar rulers such as Cochin, subordinated allies after the company supplanted "
+},
+{
+"name": "Maratha Confederacy",
+"family": "indic",
+"capital": "Satara",
+"blurb": "The rising Maratha power under Chhatrapati Shahu, ruled from Satara, expanding out of the Deccan and steadily eroding Mughal authority."
+},
+{
+"name": "Hindu kingdoms (South India)",
+"family": "indic",
+"blurb": "Independent Hindu kingdoms of the Indian south, such as Mysore under the Wodeyars and other Deccan and southern rajas beyond Mughal and Maratha control."
+},
+{
+"name": "Nogai Horde",
+"family": "steppe",
+"blurb": "The Nogai, Turkic-Mongol pastoral nomads of the steppe north of the Caucasus and Black Sea, loosely tied to the Crimean Tatars."
+},
+{
+"name": "Zaydi Imamate of Yemen",
+"family": "islamic",
+"capital": "Sana'a",
+"blurb": "The Zaydi Qasimid imamate ruled highland Yemen after expelling the Ottomans, its port of Mocha the world's main source of coffee."
+},
+{
+"name": "Russia (Tsardom)",
+"family": "colonial",
+"capital": "St. Petersburg",
+"blurb": "Peter the Great's expanding Russian state, its new capital at St. Petersburg, whose southern frontier reached the steppe and Caspian edge of the map."
+},
+{
+"name": "Arakan (Mrauk U)",
+"family": "seasia",
+"capital": "Mrauk U",
+"blurb": "The Buddhist coastal kingdom of Mrauk U on the Bay of Bengal, once a powerful maritime and slaving state, by 1715 in decline."
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "The Drukpa Buddhist theocracy of Bhutan in the eastern Himalaya, consolidated by the Zhabdrung's successors and ruled from Punakha."
+},
+{
+"name": "Oman (Ya'ariba)",
+"family": "islamic",
+"capital": "Rustaq",
+"blurb": "The Ya'ariba imamate of Oman, a maritime power that had expelled the Portuguese from Muscat and extended its rule to the East African coast, taking Mombasa in 1"
+},
+{
+"name": "Kandy",
+"family": "indic",
+"capital": "Kandy",
+"blurb": "The Sinhalese Buddhist kingdom of Kandy in Sri Lanka's highlands, holding the interior against Dutch control of the coasts."
+},
+{
+"name": "Dutch Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "The Dutch VOC territories ringing coastal Sri Lanka, ruled from Colombo, controlling the cinnamon trade after supplanting the Portuguese."
+},
+{
+"name": "Ceylon (native)",
+"family": "indic",
+"blurb": "Native Sinhalese and Tamil districts of Sri Lanka outside direct Dutch rule, the island's people beyond the coastal company forts."
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Kampong Ayer (Brunei)",
+"blurb": "The Muslim Sultanate of Brunei on Borneo's northwest coast, a maritime trading state much reduced from its 16th-century peak."
+},
+{
+"name": "Hong Kong (Qing Guangdong)",
+"family": "sinic",
+"blurb": "In 1715 the future Hong Kong was simply part of Qing Guangdong, a cluster of fishing and farming settlements. British rule lay over a century away."
+},
+{
+"name": "Warsangali Sultanate",
+"family": "islamic",
+"capital": "Las Khorey",
+"blurb": "A Somali sultanate on the northeastern Horn coast, founded in the 13th century, trading frankincense and livestock across the Gulf of Aden."
+}
+]
+}

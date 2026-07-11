@@ -1,0 +1,55 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Rouran Khaganate", "conf": "low"},
+    {"gid": 104, "owner": "Zhangzhung", "conf": "low"},
+    {"gid": 106, "owner": "Tuyuhun", "conf": "high"},
+    {"gid": 114, "owner": "Northern Wei (Tuoba)", "conf": "low"},
+    {"gid": 101, "owner": "Southern Qi (Southern Dynasties)", "conf": "low"},
+    {"gid": 111, "owner": "Northern Wei (Tuoba)", "conf": "high"},
+    {"gid": 95, "owner": "Cuan (Nanzhong)", "conf": "high"},
+    {"gid": 93, "owner": "Southern Qi (Southern Dynasties)", "conf": "high"},
+    {"gid": 108, "owner": "Northern Wei (Tuoba)", "conf": "high"},
+    {"gid": 98, "owner": "Southern Qi (Southern Dynasties)", "conf": "high"},
+    {"gid": 100, "owner": "Southern Qi (Southern Dynasties)", "conf": "high"},
+    {"gid": 96, "owner": "Southern Qi (Southern Dynasties)", "conf": "low"},
+    {"gid": 103, "owner": "Northern Wei (Tuoba)", "conf": "high"},
+    {"gid": 109, "owner": "Northern Wei (Tuoba)", "conf": "high"},
+    {"gid": 116, "owner": "Southern Qi (Southern Dynasties)", "conf": "high"},
+    {"gid": 112, "owner": "Northern Wei (Tuoba)", "conf": "high"},
+    {"gid": 97, "owner": "Southern Qi (Southern Dynasties)", "conf": "high"},
+    {"gid": 99, "owner": "Southern Qi (Southern Dynasties)", "conf": "high"},
+    {"gid": 107, "owner": "Northern Wei (Tuoba)", "conf": "high"},
+    {"gid": 102, "owner": "Southern Qi (Southern Dynasties)", "conf": "low"},
+    {"gid": 92, "owner": "STATELESS", "conf": "high"},
+    {"gid": 105, "owner": "Northern Wei (Tuoba)", "conf": "high"},
+    {"gid": 110, "owner": "Northern Wei (Tuoba)", "conf": "high"},
+    {"gid": 94, "owner": "Southern Qi (Southern Dynasties)", "conf": "high"},
+    {"gid": 115, "owner": "Southern Qi (Southern Dynasties)", "conf": "high"},
+    {"gid": 400, "owner": "Rouran Khaganate", "conf": "high"},
+    {"gid": 395, "owner": "Rouran Khaganate", "conf": "high"},
+    {"gid": 397, "owner": "Rouran Khaganate", "conf": "high"},
+    {"gid": 398, "owner": "Rouran Khaganate", "conf": "high"},
+    {"gid": 399, "owner": "Rouran Khaganate", "conf": "high"},
+    {"gid": 401, "owner": "Rouran Khaganate", "conf": "high"},
+    {"gid": 396, "owner": "Rouran Khaganate", "conf": "high"},
+    {"gid": 394, "owner": "Rouran Khaganate", "conf": "high"}
+  ],
+  "new_polities": [
+    {
+      "name": "Tuyuhun",
+      "family": "steppe",
+      "blurb": "Xianbei-descended nomad kingdom around Koko Nor (Qinghai Lake) from the early 4th century CE, controlling pastures and Silk Road byways between Northern Wei, the Tarim, and the Tibetan plateau."
+    },
+    {
+      "name": "Zhangzhung",
+      "family": "tibetan",
+      "capital": "Khyunglung",
+      "blurb": "Kingdom of the western Tibetan plateau centered near Mount Kailash, known from Bon tradition and later Tibetan records; absorbed by the Tibetan Empire in the 7th century CE."
+    },
+    {
+      "name": "Cuan (Nanzhong)",
+      "family": "sinic",
+      "blurb": "Hereditary Cuan clan regime ruling Nanzhong (Yunnan and adjacent uplands) from the mid 4th century CE, nominally subject to the southern dynasties but autonomous in practice."
+    }
+  ]
+}

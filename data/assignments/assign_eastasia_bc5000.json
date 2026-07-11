@@ -1,0 +1,64 @@
+{
+"assignments": [
+{"gid": 113, "owner": "STATELESS", "conf": "high"},
+{"gid": 104, "owner": "STATELESS", "conf": "high"},
+{"gid": 106, "owner": "STATELESS", "conf": "high"},
+{"gid": 114, "owner": "STATELESS", "conf": "high"},
+{"gid": 101, "owner": "STATELESS", "conf": "high"},
+{"gid": 111, "owner": "STATELESS", "conf": "low"},
+{"gid": 95, "owner": "STATELESS", "conf": "high"},
+{"gid": 93, "owner": "STATELESS", "conf": "high"},
+{"gid": 108, "owner": "Yangshao culture", "conf": "high"},
+{"gid": 98, "owner": "Tangjiagang culture", "conf": "low"},
+{"gid": 100, "owner": "Chengbeixi culture", "conf": "low"},
+{"gid": 96, "owner": "STATELESS", "conf": "high"},
+{"gid": 103, "owner": "Yangshao culture", "conf": "high"},
+{"gid": 109, "owner": "Yangshao culture", "conf": "low"},
+{"gid": 116, "owner": "STATELESS", "conf": "high"},
+{"gid": 112, "owner": "Cishan culture", "conf": "low"},
+{"gid": 97, "owner": "STATELESS", "conf": "high"},
+{"gid": 99, "owner": "STATELESS", "conf": "low"},
+{"gid": 107, "owner": "STATELESS", "conf": "high"},
+{"gid": 102, "owner": "STATELESS", "conf": "low"},
+{"gid": 92, "owner": "STATELESS", "conf": "high"},
+{"gid": 105, "owner": "Beixin culture", "conf": "low"},
+{"gid": 110, "owner": "STATELESS", "conf": "low"},
+{"gid": 94, "owner": "STATELESS", "conf": "high"},
+{"gid": 115, "owner": "STATELESS", "conf": "high"},
+{"gid": 400, "owner": "STATELESS", "conf": "high"},
+{"gid": 395, "owner": "STATELESS", "conf": "high"},
+{"gid": 397, "owner": "STATELESS", "conf": "high"},
+{"gid": 398, "owner": "STATELESS", "conf": "high"},
+{"gid": 399, "owner": "STATELESS", "conf": "high"},
+{"gid": 401, "owner": "STATELESS", "conf": "high"},
+{"gid": 396, "owner": "STATELESS", "conf": "high"},
+{"gid": 394, "owner": "STATELESS", "conf": "high"}
+],
+"new_polities": [
+{
+"name": "Yangshao culture",
+"family": "sinic",
+"blurb": "Millet-farming village culture of the middle Yellow River and Wei valley, c. 5000 to 3000 BCE. Painted-pottery villages like Banpo and Jiangzhai, with no states, cities, or writing."
+},
+{
+"name": "Cishan culture",
+"family": "sinic",
+"blurb": "Millet-farming culture of the southern Hebei plain, c. 6500 to 5000 BCE, famous for storage pits of foxtail millet. By 5000 BCE its last villages were giving way to the Yangshao horizon."
+},
+{
+"name": "Beixin culture",
+"family": "sinic",
+"blurb": "Neolithic millet-farming culture of Shandong and the lower Yellow River basin, c. 5300 to 4100 BCE, named for the type site at Tengzhou. Ancestral to the Dawenkou culture."
+},
+{
+"name": "Chengbeixi culture",
+"family": "sinic",
+"blurb": "Early rice-growing and fishing culture of the Yangtze gorges and western Hubei, c. 5800 to 4700 BCE. Its riverside villages preceded the Daxi culture in the middle Yangtze."
+},
+{
+"name": "Tangjiagang culture",
+"family": "sinic",
+"blurb": "Rice-farming villages around Dongting Lake in northern Hunan, c. 5000 to 4300 BCE, heirs of the Pengtoushan rice pioneers and forerunners of the Daxi culture."
+}
+]
+}

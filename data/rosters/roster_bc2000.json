@@ -1,0 +1,137 @@
+{
+"era_title": "After the Fall of Ur",
+"era_narrative": "The first urban world is in upheaval. Ur III has just fallen to an Elamite sack and Amorite pressure, leaving Isin, Larsa, and rival city-states to contest Mesopotamia while Middle Kingdom Egypt, reunified from Thebes, faces a rising Kerma in Nubia. Elam stands ascendant on the Iranian plateau. The Oxus oasis towns and Namazga tie Central Asia into Indus trade networks, and the Harappan cities stand at their mature height. Sintashta charioteers and Catacomb herders master horse and bronze on the steppe. On the Yellow River the late Longshan world shades into the semi-legendary Xia, and Austronesian voyagers push south through the islands.",
+"polities": [
+{
+"name": "Austroasiatic rice cultivators",
+"family": "stateless",
+"blurb": "Austroasiatic-speaking Neolithic farmers spreading wet rice cultivation from southern China into mainland Southeast Asia. Ancestors of the later Mon and Khmer p"
+},
+{
+"name": "Proto-Tai peoples",
+"family": "stateless",
+"blurb": "Kra-Dai-speaking rice farmers of southern China, distant ancestors of the Thai and Lao. In 2000 BCE they lived in village communities far from any state."
+},
+{
+"name": "Bantu peoples",
+"family": "african",
+"blurb": "Bantu-speaking farming communities near the start of their great expansion out of west-central Africa. Their spread of agriculture, and later ironworking, would"
+},
+{
+"name": "Semitic pastoral peoples",
+"family": "stateless",
+"blurb": "Semitic-speaking herders and villagers of Arabia and the Syrian steppe. Amorite groups among them were pushing into Mesopotamia and would found its next great d"
+},
+{
+"name": "Andronovo horizon",
+"family": "steppe",
+"blurb": "Herders of the Kazakh steppe in the age of the Sintashta charioteers, the milieu from which the Andronovo horizon grew. Their bronze, horses, and Indo-Iranian s"
+},
+{
+"name": "Tibeto-Burman peoples",
+"family": "stateless",
+"blurb": "Tibeto-Burman-speaking farmers and herders of the eastern Himalaya, the Tibetan plateau margins, and upland Southeast Asia, organized in villages and chiefdoms "
+},
+{
+"name": "Austronesian peoples",
+"family": "austronesian",
+"blurb": "Seafaring farmers expanding from Taiwan through the Philippines into Indonesia around this time, carrying rice, pigs, pottery, and outrigger canoes. One of hist"
+},
+{
+"name": "Indus Valley Civilization",
+"family": "indic",
+"blurb": "Mature Harappan civilization at its height: planned brick cities like Mohenjo-daro, standardized weights, drainage, and an undeciphered script. The largest urba"
+},
+{
+"name": "Saharan pastoral nomads",
+"family": "stateless",
+"blurb": "Cattle-herding nomads of the eastern Sahara. As the desert dried after the African Humid Period, many drifted toward the Nile, feeding populations into Egypt an"
+},
+{
+"name": "Catacomb culture",
+"family": "steppe",
+"blurb": "Bronze Age pastoralists of the Pontic-Caspian steppe, named for the catacomb grave chambers they cut beneath kurgans. Wagon-using herders who succeeded the Yamn"
+},
+{
+"name": "Ur III",
+"family": "neareast",
+"capital": "Ur",
+"blurb": "The Neo-Sumerian empire of Ur, the last great Sumerian state. Around 2004 BCE Elamites sacked the city and carried off King Ibbi-Sin, leaving Isin and Larsa to "
+},
+{
+"name": "Oxus Civilization (BMAC)",
+"family": "iranic",
+"capital": "Gonur Depe",
+"blurb": "Fortified oasis towns of Bactria and Margiana with monumental walled compounds and fine metalwork, trading with the Indus, Iran, and Mesopotamia at the heart of"
+},
+{
+"name": "Elam",
+"family": "iranic",
+"capital": "Susa",
+"blurb": "Elamite kingdom under the Shimashki dynasty. Its king Kindattu sacked Ur around 2004 BCE and captured Ibbi-Sin, ending the Ur III empire and making Elam a major"
+},
+{
+"name": "Dravidian peoples",
+"family": "stateless",
+"blurb": "Farming and herding communities of peninsular India, including the southern Neolithic ash-mound cultures, living beyond the Harappan urban zone without state or"
+},
+{
+"name": "Xia",
+"family": "sinic",
+"blurb": "Semi-legendary first dynasty of China on the middle Yellow River. In 2000 BCE this is the late Longshan world of walled towns from which the Erlitou state would"
+},
+{
+"name": "Independent city-states",
+"family": "stateless",
+"blurb": "A belt of small independent Bronze Age city-states, each ruling little more than its own walls and hinterland, typical of the urban world between the great rive"
+},
+{
+"name": "Early Anatolians (proto-Hittites)",
+"family": "neareast",
+"blurb": "Early Indo-European Anatolians, ancestors of the Hittites, settling among the native Hattians of central Anatolia. The Hittite kingdom itself was still some thr"
+},
+{
+"name": "Anatolian tribes",
+"family": "stateless",
+"blurb": "Hattian and other communities of Anatolia living in small towns and chiefdoms. Assyrian merchant colonies like the karum of Kanesh would soon draw the region in"
+},
+{
+"name": "Early Korean peoples",
+"family": "sinic",
+"blurb": "Jeulmun-period fishing, foraging, and early farming communities of the Korean peninsula, marked by comb-pattern pottery. State formation lay well over a millenn"
+},
+{
+"name": "Khoisan peoples",
+"family": "african",
+"blurb": "Hunter-gatherer bands of eastern and southern Africa ancestral to Khoisan-speaking peoples, holding lands the Bantu expansion had not yet reached."
+},
+{
+"name": "Egypt (Middle Kingdom)",
+"family": "nile",
+"capital": "Thebes",
+"blurb": "Middle Kingdom Egypt, reunified by Mentuhotep II of the Theban 11th Dynasty after the First Intermediate Period a half-century earlier. A confident, centralized"
+},
+{
+"name": "Namazga culture",
+"family": "iranic",
+"blurb": "Proto-urban Bronze Age culture of the Kopet Dag foothills in southern Turkmenistan, centered on towns like Namazga-Tepe and Altyn-Depe and closely tied to the O"
+},
+{
+"name": "Canaan",
+"family": "neareast",
+"blurb": "Canaanite towns of the Levant re-urbanizing at the dawn of the Middle Bronze Age, positioned on the trade routes linking Egypt to Syria and Mesopotamia."
+},
+{
+"name": "Hurrian kingdoms",
+"family": "neareast",
+"capital": "Urkesh",
+"blurb": "Hurrian principalities of the northern Mesopotamian and Zagros fringe, best known from Urkesh. Their descendants would later build the kingdom of Mitanni."
+},
+{
+"name": "Kerma",
+"family": "nile",
+"capital": "Kerma",
+"blurb": "Nubian kingdom rising around the city of Kerma on the upper Nile, controlling trade in gold, ivory, and cattle. It would grow into Egypt's chief African rival."
+}
+]
+}

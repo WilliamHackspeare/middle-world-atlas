@@ -1,0 +1,49 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Han Empire (Eastern Han)", "conf": "low"},
+    {"gid": 104, "owner": "STATELESS", "conf": "high"},
+    {"gid": 106, "owner": "STATELESS", "conf": "high"},
+    {"gid": 114, "owner": "Southern Xiongnu", "conf": "high"},
+    {"gid": 101, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 111, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 95, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 93, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 108, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 98, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 100, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 96, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 103, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 109, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 116, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 112, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 97, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 99, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 107, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 102, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 92, "owner": "Hainan", "conf": "high"},
+    {"gid": 105, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 110, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 94, "owner": "Han Empire (Eastern Han)", "conf": "low"},
+    {"gid": 115, "owner": "Han Empire (Eastern Han)", "conf": "high"},
+    {"gid": 400, "owner": "Southern Xiongnu", "conf": "low"},
+    {"gid": 395, "owner": "Xianbei", "conf": "low"},
+    {"gid": 397, "owner": "Northern Xiongnu", "conf": "low"},
+    {"gid": 398, "owner": "Xianbei", "conf": "low"},
+    {"gid": 399, "owner": "Xianbei", "conf": "low"},
+    {"gid": 401, "owner": "Xianbei", "conf": "low"},
+    {"gid": 396, "owner": "Xianbei", "conf": "high"},
+    {"gid": 394, "owner": "Northern Xiongnu", "conf": "low"}
+  ],
+  "new_polities": [
+    {
+      "name": "Xianbei",
+      "family": "steppe",
+      "blurb": "Proto-Mongolic nomads from the Greater Khingan range who occupied the former Xiongnu heartland of Mongolia after 91 CE, absorbing many Xiongnu tribes. Unified under Tanshihuai only in the mid-100s CE."
+    },
+    {
+      "name": "Northern Xiongnu",
+      "family": "steppe",
+      "blurb": "Rump of the Northern Xiongnu after Han and Xianbei victories of 89 to 91 CE, remnant tribes holding the Altai and eastern Dzungaria until the Xianbei crushed them in the mid-100s CE."
+    }
+  ]
+}

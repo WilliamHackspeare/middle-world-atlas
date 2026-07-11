@@ -1,0 +1,294 @@
+{
+"era_title": "Company Ascendant, Old Empires Strained",
+"era_narrative": "In 1800 the Ottoman Empire holds the Near East under Selim III, reeling from Napoleon's seizure of Egypt, while Qajar Persia rules the Iranian plateau and the Durrani Afghans command the passes to India. Across Arabia the Wahhabi Saudi emirate of Diriyah expands, and a fragmented Ethiopia persists in the Horn. India is the pivot: the British East India Company, dominant after Tipu Sultan's fall, faces a fracturing Maratha confederacy, the rising Sikhs of Ranjit Singh, and Muslim nawabs reduced to clients. Beyond, Konbaung Burma, Chakri Siam, and the Vietnamese realms hold the mainland, the Dutch grip Java, and the Qing Empire, strained by the White Lotus revolt, closes the East.",
+"polities": [
+{
+"name": "Qing Empire",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "Manchu-ruled empire at its greatest extent under the Jiaqing Emperor, though the White Lotus Rebellion (1796-1804) and fiscal strain were eroding the prosperity"
+},
+{
+"name": "Central Asian Khanates",
+"family": "steppe",
+"capital": "Bukhara",
+"blurb": "The Uzbek states of Transoxiana: the Manghit emirate of Bukhara, the khanate of Khiva, and rising Kokand, Turco-Persian Muslim polities ruling the oasis cities "
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "Sunni Islamic empire spanning Anatolia, the Levant, Iraq, and the Arab lands under Selim III, whose reforms followed Napoleon's 1798 invasion and occupation of "
+},
+{
+"name": "Persia",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "Qajar Persia under Fath-Ali Shah, the dynasty founded by Agha Mohammad Khan in the 1790s, ruling the Iranian plateau from its new capital at Tehran."
+},
+{
+"name": "Afghanistan",
+"family": "iranic",
+"capital": "Kabul",
+"blurb": "The Durrani Empire of the Pashtun Sadozai kings under Zaman Shah, a Persianate Muslim realm stretching from Khorasan to Kashmir, weakening amid succession strif"
+},
+{
+"name": "Maratha Confederacy",
+"family": "indic",
+"capital": "Pune",
+"blurb": "Hindu confederacy of the Peshwa at Pune and the Scindia, Holkar, Gaekwad, and Bhonsle houses, still the dominant Indian power but fracturing into rival, British"
+},
+{
+"name": "Dutch East Indies",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "Dutch possessions across Java and the Indonesian archipelago, passing from the bankrupt VOC, dissolved in 1799, to direct rule by the Batavian Republic, centere"
+},
+{
+"name": "Rattanakosin Kingdom",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "Siam under Rama I of the Chakri dynasty, ruling from the new capital at Bangkok and dominant over Lao, Khmer, and northern Malay tributaries."
+},
+{
+"name": "Nejd",
+"family": "islamic",
+"capital": "Diriyah",
+"blurb": "The Emirate of Diriyah, the first Saudi state allied with the Wahhabi movement, expanding across central Arabia from its capital at Diriyah in Najd."
+},
+{
+"name": "Burma",
+"family": "seasia",
+"capital": "Amarapura",
+"blurb": "Konbaung dynasty of Burma under Bodawpaya, ruling from Amarapura after conquering Arakan and pressing Siam, one of mainland Southeast Asia's strongest kingdoms."
+},
+{
+"name": "Rajputs",
+"family": "indic",
+"blurb": "The Rajput kingdoms of Rajputana, including Marwar, Mewar, and Jaipur, Hindu warrior states drained by Maratha tribute demands and internecine wars."
+},
+{
+"name": "Sikhs",
+"family": "indic",
+"capital": "Lahore",
+"blurb": "The Sikh misls of Punjab consolidating under Ranjit Singh, who seized Lahore in 1799 and began forging the state that became the Sikh Empire."
+},
+{
+"name": "Oromo",
+"family": "african",
+"blurb": "Oromo peoples across the southern Ethiopian highlands and Horn, organized through the gadaa age-grade system and emerging local monarchies rather than a single "
+},
+{
+"name": "Bundelkhand",
+"family": "indic",
+"blurb": "Region of central India held by Bundela Rajput chiefs and contested by the Marathas, a patchwork of small principalities under shifting overlordship."
+},
+{
+"name": "Russian Empire",
+"family": "colonial",
+"capital": "Saint Petersburg",
+"blurb": "Southern fringe of the Russian Empire under Paul I, reaching the Caspian steppe and Caucasus foothills as Russia pressed toward Persia and the Central Asian fro"
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Phú Xuân",
+"blurb": "The Tây Sơn dynasty ruling northern and central Vietnam from Phú Xuân, its power collapsing as Nguyễn Ánh's forces advanced from the south toward reunification "
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"capital": "Gondar",
+"blurb": "The Ethiopian Empire in the Zemene Mesafint, its Solomonic emperors at Gondar reduced to figureheads while regional warlords and the ras of powerful provinces h"
+},
+{
+"name": "Malaya",
+"family": "islamic",
+"blurb": "The Malay sultanates of the peninsula, including Kedah, Perak, Selangor, and Johor-Riau, Muslim maritime states, several paying tribute to Siam in the north."
+},
+{
+"name": "Nepal",
+"family": "indic",
+"capital": "Kathmandu",
+"blurb": "The Kingdom of Nepal under the Hindu Shah dynasty, unified from Gorkha, ruling the Himalayan midhills from Kathmandu and expanding along the range."
+},
+{
+"name": "Zanzibar",
+"family": "islamic",
+"capital": "Zanzibar",
+"blurb": "The Swahili coast island of Zanzibar under Omani Busaidi suzerainty, a Muslim entrepôt in the Indian Ocean trade in ivory, cloves, and enslaved people."
+},
+{
+"name": "Funj",
+"family": "islamic",
+"capital": "Sennar",
+"blurb": "The Funj Sultanate of Sennar, a Muslim state on the Blue Nile in Sudan, in decline as its provincial vassals and the Hamaj regents fractured central authority."
+},
+{
+"name": "Nizam's Dominions",
+"family": "islamic",
+"capital": "Hyderabad",
+"blurb": "Hyderabad State under the Asaf Jahi Nizam Ali Khan, a Muslim dynasty ruling the Deccan, bound to the British by the 1798 subsidiary alliance."
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"capital": "Oudong",
+"blurb": "The Khmer kingdom at Oudong, governed by regents for the child heir Ang Chan under Siamese tutelage, squeezed between Siam and Vietnam and increasingly a tribut"
+},
+{
+"name": "Sindh",
+"family": "islamic",
+"capital": "Hyderabad (Sindh)",
+"blurb": "The Talpur amirs of Sindh, a Baloch Muslim dynasty ruling the lower Indus from Hyderabad after supplanting the Kalhoras in 1783."
+},
+{
+"name": "Awsa",
+"family": "islamic",
+"capital": "Aussa",
+"blurb": "The Sultanate of Aussa in the Afar lowlands, a Muslim state and heir to the Imamate of Aussa, controlling caravan routes between the Ethiopian highlands and the"
+},
+{
+"name": "Circars",
+"family": "colonial",
+"blurb": "The Northern Circars, the coastal Andhra strip held by the British East India Company since 1766 and administered from Madras."
+},
+{
+"name": "Mysore",
+"family": "indic",
+"capital": "Mysore",
+"blurb": "Kingdom of Mysore, restored to the Hindu Wodeyar dynasty under a British subsidiary alliance after Tipu Sultan's death at Seringapatam in 1799."
+},
+{
+"name": "Carnatic",
+"family": "islamic",
+"capital": "Arcot",
+"blurb": "The Nawab of the Carnatic at Arcot, a Muslim ruler reduced to a British client, on the eve of outright annexation by the East India Company in 1801."
+},
+{
+"name": "Oman",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "The Al Busaidi sultanate of Oman, a Muslim maritime power ruling from Muscat with commercial reach across the Persian Gulf and the East African coast."
+},
+{
+"name": "Yemen",
+"family": "islamic",
+"capital": "Sana'a",
+"blurb": "The Zaidi imamate of Yemen ruling the highlands from Sana'a, its coffee-exporting authority fragmenting as coastal and Tihama regions slipped from control."
+},
+{
+"name": "Arakan",
+"family": "seasia",
+"capital": "Mrauk U",
+"blurb": "Arakan on the Bay of Bengal coast, conquered by Konbaung Burma in 1785 and ruled as a province, its people fleeing the harsh occupation toward British Bengal."
+},
+{
+"name": "Ceylon",
+"family": "colonial",
+"blurb": "The former Dutch maritime provinces of Ceylon, seized by the British in 1796 during the Napoleonic wars, ringing the still-independent Kandyan interior."
+},
+{
+"name": "Oudh",
+"family": "islamic",
+"capital": "Lucknow",
+"blurb": "The Nawab of Awadh (Oudh), a Shia Muslim state ruling the Ganges plain from Lucknow, a wealthy British subsidiary ally soon forced to cede half its territory."
+},
+{
+"name": "Bahawalpur",
+"family": "islamic",
+"capital": "Bahawalpur",
+"blurb": "The princely state of Bahawalpur under the Abbasi Daudpota nawabs, a Muslim dynasty ruling the Sutlej and Indus tracts of southern Punjab."
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "The Buddhist kingdom of Bhutan under the dual Druk Desi and Zhabdrung system, ruling the eastern Himalayas from Punakha."
+},
+{
+"name": "Cochin China",
+"family": "seasia",
+"capital": "Gia Dinh",
+"blurb": "The southern Vietnamese domain of Nguyễn Ánh, based at Gia Dinh, from which he waged the campaign that overthrew the Tây Sơn and founded the Nguyễn dynasty in 1"
+},
+{
+"name": "Ambur",
+"family": "islamic",
+"blurb": "Ambur, a fort town in the Carnatic uplands of the Tamil country, within the orbit of the Arcot nawabs and the belt of strongholds contested through the Anglo-My"
+},
+{
+"name": "Kandy",
+"family": "indic",
+"capital": "Kandy",
+"blurb": "The Kingdom of Kandy in the mountainous interior of Sri Lanka, the last independent Sinhalese Buddhist realm, holding out against the coastal British."
+},
+{
+"name": "Kanara",
+"family": "colonial",
+"blurb": "The Canara coast of Karnataka, taken from Mysore by the British East India Company after Tipu Sultan's fall in 1799 and administered as a new district."
+},
+{
+"name": "Cochin",
+"family": "indic",
+"capital": "Cochin",
+"blurb": "The Hindu kingdom of Cochin on the Malabar coast, a former Dutch protectorate drawn into the British orbit in the 1790s while keeping its raja."
+},
+{
+"name": "Travancore",
+"family": "indic",
+"capital": "Thiruvananthapuram",
+"blurb": "The Hindu kingdom of Travancore in southern Kerala under its maharaja, prosperous from pepper and a British subsidiary ally from 1795, its old Dutch ties long f"
+},
+{
+"name": "Malabar",
+"family": "colonial",
+"blurb": "The Malabar coast, ceded by Tipu Sultan to the British in 1792 and transferred from Bombay to the Madras Presidency in 1800, its pepper ports long coveted by Eu"
+},
+{
+"name": "Rift Valley States",
+"family": "african",
+"blurb": "Small farming and pastoral polities and peoples of the East African Rift highlands, Bantu and Nilotic communities organized in chiefdoms rather than a centraliz"
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "The Sultanate of Brunei on northern Borneo, a Muslim maritime state much reduced from its heyday, its coastal authority eroding among rival chiefs."
+},
+{
+"name": "Gooty",
+"family": "colonial",
+"blurb": "Gooty, a hill fort in the Andhra Deccan, a former Maratha stronghold taken by Mysore, assigned to the Nizam in 1799, and ceded to the British with the Ceded Dis"
+},
+{
+"name": "Madras",
+"family": "colonial",
+"capital": "Madras",
+"blurb": "The British East India Company presidency of Madras, centered on Fort St George, the base for Company power and conquest across southern India."
+},
+{
+"name": "Goa",
+"family": "colonial",
+"capital": "Old Goa",
+"blurb": "Portuguese Goa, seat of the Estado da Índia, the oldest surviving European colony in India, a Catholic enclave on the Konkan coast."
+},
+{
+"name": "Hong Kong",
+"family": "sinic",
+"blurb": "A cluster of fishing settlements on the Guangdong coast under Qing rule, unremarkable in 1800; the British colony of Hong Kong did not exist until its cession i"
+},
+{
+"name": "Siam",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "A border sliver of Chakri Siam, the same Rattanakosin kingdom ruled from Bangkok that dominated the central mainland and its Lao and Khmer tributaries."
+},
+{
+"name": "Laos",
+"family": "seasia",
+"capital": "Vientiane",
+"blurb": "The Lao kingdoms of Vientiane, Luang Prabang, and Champasak along the Mekong, Buddhist states reduced to tributaries of Siam after 1779."
+}
+]
+}

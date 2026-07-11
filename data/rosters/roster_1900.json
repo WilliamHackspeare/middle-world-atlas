@@ -1,0 +1,176 @@
+{
+"era_title": "High Noon of Empire",
+"era_narrative": "In 1900 the map is carved among empires. The Ottomans under Abdul Hamid II hold Anatolia and the Arab lands, with British-occupied Egypt on the Nile and the Rashidi emirs ruling interior Arabia. Qajar Persia and Abdur Rahman's Afghanistan survive as buffers between Britain and a Russia that has swallowed the Central Asian khanates. The British Raj dominates South Asia, while Hindu Nepal and Buddhist Bhutan stay autonomous. Independent Siam threads between British Burma and French Indochina, the humiliated Qing reel from the Boxer Uprising, and the Dutch grind down Aceh. In Africa, Menelik's Ethiopia stands victorious after Adwa while British protectorates close over Zanzibar and Buganda.",
+"polities": [
+{
+"name": "Qing Empire (Manchu)",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "The Manchu Qing dynasty ruling China. In 1900 the anti-foreign Boxer Uprising and the Eight-Nation intervention exposed its weakness and deepened foreign domina"
+},
+{
+"name": "British Raj",
+"family": "colonial",
+"capital": "Calcutta",
+"blurb": "British crown rule over the Indian subcontinent, the empire's most valuable possession, administered from Calcutta with Queen Victoria as Empress of India."
+},
+{
+"name": "Russian Empire",
+"family": "colonial",
+"capital": "Saint Petersburg",
+"blurb": "Tsarist Russia under Nicholas II, whose conquests of Turkestan and the Kazakh steppe push into the map's north, ruled from Saint Petersburg."
+},
+{
+"name": "Arabia",
+"family": "islamic",
+"capital": "Ha'il",
+"blurb": "Interior Arabia. In 1900 the Rashidi Emirate of Jabal Shammar dominated Nejd from Ha'il, having expelled the Saudis, while the Ottomans held the Hejaz."
+},
+{
+"name": "Persia",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "Qajar Persia under Muzaffar al-Din Shah, an independent but weakening monarchy squeezed between British and Russian spheres of influence."
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "The Ottoman Empire under Abdul Hamid II, still spanning Anatolia, the Levant, Mesopotamia, and the Arabian coasts, but pressed by European powers and internal s"
+},
+{
+"name": "Dutch East Indies",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "The Netherlands Indies, colonial rule over the Indonesian archipelago from Batavia, still fighting the long war to subdue Aceh in the far west."
+},
+{
+"name": "Egypt",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "The Khedivate of Egypt, nominally Ottoman but under British military occupation since 1882. Britain ran finance and the Suez Canal, and from 1899 shared the rec"
+},
+{
+"name": "French Indochina",
+"family": "colonial",
+"capital": "Saigon",
+"blurb": "The French Indochinese Union joining Cochinchina, Annam, Tonkin, Cambodia, and Laos under colonial rule, administered from Saigon before the capital moved to Ha"
+},
+{
+"name": "Afghanistan",
+"family": "iranic",
+"capital": "Kabul",
+"blurb": "The Emirate of Afghanistan under Abdur Rahman Khan, the Iron Amir, a buffer state whose foreign relations Britain controlled while Russia pressed its northern f"
+},
+{
+"name": "Rattanakosin Kingdom (Siam)",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "The Kingdom of Siam under Chulalongkorn (Rama V), the only Southeast Asian state to stay independent, modernizing on its own terms after ceding the Lao lands ea"
+},
+{
+"name": "Central Asian Khanates",
+"family": "steppe",
+"capital": "Bukhara",
+"blurb": "The Emirate of Bukhara and Khanate of Khiva, Uzbek-ruled Muslim states reduced to Russian protectorates, their foreign affairs and much of their trade controlle"
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"capital": "Addis Ababa",
+"blurb": "The Ethiopian Empire under Menelik II, which crushed Italy at Adwa in 1896 to secure its independence, then expanded across the Horn from its new capital Addis "
+},
+{
+"name": "British Malaya",
+"family": "colonial",
+"capital": "Kuala Lumpur",
+"blurb": "British Malaya. The Federated Malay States of 1895 plus the Straits Settlements and protected sultanates, a tin-mining economy run under British residents, with"
+},
+{
+"name": "Sultanate of Zanzibar",
+"family": "islamic",
+"capital": "Zanzibar",
+"blurb": "The Omani-descended Sultanate of Zanzibar, a British protectorate since 1890, its once-vast clove and slave-trade wealth now stripped of the mainland Swahili co"
+},
+{
+"name": "Nepal",
+"family": "indic",
+"capital": "Kathmandu",
+"blurb": "The Hindu Kingdom of Nepal, independent under Shah kings but ruled in practice by the hereditary Rana prime ministers, closed to outsiders and aligned with Brit"
+},
+{
+"name": "Harar",
+"family": "african",
+"capital": "Harar",
+"blurb": "The walled Muslim city of Harar. Egypt held it from 1875 to 1885; by 1900 it had been annexed into Menelik II's Ethiopia, so the dataset's Egyptian label is ana"
+},
+{
+"name": "Oman",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "The Sultanate of Muscat and Oman, an Ibadi Arab state on the southeastern Arabian coast, independent in name but increasingly under British protection and influ"
+},
+{
+"name": "Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "British Ceylon, a crown colony on the island of Sri Lanka, its highlands turned over to tea plantations after the collapse of coffee. Governed from Colombo."
+},
+{
+"name": "Nyamwezi Chiefdoms (Unyanyembe, Ukimbu)",
+"family": "african",
+"blurb": "Nyamwezi trading chiefdoms of the western Tanzanian interior, heirs to the caravan empire of the warlord Mirambo. By 1900 the region lay inside German East Afri"
+},
+{
+"name": "Trucial States",
+"family": "islamic",
+"blurb": "The Trucial States, Arab sheikhdoms of the lower Gulf coast (the later UAE) bound by maritime truces to Britain, which handled their defense and foreign affairs"
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "The Buddhist Himalayan kingdom of Bhutan. In 1900 real power lay with Ugyen Wangchuck of Trongsa, who would be crowned its first hereditary king in 1907."
+},
+{
+"name": "Buganda",
+"family": "african",
+"capital": "Mengo",
+"blurb": "The kingdom of Buganda on Lake Victoria's shore. The 1900 Uganda Agreement made it a privileged province of the British Uganda Protectorate under its kabaka."
+},
+{
+"name": "Ngoni",
+"family": "african",
+"blurb": "Ngoni communities of the southern Tanzanian and Malawian interior, descendants of Nguni groups who migrated north during the Mfecane, now falling under German a"
+},
+{
+"name": "India (enclave)",
+"family": "indic",
+"blurb": "A small territory drawn separately from the British Raj polygon. Its exact identity in the dataset is unclear, most likely a princely state or European enclave "
+},
+{
+"name": "Bunyoro",
+"family": "african",
+"capital": "Hoima",
+"blurb": "The kingdom of Bunyoro-Kitara in western Uganda, which fought British expansion under Kabarega. By 1900 it had been largely conquered and absorbed into the Ugan"
+},
+{
+"name": "Qatar",
+"family": "islamic",
+"capital": "Doha",
+"blurb": "The Qatari peninsula under the Al Thani sheikhs, nominally Ottoman with a garrison at Doha, a pearling coast that would pass to British protection in 1916."
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "The Sultanate of Brunei on Borneo's northwest coast, a British protectorate from 1888, whittled down over decades by the Brooke Raj of Sarawak and British North"
+},
+{
+"name": "Hong Kong",
+"family": "colonial",
+"capital": "Victoria",
+"blurb": "The British colony of Hong Kong, a major treaty port and trade hub on the South China coast. The New Territories had just been leased from China in 1898 for 99 "
+}
+]
+}

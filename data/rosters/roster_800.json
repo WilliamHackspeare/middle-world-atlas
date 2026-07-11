@@ -1,0 +1,188 @@
+{
+"era_title": "The Age of Harun al-Rashid",
+"era_narrative": "Harun al-Rashid presides over the Abbasid golden age, taking tribute from Empress Irene's Byzantium while Christian Nubia holds the Nile above Egypt. The Tibetan Empire stands at its greatest reach, contesting the Silk Road with Tang China and the Uyghur khaganate. In India, Pratiharas, Rashtrakutas, and Palas open the tripartite struggle for Kannauj. The Tang, humbled by the An Lushan revolt, governs through semi-independent military governors. In Southeast Asia, Jayavarman II is about to proclaim the Khmer Empire in 802, while Srivijaya commands the straits and Java's Sailendras raise Borobudur.",
+"polities": [
+{
+"name": "Abbasid Caliphate",
+"family": "islamic",
+"capital": "Baghdad",
+"blurb": "The Islamic caliphate at its golden-age zenith under Harun al-Rashid, stretching from Ifriqiya to the Indus. Baghdad is the world's largest city and the hub of "
+},
+{
+"name": "Tibetan Empire",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "Central Asian great power at its territorial peak, contesting the Tarim Basin and Gansu corridor with Tang China and the Uyghurs. Buddhism is taking root as its"
+},
+{
+"name": "Tang Empire",
+"family": "sinic",
+"capital": "Chang'an",
+"blurb": "China's cosmopolitan dynasty, recovering from the An Lushan rebellion. The court of Emperor Dezong rules a rich south while semi-independent military governors "
+},
+{
+"name": "Uyghur Khaganate",
+"family": "steppe",
+"capital": "Ordu-Baliq",
+"blurb": "Turkic steppe empire and Tang ally that helped crush the An Lushan revolt. Its Manichaean elite grows rich brokering the silk-for-horses trade from Ordu-Baliq o"
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Sorghum and millet farming village societies of the Sahel and savanna belt, organized through kinship and local chiefs rather than kings or courts."
+},
+{
+"name": "Bantu peoples",
+"family": "african",
+"blurb": "Iron-using farming and herding communities spreading through eastern and southern Africa. Their languages and crops lay the foundations of the later Swahili coa"
+},
+{
+"name": "Hindu states",
+"family": "indic",
+"blurb": "Patchwork of regional Hindu kingdoms across the subcontinent's contested zones, minor rajas maneuvering between the Pratihara, Rashtrakuta, and Pala great power"
+},
+{
+"name": "Rajput clans and small states",
+"family": "indic",
+"blurb": "Emerging warrior lineages of Rajasthan and central India. In 800 these clans are consolidating the local power bases that will define north Indian politics for "
+},
+{
+"name": "Gurjara-Pratihara Empire",
+"family": "indic",
+"blurb": "North Indian power and one corner of the tripartite struggle with the Palas and Rashtrakutas for Kannauj. Also the main barrier to Arab expansion eastward beyon"
+},
+{
+"name": "Khazar Khaganate",
+"family": "steppe",
+"capital": "Atil",
+"blurb": "Turkic khaganate dominating the Pontic-Caspian steppe and the Volga trade routes to the Islamic world. Its ruling elite adopted Judaism around this era, unique "
+},
+{
+"name": "Srivijaya Empire",
+"family": "austronesian",
+"capital": "Palembang",
+"blurb": "Buddhist maritime empire based at Palembang, controlling the Malacca and Sunda straits and the sea trade between China and India. Also a famed center of Buddhis"
+},
+{
+"name": "Rashtrakuta Empire",
+"family": "indic",
+"blurb": "Deccan imperial power under Govinda III, whose armies raid from the Ganges to the far south. The strongest of the three rivals for Kannauj, and patron of the El"
+},
+{
+"name": "Pala Empire",
+"family": "indic",
+"blurb": "Buddhist dynasty of Bengal and Bihar at its height under Dharmapala, a claimant in the Kannauj struggle and patron of great monasteries and Buddhist art and sch"
+},
+{
+"name": "Makuria",
+"family": "nile",
+"capital": "Old Dongola",
+"blurb": "Christian Nubian kingdom on the middle Nile, keeping peace with Islamic Egypt through the Baqt treaty of tribute and trade. A stronghold of African Christianity"
+},
+{
+"name": "Malay polities",
+"family": "austronesian",
+"blurb": "Malay coastal polities of the peninsula and Sumatran shore, heirs of the old Melayu kingdom. Their ports feed the straits trade dominated by neighboring Srivija"
+},
+{
+"name": "Nanzhao",
+"family": "seasia",
+"capital": "Yangjumie",
+"blurb": "Kingdom of Yunnan ruled from Yangjumie near Lake Erhai, balancing between Tang and Tibet. King Yimouxun broke with Tibet, realigned with the Tang, and crushed a"
+},
+{
+"name": "Byzantine Empire",
+"family": "hellenistic",
+"capital": "Constantinople",
+"blurb": "The Eastern Roman Empire under Empress Irene, paying tribute to Baghdad and stunned by Charlemagne's rival imperial coronation in Rome in 800. Still the Mediter"
+},
+{
+"name": "Aksum",
+"family": "african",
+"blurb": "Once a Red Sea great power, now shrunken and inland-facing as Islamic traders take over the coasts. Its Christian highland legacy passes to medieval Ethiopia."
+},
+{
+"name": "Alwa",
+"family": "nile",
+"capital": "Soba",
+"blurb": "Southernmost of the Christian Nubian kingdoms, ruling from Soba near the Nile confluence. Prosperous through farming and trade with Egypt and the Red Sea."
+},
+{
+"name": "Chenla",
+"family": "seasia",
+"blurb": "Khmer polity long fragmented into rival Land and Water Chenla. Jayavarman II is reunifying the pieces, and in 802 proclaims himself universal king, founding the"
+},
+{
+"name": "Minor Hindu and Buddhist states",
+"family": "indic",
+"blurb": "Smaller Hindu and Buddhist kingdoms filling the spaces between the great Indian powers, bound to them by shifting tribute, warfare, and marriage alliances."
+},
+{
+"name": "Chauhans",
+"family": "indic",
+"capital": "Shakambhari",
+"blurb": "Chahamana Rajput dynasty of Shakambhari in Rajasthan, at this date a regional power in the Gurjara-Pratihara orbit. Later famous through Prithviraj Chauhan."
+},
+{
+"name": "Pallava Kingdom",
+"family": "indic",
+"capital": "Kanchipuram",
+"blurb": "Tamil dynasty ruling from Kanchipuram under Dantivarman, patron of Dravidian temple architecture, pressed by the resurgent Pandyas and by Rashtrakuta raids."
+},
+{
+"name": "Mataram",
+"family": "austronesian",
+"blurb": "Javanese kingdom under the Buddhist Sailendra dynasty, then raising Borobudur, the world's largest Buddhist monument. Rice wealth funds temple building on a vas"
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Virapura",
+"blurb": "Hindu Cham kingdom on the central Vietnamese coast, its center in this era at Virapura in the south. Seafaring traders and raiders linking China to the Indian O"
+},
+{
+"name": "Pyu city-states",
+"family": "seasia",
+"capital": "Sri Ksetra",
+"blurb": "Buddhist city-states of the Irrawaddy valley such as Sri Ksetra and Halin, sending musicians and embassies to Tang China around 800. Precursors of Burmese civil"
+},
+{
+"name": "Mon states",
+"family": "seasia",
+"blurb": "Mon Buddhist polities of lower Burma around Thaton, early adopters of Theravada Buddhism and Indic writing, which they later transmit to the Burmese."
+},
+{
+"name": "Vallabhi",
+"family": "indic",
+"capital": "Vallabhi",
+"blurb": "Maitraka seat in Saurashtra and a famed Buddhist learning center that rivaled Nalanda. The dynasty fades from history in the late 8th century after Arab raids f"
+},
+{
+"name": "Dvaravati",
+"family": "seasia",
+"blurb": "Mon Buddhist culture of the Chao Phraya basin, a network of moated cities rather than a single kingdom. It channels Indian religion and art into the lands that "
+},
+{
+"name": "Sinhalese kingdoms",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "Theravada Buddhist kingdom of Sri Lanka ruled from Anuradhapura, one of the ancient world's longest-lived capitals and guardian of the Pali Buddhist tradition."
+},
+{
+"name": "Pandya Kingdom",
+"family": "indic",
+"capital": "Madurai",
+"blurb": "Resurgent Tamil dynasty ruled from Madurai, expanding at Pallava expense in the deep south and active in Indian Ocean trade."
+},
+{
+"name": "Hainan",
+"family": "sinic",
+"blurb": "Tropical island on the Tang frontier. Chinese prefectures hold the coasts loosely while the indigenous Li people control the forested interior highlands."
+},
+{
+"name": "Cyprus",
+"family": "hellenistic",
+"blurb": "Island held under the Arab-Byzantine condominium agreed in 688, paying tribute to both Constantinople and the Caliphate, a rare neutral zone between the two emp"
+}
+]
+}

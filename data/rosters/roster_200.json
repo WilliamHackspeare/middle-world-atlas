@@ -1,0 +1,130 @@
+{
+"era_title": "The Classical Order Frays",
+"era_narrative": "In 200 CE the classical empires still frame Eurasia, but each is straining. Severan Rome holds Egypt and Syria and has just sacked Ctesiphon, leaving Parthia under Vologases V weakened a generation before the Sasanian rising. Meroe and Aksum trade along the Nile and Red Sea, and Himyar and Hadramaut tax the incense routes. The Kushans under Vasudeva I still bridge Central Asia and the Ganges, a major power this atlas leaves undrawn, while Saka satraps, the Satavahanas, and the Tamil Cholas grow rich on Indian Ocean trade with Rome. In China the Han survive in name only: in 200 CE Cao Cao defeats Yuan Shao at Guandu as warlords carve up the empire. In the Mekong delta, early Funan is rising on the India-China sea route.",
+"polities": [
+{
+"name": "Eastern Han",
+"family": "sinic",
+"capital": "Xuchang",
+"blurb": "The Eastern Han survives in name only: Emperor Xian is Cao Cao's puppet, and in 200 CE Cao Cao crushes Yuan Shao at Guandu as warlords dismember four centuries "
+},
+{
+"name": "West African farming peoples",
+"family": "stateless",
+"blurb": "Farming and herding communities of the Sahel and savanna, growing millet and sorghum without centralized states. Ironworking villages, not kingdoms, define the "
+},
+{
+"name": "Parthian Empire",
+"family": "iranic",
+"capital": "Ctesiphon",
+"blurb": "The Arsacid empire of Iran and Mesopotamia under Vologases V, battered by Septimius Severus' sack of Ctesiphon in 197 CE and by internal strife. The Sasanian re"
+},
+{
+"name": "Roman Empire",
+"family": "hellenistic",
+"capital": "Rome",
+"blurb": "Rome's eastern provinces under Septimius Severus, fresh from victory over Parthia and the annexation of Mesopotamia in 198 CE. Egypt, Syria, and Anatolia anchor"
+},
+{
+"name": "Saka Kingdom",
+"family": "steppe",
+"capital": "Ujjain",
+"blurb": "Indo-Scythian (Saka) rule in western India. The Western Satraps, governing from Ujjain, mint prolific coinage and contest the Deccan borderlands with the Satava"
+},
+{
+"name": "Magadha",
+"family": "indic",
+"capital": "Pataliputra",
+"blurb": "The old imperial heartland on the Ganges, ruled from Pataliputra by local dynasts in the long interval between Kushan power and the Gupta rise a century later."
+},
+{
+"name": "Indo-Parthian Suren Kingdom",
+"family": "iranic",
+"blurb": "Realm of the House of Suren in Sakastan and Arachosia, a semi-independent Indo-Parthian offshoot of the Arsacid world. It falls to the rising Sasanians within a"
+},
+{
+"name": "Khoisan peoples",
+"family": "stateless",
+"blurb": "Khoisan hunter-gatherers and cattle-keeping herders of southern Africa, organized in mobile bands rather than states."
+},
+{
+"name": "Satavahana Empire",
+"family": "indic",
+"capital": "Pratishthana",
+"blurb": "The Deccan's great dynasty, ruled from Pratishthana and rich on Indo-Roman trade. Yajna Sri Satakarni has pushed back the Saka satraps, but after his death arou"
+},
+{
+"name": "Himyarite Kingdom",
+"family": "neareast",
+"capital": "Zafar",
+"blurb": "Rising power of South Arabia, ruling from Zafar and contesting Saba for the incense routes and the Red Sea trade that links Rome to India."
+},
+{
+"name": "Kingdom of Meroe",
+"family": "nile",
+"capital": "Meroe",
+"blurb": "The Kushite kingdom on the middle Nile, famed for iron smelting, royal pyramids, and trade with Roman Egypt. Its distinctive Meroitic script sets it apart from "
+},
+{
+"name": "Kalinga",
+"family": "indic",
+"blurb": "Coastal kingdom of eastern India on the Bay of Bengal, heir to Kharavela's earlier realm, with seafaring links reaching toward Southeast Asia."
+},
+{
+"name": "Kingdom of Armenia",
+"family": "iranic",
+"capital": "Vagharshapat",
+"blurb": "Arsacid buffer kingdom wedged between Rome and Parthia, ruled in this era from Vagharshapat. Its throne is the perennial prize in the Roman-Parthian wars."
+},
+{
+"name": "Southern Xiongnu",
+"family": "steppe",
+"blurb": "Xiongnu who submitted to the Han and settled inside the frontier as tributaries. With Han authority collapsing, their horsemen are being drawn into China's civi"
+},
+{
+"name": "Chola Kingdom",
+"family": "indic",
+"capital": "Uraiyur",
+"blurb": "Sangam-era Tamil kingdom of the Kaveri delta, ruled from Uraiyur. Its ports ship pearls and fine cottons into the booming Roman Indian Ocean trade."
+},
+{
+"name": "Hadramaut",
+"family": "neareast",
+"capital": "Shabwa",
+"blurb": "South Arabian kingdom ruled from Shabwa, controlling the frankincense harvests of the east and the caravan routes north. It is later absorbed by Himyar."
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomadic people of the Eastern Desert between the Nile and the Red Sea, raiders and traders on the frontier of Roman Egypt and Meroe."
+},
+{
+"name": "Kingdom of Aksum",
+"family": "african",
+"capital": "Aksum",
+"blurb": "Fast-rising trading kingdom of the Ethiopian highlands. Through its port of Adulis, Aksum ships ivory, tortoiseshell, and rhino horn into Roman Red Sea commerce"
+},
+{
+"name": "Anuradhapura Kingdom",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "The Sinhalese kingdom of Sri Lanka, ruled from Anuradhapura. A Theravada Buddhist center with sophisticated irrigation works and a stop on the Rome-India sea la"
+},
+{
+"name": "Yueban",
+"family": "steppe",
+"blurb": "Remnant of the Northern Xiongnu who stayed in the Zhetysu steppe after the Han defeated the horde and drove its main body westward in 91 CE."
+},
+{
+"name": "Hainan (Li peoples)",
+"family": "stateless",
+"blurb": "Tropical island abandoned by Han administration in 46 BCE, home to indigenous Li (Hlai) communities living outside imperial control."
+},
+{
+"name": "Bosporan Kingdom",
+"family": "hellenistic",
+"capital": "Panticapaeum",
+"blurb": "Greek client kingdom of Rome on the Kerch strait under Sauromates II, shipping Black Sea grain and fish southward under Roman protection."
+}
+]
+}

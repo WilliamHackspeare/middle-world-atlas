@@ -1,0 +1,79 @@
+{
+"era_title": "The First Cities",
+"era_narrative": "In 3000 BCE civilization is a thin ribbon of river mud. Egypt's First Dynasty rules a newly unified Nile from Memphis, trading with A-Group Nubia upstream. In Sumer, city-states like Ur raise temple platforms and press early cuneiform tablets, while Proto-Elamite Susa keeps accounts in a script of its own. Semitic herders range the Arabian margins, wagon-driving Yamnaya pastoralists spread across the western steppe, oasis farmers cluster below the Kopet Dag at Namazga, and Early Harappan towns multiply along the Indus. Farther east, Liangzhu raises walled towns in Neolithic China, and Southeast Asia remains a world of farming villages without states.",
+"polities": [
+{
+"name": "Semitic Pastoralists",
+"family": "stateless",
+"blurb": "Semitic-speaking herders and villagers of Arabia and the desert edge of the Fertile Crescent. Tribal and mobile, they had no states in 3000 BCE but pressed cons"
+},
+{
+"name": "Bantu Peoples",
+"family": "african",
+"blurb": "Atlas label for Niger-Congo farming peoples ancestral to the Bantu. Their homeland lay in the Nigeria-Cameroon borderland; in 3000 BCE the great expansion east "
+},
+{
+"name": "Austronesians",
+"family": "stateless",
+"blurb": "Generic atlas label for maritime Southeast Asia. In 3000 BCE the islands were home to hunter-gatherer communities; Austronesian voyagers from Taiwan would only "
+},
+{
+"name": "Indus Valley Civilization",
+"family": "indic",
+"blurb": "Early Harappan farming and trading towns along the Indus and its tributaries, including early Harappa and Kot Diji. The mature cities with grid streets and stan"
+},
+{
+"name": "Ur",
+"family": "neareast",
+"capital": "Ur",
+"blurb": "Sumerian city-state of the lower Euphrates, here standing for the wider Sumerian world. Temple estates, canal irrigation, and newly invented cuneiform writing m"
+},
+{
+"name": "Elam",
+"family": "iranic",
+"capital": "Susa",
+"blurb": "Proto-Elamite civilization of southwestern Iran centered on Susa, writing its own still undeciphered script. It moved the plateau's metals, stone, and lapis laz"
+},
+{
+"name": "Dravidians",
+"family": "stateless",
+"blurb": "Atlas label for the Neolithic peoples of peninsular India. Hunting, herding, and early farming communities with no state organization; the southern ash-mound ca"
+},
+{
+"name": "Yamnaya Culture",
+"family": "steppe",
+"blurb": "Pastoralists of the Pontic-Caspian steppe with ox wagons, horses, and kurgan burial mounds. Widely identified as speakers of Proto-Indo-European, whose dialects"
+},
+{
+"name": "City-States",
+"family": "stateless",
+"blurb": "Generic atlas label for zones of small independent towns beyond the great river valleys. Around 3000 BCE urban life was spreading through the Levant and upper M"
+},
+{
+"name": "Khoisan",
+"family": "african",
+"blurb": "Atlas label for the click-speaking hunter-gatherers of eastern and southern Africa. Skilled foragers whose languages and rock art descend from some of humanity'"
+},
+{
+"name": "Egypt",
+"family": "nile",
+"capital": "Memphis",
+"blurb": "Upper and Lower Egypt newly unified under the First Dynasty, ruled from Memphis. Hieroglyphic writing, divine kingship, and Nile irrigation were setting the pat"
+},
+{
+"name": "Namazga Culture",
+"family": "iranic",
+"blurb": "Chalcolithic farming towns of the Kopet Dag foothills in southern Turkmenistan, including Namazga-Tepe and Altyn-Depe. This oasis world later fed into the Oxus "
+},
+{
+"name": "Hurrian Kingdoms",
+"family": "neareast",
+"blurb": "Highland communities of upper Mesopotamia and the mountains to its north, labeled Hurrian by this atlas. Attested Hurrian kingdoms such as Urkesh appear in reco"
+},
+{
+"name": "Kerma",
+"family": "nile",
+"blurb": "Nubian reaches of the upper Nile above the First Cataract. In 3000 BCE this was the A-Group and Pre-Kerma horizon, trading gold, ivory, ebony, and cattle with n"
+}
+]
+}

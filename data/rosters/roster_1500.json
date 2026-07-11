@@ -1,0 +1,261 @@
+{
+"era_title": "Eve of the Gunpowder Empires",
+"era_narrative": "The old order is breaking. Mamluk Cairo still rules Egypt and Syria, Bayezid II's Ottomans battle Venice at sea, and on the Swahili coast Portuguese sails appear after da Gama's 1498 voyage. In Iran the Aq Qoyunlu collapse, and within a year Ismail will proclaim the Safavid state. Shaybani's Uzbeks take Samarkand from the last Timurids while Kazakh khans claim the steppe. In India, Sikandar Lodi's Delhi revives, the Bahmani realm splinters into Deccan sultanates, and Vijayanagara dominates the south. Ming China rests under the Hongzhi Emperor, Malacca commands the spice routes, and Đại Việt stands at its height.",
+"polities": [
+{
+"name": "Chagatai Khanate (Moghulistan)",
+"family": "steppe",
+"blurb": "The last Chagatayid realm, Muslim in faith and Mongol in lineage, ruling Moghulistan and the Tarim Basin under khans Mahmud and Ahmad. Its eastern steppe fringe"
+},
+{
+"name": "Ming Empire",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "China under the Hongzhi Emperor, a rare stretch of frugal and competent rule. Turned inward after the treasure voyages, the Ming rebuilt the Great Wall against "
+},
+{
+"name": "Timurid Emirates",
+"family": "steppe",
+"capital": "Herat",
+"blurb": "Fragmented heirs of Timur. Husayn Bayqara's Herat was the cultural capital of the Persianate world, but in 1500 Shaybani Khan's Uzbeks seized Samarkand and youn"
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"blurb": "The plateau under the Phagmodrupa dynasty, with real power held by the Rinpungpa lords of Tsang. Tsongkhapa's Gelug school kept growing even as the Rinpungpa ba"
+},
+{
+"name": "Arab Bedouin Tribes",
+"family": "stateless",
+"blurb": "Bedouin pastoral nomads of the Arabian interior, organized by tribe rather than state, controlling the caravan routes between Mamluk Syria, the Hejaz, and the G"
+},
+{
+"name": "Aq Qoyunlu (White Sheep Turkmen)",
+"family": "islamic",
+"capital": "Tabriz",
+"blurb": "Turkmen confederation ruling Iran and Iraq from Tabriz, torn by succession wars after Uzun Hasan. In 1501 Ismail Safavi crushed it at Sharur, took Tabriz, and p"
+},
+{
+"name": "Sudanic cereal farmers",
+"family": "stateless",
+"blurb": "Sorghum and millet farming villages of the Sudanic belt, here its eastern reaches around the upper Nile, organized through kinship and chiefs rather than centra"
+},
+{
+"name": "Bantu Peoples",
+"family": "african",
+"blurb": "Bantu-speaking farmers and herders of the East African interior, organized in chiefdoms and lineage networks that fed the coastal ivory and gold trade."
+},
+{
+"name": "Malay Islamic States",
+"family": "islamic",
+"blurb": "Muslim sultanates spreading along the coasts of Sumatra, Borneo, and Java as Islam moved through the archipelago's trade networks, most in Malacca's commercial "
+},
+{
+"name": "Sultanate of Delhi",
+"family": "islamic",
+"capital": "Delhi",
+"blurb": "The Lodi Afghans' sultanate under Sikandar Lodi, recovering ground toward Bihar yet far short of its 14th-century reach. Babur's Mughals would sweep the dynasty"
+},
+{
+"name": "Western Indian Sultanates",
+"family": "islamic",
+"blurb": "The Muslim sultanates of western and central India: Gujarat under Mahmud Begada, Malwa, Khandesh, and Sindh. Gujarat's ports made it the commercial powerhouse o"
+},
+{
+"name": "Ayutthaya",
+"family": "seasia",
+"capital": "Ayutthaya",
+"blurb": "The Siamese kingdom under Ramathibodi II, the strongest power on the Chao Phraya, taxing the China trade and pressing Khmer Cambodia and the Malay Peninsula."
+},
+{
+"name": "Burmese Kingdoms",
+"family": "seasia",
+"capital": "Ava",
+"blurb": "Upper Burma under the Kingdom of Ava and rival Shan states, locked in constant warfare. From this fragmentation the Toungoo dynasty would soon forge Southeast A"
+},
+{
+"name": "Mamluk Sultanate",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Slave-soldier sultans ruling Egypt, Syria, and the Hejaz from Cairo. Rich on the spice transit trade, they now faced Portuguese fleets in the Indian Ocean and r"
+},
+{
+"name": "White Horde (Kazakh Steppe)",
+"family": "steppe",
+"blurb": "The eastern Qipchaq steppe, heir to the Jochid White Horde. By 1500 its pastures answered to the Kazakh khans under Burunduk, while Shaybani's Uzbeks departed s"
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"blurb": "The Solomonic Christian empire of the highlands under Emperor Na'od, governed from mobile royal camps. Its long duel with the sultanate of Adal would turn exist"
+},
+{
+"name": "Rajput Kingdoms",
+"family": "indic",
+"capital": "Chittor",
+"blurb": "The Rajput kingdoms of Rajasthan, with Sisodia-ruled Mewar foremost. Rana Sanga would soon forge a confederacy that challenged both the Lodis and the incoming M"
+},
+{
+"name": "Bengal Sultanate",
+"family": "islamic",
+"capital": "Gaur",
+"blurb": "The Bengal Sultanate under Alauddin Husain Shah, prosperous on rice and muslin. Its Husain Shahi golden age patronized Bengali letters alongside Persian at the "
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "Bayezid II's empire, master of Anatolia and the Balkans, at war with Venice at sea. Within two decades it would swallow the Mamluk lands and dominate the Islami"
+},
+{
+"name": "Vijayanagara",
+"family": "indic",
+"capital": "Vijayanagara (Hampi)",
+"blurb": "The great Hindu empire of the South, passing from Saluva to Tuluva rule. Its capital on the Tungabhadra awed foreign visitors, and its peak under Krishnadevaray"
+},
+{
+"name": "Hadhramaut",
+"family": "islamic",
+"capital": "Tarim",
+"blurb": "South Arabian realm of the Kathiri sultans and Mahra tribes. The sayyid scholars of Tarim ran networks that carried Islam across the Indian Ocean, from the Swah"
+},
+{
+"name": "Ahmadnagar",
+"family": "islamic",
+"capital": "Ahmadnagar",
+"blurb": "Nizam Shahi sultanate carved from the collapsing Bahmani realm by Malik Ahmad in 1490. One of the Deccan sultanates that would divide the plateau for two centur"
+},
+{
+"name": "Golden Horde (Great Horde)",
+"family": "steppe",
+"capital": "Sarai",
+"blurb": "The rump Great Horde on the lower Volga, last claimant to Jochid supremacy over the steppe. Crimean khan Mengli Giray destroyed it in 1502, ending the Golden Ho"
+},
+{
+"name": "Swahili City-States",
+"family": "islamic",
+"blurb": "The Swahili coast's Muslim trading cities: Kilwa, Mombasa, Malindi, and their peers, shipping gold and ivory into the Indian Ocean. Portuguese fleets began seiz"
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Thăng Long (Hanoi)",
+"blurb": "Vietnam under the Lê dynasty at its bureaucratic height after Lê Thánh Tông's reforms, having crushed Champa in 1471 and pushed the frontier far to the south."
+},
+{
+"name": "Yemen",
+"family": "islamic",
+"blurb": "Lowland Yemen under the Tahirid dynasty, with Zaydi imams entrenched in the northern highlands. Aden's harbor made it a prize the Mamluks and Portuguese soon fo"
+},
+{
+"name": "Malacca Sultanate",
+"family": "islamic",
+"capital": "Malacca",
+"blurb": "The archipelago's greatest entrepot under Sultan Mahmud Shah, hub of the spice trade and springboard of Islam in the region. Portuguese cannon took the city in "
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"blurb": "The post-Angkor Khmer kingdom, ruling from capitals near the Mekong and Tonle Sap confluence after Angkor's abandonment, holding its own against Ayutthaya's pre"
+},
+{
+"name": "Funj",
+"family": "african",
+"blurb": "Cattle-keeping Funj people consolidating along the Blue Nile. In 1504 their chief Amara Dunqas founded the Sultanate of Sennar, which finished off Christian Nub"
+},
+{
+"name": "Crimean Khanate",
+"family": "steppe",
+"blurb": "Giray khans ruling Crimea and the Pontic steppe as Ottoman vassals since 1478. Mengli Giray's horsemen destroyed the Great Horde in 1502 and raided deep into Po"
+},
+{
+"name": "Muscat",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "Omani coastal towns within the commercial sphere of Hormuz, thriving on Gulf and Indian Ocean trade. Albuquerque's fleet sacked Muscat in 1507 on its way to Hor"
+},
+{
+"name": "Orissa (Gajapati)",
+"family": "indic",
+"capital": "Cuttack",
+"blurb": "The Hindu Gajapati kingdom under Prataparudra Deva, an east-coast power stretching toward the Krishna, at war by turns with Bengal, the Deccan sultans, and Vija"
+},
+{
+"name": "Bijapur",
+"family": "islamic",
+"capital": "Bijapur",
+"blurb": "Adil Shahi sultanate founded in 1490 by Yusuf Adil Shah as the Bahmani state dissolved. It grew into the strongest of the Deccan sultanates facing Vijayanagara."
+},
+{
+"name": "Lan Xang (Laos)",
+"family": "seasia",
+"capital": "Luang Prabang",
+"blurb": "The Lao kingdom of a million elephants, with King Visoun taking the throne around 1500. He enshrined the Pha Bang Buddha image at Luang Prabang and patronized a"
+},
+{
+"name": "Golkonda",
+"family": "islamic",
+"capital": "Golkonda",
+"blurb": "Telangana under Quli Qutb al-Mulk, a Bahmani governor consolidating power from the Golkonda fortress. His Qutb Shahi line went independent as the Bahmani state "
+},
+{
+"name": "Georgia",
+"family": "hellenistic",
+"capital": "Tbilisi",
+"blurb": "The Christian Bagratid realm, freshly split into Kartli, Kakheti, and Imereti after 1490. The last Orthodox bastion of the Caucasus, wedged between Ottoman and "
+},
+{
+"name": "Pegu (Hanthawaddy)",
+"family": "seasia",
+"capital": "Pegu",
+"blurb": "The Mon kingdom of Hanthawaddy under Binnya Ran II, in its golden age, growing rich on Indian Ocean commerce and lavishing patronage on Theravada shrines."
+},
+{
+"name": "Sinhalese Kingdoms",
+"family": "indic",
+"capital": "Kotte",
+"blurb": "Sri Lanka divided among Kotte, Kandy, and Jaffna, with Kotte preeminent in the lowlands. Portuguese ships reached Colombo in 1505 and upended the island's balan"
+},
+{
+"name": "Adal Sultanate",
+"family": "islamic",
+"blurb": "Muslim sultanate of the Horn under the Walashma dynasty, trading through Zeila and warring with Ethiopia. From it Ahmad Gran launched his devastating jihad a ge"
+},
+{
+"name": "Alwa (Alodia)",
+"family": "nile",
+"capital": "Soba",
+"blurb": "The last Christian kingdom of Nubia, its capital at Soba near the Blue Nile confluence. Centuries in decline, it fell to Arab tribes and the Funj around 1504."
+},
+{
+"name": "Arakan (Mrauk U)",
+"family": "seasia",
+"capital": "Mrauk U",
+"blurb": "Coastal Buddhist kingdom of Mrauk U between Bengal and Burma, blending Theravada kingship with Persianate court styles borrowed from its sultanate neighbors."
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Panduranga",
+"blurb": "Rump Cham state in Panduranga after Đại Việt stormed Vijaya in 1471. Once a master of the South China Sea trade, Champa survived only as a tributary remnant."
+},
+{
+"name": "Bidar (Bahmani)",
+"family": "islamic",
+"capital": "Bidar",
+"blurb": "Seat of the moribund Bahmani Sultanate, where sultans reigned but the minister Qasim Barid ruled. His Barid Shahi line made Bidar the smallest of the Deccan sul"
+},
+{
+"name": "Aceh",
+"family": "islamic",
+"capital": "Banda Aceh",
+"blurb": "Emerging sultanate at Sumatra's northern tip under Ali Mughayat Syah's line. After Malacca fell to the Portuguese in 1511, Aceh rose as the straits' leading Mus"
+},
+{
+"name": "Venetian Cyprus",
+"family": "colonial",
+"capital": "Nicosia",
+"blurb": "Venetian possession since 1489, when the republic absorbed the old Lusignan crusader kingdom. A fortified sugar and trade colony held until the Ottoman conquest"
+}
+]
+}

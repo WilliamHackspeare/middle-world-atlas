@@ -1,0 +1,66 @@
+{
+"era_title": "The World Before Kings",
+"era_narrative": "No states exist yet, but the map's future centers are stirring. Ubaid villages in southern Mesopotamia run irrigation canals and build early shrines at Eridu, sharing pottery styles with farming villages across the Levant and Anatolia. Settlements dot the Nile valley and Fayum, the Susiana plain, and the Kopet Dag foothills. Kelteminar hunter-fishers roam the Aral basin, early farmers at Mehrgarh work the Indus borderlands, and in the far east millet and rice villages multiply along China's rivers and southeast coast, all of it still a world without kings.",
+"polities": [
+{
+"name": "Proto-Bantu peoples",
+"family": "african",
+"blurb": "Niger-Congo communities ancestral to the Bantu, foraging, fishing, and tending plants on the West-Central African forest fringe. Their great expansion across Af"
+},
+{
+"name": "Austronesian peoples",
+"family": "stateless",
+"blurb": "Atlas label anticipating the Austronesian expansion. In 5000 BCE these islands and coasts held foragers, while the farming and fishing ancestors of Austronesian"
+},
+{
+"name": "Kelteminar culture",
+"family": "stateless",
+"blurb": "Neolithic hunter-fisher culture of the Aral Sea basin, the Kyzylkum, and the lower Amu Darya, c. 5500 to 3500 BCE. Its mobile foragers left pottery and large se"
+},
+{
+"name": "Dravidian peoples",
+"family": "stateless",
+"blurb": "Generic atlas label for South Asia's pre-state populations. By 5000 BCE villages like Mehrgarh in Balochistan grew wheat and barley and herded zebu cattle, over"
+},
+{
+"name": "Khoisan peoples",
+"family": "african",
+"blurb": "Hunter-gatherer peoples of eastern and southern Africa, ancestors of today's Khoisan-speaking groups. Their foraging world still covered most of Africa south of"
+},
+{
+"name": "Hurrian Kingdoms",
+"family": "neareast",
+"blurb": "Atlas label for the highlands of eastern Anatolia and the Caucasus fringe. In 5000 BCE these held Chalcolithic farming villages; Hurrian states are only atteste"
+},
+{
+"name": "Namazga culture",
+"family": "iranic",
+"blurb": "Farming label for the Kopet Dag foothills of southern Turkmenistan. In 5000 BCE late Jeitun villages worked this irrigated oasis belt; the Anau and Namazga tell"
+},
+{
+"name": "Ubaid culture",
+"family": "neareast",
+"blurb": "Southern Mesopotamia's Ubaid culture, the most advanced society of 5000 BCE. Irrigation farming, canal networks, and temple settlements like Eridu laid the foun"
+},
+{
+"name": "Amuq Plain villages (Amuq D)",
+"family": "neareast",
+"blurb": "Chalcolithic villages of the Amuq plain in the northern Levant, named for phase D of the ceramic sequence at Tell Judaidah. A crossroads linking the Halaf and U"
+},
+{
+"name": "Predynastic Egypt (Naqada I)",
+"family": "nile",
+"blurb": "The dataset projects the Naqada I label onto the Nile early; that Upper Egyptian phase begins closer to 4000 BCE. In 5000 BCE the valley and Fayum held early fa"
+},
+{
+"name": "Ghassulian culture",
+"family": "neareast",
+"blurb": "Label from the type site Teleilat el-Ghassul in the Jordan Valley. The Ghassulian Chalcolithic of olive growing and copper casting begins near 4500 BCE; in 5000"
+},
+{
+"name": "Susiana (later Elam)",
+"family": "iranic",
+"blurb": "Lowland Khuzestan, labeled Elam by atlases long before Elamites appear. In 5000 BCE it held Susiana farming villages such as Chogha Mish; Susa itself was founde"
+}
+]
+}

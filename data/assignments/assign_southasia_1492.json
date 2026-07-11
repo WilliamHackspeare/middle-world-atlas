@@ -1,0 +1,179 @@
+{
+"assignments": [
+{"gid": 0, "owner": "Tibet", "conf": "low"},
+{"gid": 1, "owner": "Tibet", "conf": "high"},
+{"gid": 2, "owner": "Tibet", "conf": "low"},
+{"gid": 4, "owner": "STATELESS", "conf": "low"},
+{"gid": 59, "owner": "Arakan (Mrauk U)", "conf": "low"},
+{"gid": 65, "owner": "Bengal Sultanate", "conf": "high"},
+{"gid": 60, "owner": "Bengal Sultanate", "conf": "high"},
+{"gid": 62, "owner": "Bengal Sultanate", "conf": "high"},
+{"gid": 63, "owner": "Bengal Sultanate", "conf": "high"},
+{"gid": 64, "owner": "Bengal Sultanate", "conf": "high"},
+{"gid": 61, "owner": "Bengal Sultanate", "conf": "high"},
+{"gid": 66, "owner": "Bengal Sultanate", "conf": "high"},
+{"gid": 81, "owner": "Tibet", "conf": "low"},
+{"gid": 84, "owner": "Tibet", "conf": "low"},
+{"gid": 75, "owner": "Tibet", "conf": "low"},
+{"gid": 76, "owner": "Tibet", "conf": "low"},
+{"gid": 91, "owner": "Tibet", "conf": "low"},
+{"gid": 72, "owner": "Tibet", "conf": "low"},
+{"gid": 74, "owner": "Tibet", "conf": "low"},
+{"gid": 78, "owner": "Tibet", "conf": "low"},
+{"gid": 90, "owner": "Tibet", "conf": "low"},
+{"gid": 83, "owner": "Tibet", "conf": "low"},
+{"gid": 85, "owner": "Tibet", "conf": "low"},
+{"gid": 87, "owner": "Tibet", "conf": "low"},
+{"gid": 88, "owner": "Tibet", "conf": "low"},
+{"gid": 73, "owner": "Tibet", "conf": "low"},
+{"gid": 77, "owner": "Tibet", "conf": "low"},
+{"gid": 80, "owner": "Tibet", "conf": "low"},
+{"gid": 86, "owner": "Tibet", "conf": "low"},
+{"gid": 79, "owner": "Tibet", "conf": "low"},
+{"gid": 82, "owner": "Tibet", "conf": "low"},
+{"gid": 89, "owner": "Tibet", "conf": "low"},
+{"gid": 209, "owner": "Rajput states (Rajasthan)", "conf": "high"},
+{"gid": 221, "owner": "Malwa Sultanate", "conf": "low"},
+{"gid": 196, "owner": "Ahmadnagar Sultanate", "conf": "low"},
+{"gid": 198, "owner": "Delhi Sultanate (Lodi)", "conf": "high"},
+{"gid": 201, "owner": "Gujarat Sultanate", "conf": "high"},
+{"gid": 218, "owner": "Vijayanagara Empire", "conf": "high"},
+{"gid": 211, "owner": "Orissa (Gajapati)", "conf": "low"},
+{"gid": 206, "owner": "Orissa (Gajapati)", "conf": "high"},
+{"gid": 200, "owner": "Ratanpur Kalachuris", "conf": "low"},
+{"gid": 199, "owner": "Vijayanagara Empire", "conf": "high"},
+{"gid": 210, "owner": "Golconda", "conf": "high"},
+{"gid": 207, "owner": "Delhi Sultanate (Lodi)", "conf": "low"},
+{"gid": 213, "owner": "STATELESS", "conf": "high"},
+{"gid": 205, "owner": "Bengal Sultanate", "conf": "high"},
+{"gid": 216, "owner": "Ahom Kingdom", "conf": "low"},
+{"gid": 215, "owner": "STATELESS", "conf": "low"},
+{"gid": 208, "owner": "Ladakh (Maryul)", "conf": "high"},
+{"gid": 225, "owner": "Punjab hill states (Kangra)", "conf": "high"},
+{"gid": 219, "owner": "Kumaon and Garhwal kingdoms", "conf": "high"},
+{"gid": 227, "owner": "Delhi Sultanate (Lodi)", "conf": "high"},
+{"gid": 226, "owner": "Kashmir Sultanate", "conf": "high"},
+{"gid": 228, "owner": "Delhi Sultanate (Lodi)", "conf": "high"},
+{"gid": 223, "owner": "Calicut (Zamorin)", "conf": "low"},
+{"gid": 214, "owner": "STATELESS", "conf": "high"},
+{"gid": 217, "owner": "Manipur (Kangleipak)", "conf": "high"},
+{"gid": 212, "owner": "STATELESS", "conf": "high"},
+{"gid": 197, "owner": "STATELESS", "conf": "high"},
+{"gid": 203, "owner": "STATELESS", "conf": "low"},
+{"gid": 204, "owner": "Tripura (Manikya)", "conf": "high"},
+{"gid": 224, "owner": "STATELESS", "conf": "high"},
+{"gid": 222, "owner": "Bijapur Sultanate", "conf": "high"},
+{"gid": 202, "owner": "Delhi Sultanate (Lodi)", "conf": "high"},
+{"gid": 220, "owner": "Gujarat Sultanate", "conf": "high"},
+{"gid": 195, "owner": "Vijayanagara Empire", "conf": "high"},
+{"gid": 374, "owner": "Sinhalese kingdoms (Kotte)", "conf": "low"},
+{"gid": 372, "owner": "Sinhalese kingdoms (Kotte)", "conf": "low"},
+{"gid": 371, "owner": "Jaffna Kingdom", "conf": "high"},
+{"gid": 378, "owner": "Sinhalese kingdoms (Kotte)", "conf": "high"},
+{"gid": 375, "owner": "Sinhalese kingdoms (Kotte)", "conf": "high"},
+{"gid": 373, "owner": "Sinhalese kingdoms (Kotte)", "conf": "high"},
+{"gid": 377, "owner": "Sinhalese kingdoms (Kotte)", "conf": "high"},
+{"gid": 376, "owner": "Sinhalese kingdoms (Kotte)", "conf": "high"},
+{"gid": 379, "owner": "Sinhalese kingdoms (Kotte)", "conf": "high"},
+{"gid": 420, "owner": "Baise and Chaubise rajyas", "conf": "high"},
+{"gid": 415, "owner": "STATELESS", "conf": "low"},
+{"gid": 418, "owner": "Baise and Chaubise rajyas", "conf": "high"},
+{"gid": 417, "owner": "Nepal (Malla kingdoms)", "conf": "high"},
+{"gid": 421, "owner": "Baise and Chaubise rajyas", "conf": "high"},
+{"gid": 419, "owner": "Baise and Chaubise rajyas", "conf": "low"},
+{"gid": 416, "owner": "Mithila (Oiniwar)", "conf": "low"},
+{"gid": 429, "owner": "STATELESS", "conf": "low"},
+{"gid": 434, "owner": "Punjab", "conf": "high"},
+{"gid": 430, "owner": "Sindh (Samma)", "conf": "high"},
+{"gid": 433, "owner": "Timurid Emirates", "conf": "low"},
+{"gid": 431, "owner": "Baltistan (Maqpon)", "conf": "low"},
+{"gid": 432, "owner": "Kashmir Sultanate", "conf": "low"},
+{"gid": 435, "owner": "Punjab", "conf": "low"}
+],
+"new_polities": [
+{
+"name": "Kashmir Sultanate",
+"family": "islamic",
+"capital": "Srinagar",
+"blurb": "Shah Mir sultanate of the Kashmir valley, in the 1490s CE weakened by feuds between Sultan Muhammad Shah and Fath Shah, with noble factions such as the Chaks rising behind the throne."
+},
+{
+"name": "Malwa Sultanate",
+"family": "islamic",
+"capital": "Mandu",
+"blurb": "Khalji sultanate of central India ruling from the hill fortress of Mandu under Ghiyas al-Din Khalji, a prosperous rival of Gujarat, Mewar, and the Deccan powers."
+},
+{
+"name": "Ahom Kingdom",
+"family": "seasia",
+"capital": "Charagua",
+"blurb": "Tai-Ahom kingdom of upper Assam ruling the Brahmaputra valley from Charagua, expanding against its Chutiya and Kachari neighbors since its founding in 1228 CE."
+},
+{
+"name": "Manipur (Kangleipak)",
+"family": "seasia",
+"capital": "Kangla (Imphal)",
+"blurb": "Meitei kingdom of the Imphal valley under King Kiyamba, whose Ningthouja dynasty kept court chronicles and had recently taken the Kabaw valley with Shan allies."
+},
+{
+"name": "Tripura (Manikya)",
+"family": "indic",
+"capital": "Rangamati (Udaipur)",
+"blurb": "Hill kingdom of the Manikya dynasty under Dhanya Manikya, a rising power pressing the Bengal Sultanate toward Chittagong from its seat at Rangamati."
+},
+{
+"name": "Ladakh (Maryul)",
+"family": "tibetan",
+"capital": "Leh",
+"blurb": "Western Tibetan kingdom of Ladakh on the upper Indus, recently reunited from Leh and Basgo by Lhachen Bhagan, ancestor of the Namgyal line."
+},
+{
+"name": "Baltistan (Maqpon)",
+"family": "tibetan",
+"capital": "Skardu",
+"blurb": "Balti kingdom of the Maqpon dynasty at Skardu, a Tibetan-speaking and increasingly Muslim realm of high Karakoram valleys, with kindred petty rajas in Gilgit."
+},
+{
+"name": "Kumaon and Garhwal kingdoms",
+"family": "indic",
+"capital": "Champawat",
+"blurb": "Hindu hill kingdoms of the central Himalaya, the Chand rajas of Kumaon at Champawat and the Parmar rajas of Garhwal at Srinagar (Garhwal)."
+},
+{
+"name": "Punjab hill states (Kangra)",
+"family": "indic",
+"capital": "Kangra",
+"blurb": "Rajput hill kingdoms of the western Himalaya, led by the ancient Katoch house of Kangra alongside Chamba, Kullu, and Mandi, autonomous between Kashmir and Delhi."
+},
+{
+"name": "Baise and Chaubise rajyas",
+"family": "indic",
+"capital": "Jumla",
+"blurb": "Petty Hindu hill kingdoms of western and central Nepal, the twenty-two Baise and twenty-four Chaubise rajyas that arose from the collapse of the Khasa Malla empire."
+},
+{
+"name": "Mithila (Oiniwar)",
+"family": "indic",
+"capital": "Sugauna",
+"blurb": "Maithil Hindu raj of the Oiniwar dynasty in the Tirhut plain, patrons of the poet Vidyapati, ruling locally between the Delhi and Bengal sultanates."
+},
+{
+"name": "Jaffna Kingdom",
+"family": "indic",
+"capital": "Nallur",
+"blurb": "Tamil kingdom of the Aryacakravarti dynasty in northern Sri Lanka, restored after Kotte's mid-century occupation, ruling Jaffna and the pearl-rich Palk Strait coast from Nallur."
+},
+{
+"name": "Calicut (Zamorin)",
+"family": "indic",
+"capital": "Kozhikode",
+"blurb": "Realm of the Zamorin, dominant power of the Malabar pepper coast, whose port of Calicut anchored Indian Ocean trade six years before Vasco da Gama arrived."
+},
+{
+"name": "Ratanpur Kalachuris",
+"family": "indic",
+"capital": "Ratanpur",
+"blurb": "Haihaiyavamshi Kalachuri kingdom of Chhattisgarh, an old dynasty ruling the upper Mahanadi rice plains of Dakshina Kosala from Ratanpur."
+}
+]
+}

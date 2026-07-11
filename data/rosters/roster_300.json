@@ -1,0 +1,123 @@
+{
+"era_title": "Diocletian, Narseh, and the Western Jin",
+"era_narrative": "In 300 CE Diocletian's Tetrarchy steadied Rome, holding Egypt, the Levant, and Anatolia inside the frame. On the Nile, Meroë faded as Aksum rose and the Blemmyes raided the desert edge. Himyar dominated South Arabia, pressing Hadramawt. Armenia sat between the empires on the eve of its conversion, and Sasanian Persia under Narseh held the plateau after ceding ground to Rome at Nisibis. India held the Saka satraps, the nascent Guptas, Kalinga, the Deccan, and the Tamil south, with Sinhala Lanka offshore. Xiongnu remnants like the Yueban ranged Central Asia, and in the east the Western Jin ruled a reunified China, its court torn by the War of the Eight Princes as the Xiongnu of Shanxi stirred.",
+"polities": [
+{
+"name": "Western Jin",
+"family": "sinic",
+"capital": "Luoyang",
+"blurb": "The Western Jin reunified China in 280 CE after the Three Kingdoms. By 300 CE the War of the Eight Princes was engulfing the court at Luoyang, fatally weakening"
+},
+{
+"name": "Sasanian Empire",
+"family": "iranic",
+"capital": "Ctesiphon",
+"blurb": "Persia's ruling dynasty since 224 CE, labeled Parthian in the dataset. Under Narseh it fought Rome and ceded ground by the Peace of Nisibis in 299 CE, ruling fr"
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Sahelian and savanna communities cultivating pearl millet and sorghum across West Africa. Organized in villages and kin networks rather than states in 300 CE."
+},
+{
+"name": "Western Saka Satraps",
+"family": "steppe",
+"capital": "Ujjain",
+"blurb": "The Western Kshatrapas, Saka (Indo-Scythian) rulers of Gujarat and Malwa. Of steppe descent but Indianized, they held western India's ports and minted silver co"
+},
+{
+"name": "Gupta Empire",
+"family": "indic",
+"capital": "Pataliputra",
+"blurb": "The Gupta line's Magadha homeland, on the eve of empire. Imperial expansion began around 320 CE under Chandragupta I; in 300 CE it was still a rising regional p"
+},
+{
+"name": "Suren Kingdom (Sakastan)",
+"family": "iranic",
+"capital": "Zrang",
+"blurb": "Domain of the House of Suren, a great Parthian noble clan, in Persianate Sistan and the eastern marches. By 300 CE the region lay under Sasanian overlordship."
+},
+{
+"name": "Khoisan peoples",
+"family": "stateless",
+"blurb": "Click-language hunter-gatherers and cattle-herders of southern and eastern Africa. Mobile bands living by foraging and pastoralism, without state organization, "
+},
+{
+"name": "Roman Empire (Diocletian)",
+"family": "hellenistic",
+"capital": "Nicomedia",
+"blurb": "The eastern provinces of Rome under Diocletian, whose Tetrarchy stabilized the empire after the third-century crisis. Egypt, Syria, and Anatolia lay within the "
+},
+{
+"name": "Satavahana Deccan",
+"family": "indic",
+"blurb": "The Deccan realm the dataset marks as Satavahana. That dynasty had fallen by around 225 CE; by 300 CE successors like the Ikshvakus and the rising Vakatakas hel"
+},
+{
+"name": "Himyarite Kingdom",
+"family": "neareast",
+"capital": "Zafar",
+"blurb": "The dominant power of South Arabia after absorbing Saba by about 280 CE. From Zafar the Himyarites controlled Yemen's highlands and the incense trade in 300 CE."
+},
+{
+"name": "Han Zhao",
+"family": "steppe",
+"blurb": "The Xiongnu-led state emerging in Shanxi as Jin fractured. Liu Yuan proclaimed the Han (Zhao) in 304 CE, opening the Sixteen Kingdoms era of northern China."
+},
+{
+"name": "Kingdom of Kush (Meroë)",
+"family": "nile",
+"capital": "Meroë",
+"blurb": "The Kushite kingdom centered on Meroë on the middle Nile. Wealthy from iron and trade but in decline by 300 CE, it would fall to Aksum within decades."
+},
+{
+"name": "Kingdom of Armenia",
+"family": "iranic",
+"capital": "Vagharshapat",
+"blurb": "An Arsacid kingdom in the highlands between Rome and Persia. Under Tiridates III it adopted Christianity around 301 CE, the first realm to do so as a state."
+},
+{
+"name": "Kalinga",
+"family": "indic",
+"blurb": "An independent kingdom on the eastern Indian coast in modern Odisha, long a maritime trading power. In 300 CE it stood apart from its Deccan and Gangetic neighb"
+},
+{
+"name": "Southern Hindu kingdoms",
+"family": "indic",
+"blurb": "The Tamil south, where the old Chola, Chera, and Pandya lines of the Sangam age were fading and the Pallavas were rising at Kanchipuram. Its ports traded across"
+},
+{
+"name": "Hadramawt",
+"family": "neareast",
+"capital": "Shabwa",
+"blurb": "A South Arabian kingdom in eastern Yemen, rich from frankincense, with its capital at Shabwa. By 300 CE it was falling under Himyarite domination."
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomadic Beja-related people of the Eastern Desert and Lower Nubia, raiding Rome's southern Egyptian frontier and pressing the old Meroitic lands in 300 CE."
+},
+{
+"name": "Kingdom of Aksum",
+"family": "african",
+"capital": "Aksum",
+"blurb": "A rising trading power in the Ethiopian highlands, minting gold coinage from about 270 CE and dominating Red Sea commerce through the port of Adulis. Ascendant "
+},
+{
+"name": "Anuradhapura (Sri Lanka)",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "The Sinhala kingdom of Anuradhapura on the island of Lanka, a Theravada Buddhist realm sustained by vast irrigation tanks and Indian Ocean trade in 300 CE."
+},
+{
+"name": "Yueban",
+"family": "steppe",
+"blurb": "A confederation of Northern Xiongnu remnants in the Zhetysu region north of the Tianshan. A steppe power of the western marches between the Altai and the Ili in"
+},
+{
+"name": "Hainan",
+"family": "stateless",
+"blurb": "The island off south China, home to indigenous Li (Hlai) peoples. Under only loose, intermittent Chinese contact during the Jin period, not a centralized state "
+}
+]
+}

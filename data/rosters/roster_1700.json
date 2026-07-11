@@ -1,0 +1,204 @@
+{
+"era_title": "High Noon of the Gunpowder Empires",
+"era_narrative": "In 1700 the great gunpowder empires stand at their high-water marks. The Ottomans, chastened at Karlowitz in 1699, still rule the Arab lands from Constantinople. Safavid Isfahan glitters while its state decays. Aurangzeb's Mughal Empire spans nearly all of India yet bleeds in endless Deccan wars against the Marathas. Kangxi's Qing has taken Taiwan and the Khalkha Mongols and now faces the Dzungars for Inner Asia. Oman's fleets seize Mombasa, Gondarine Ethiopia holds its highlands, and in Southeast Asia Ayutthaya, Ava, and the Trinh-Nguyen Vietnamese balance a Dutch VOC now entrenched at Batavia.",
+"polities": [
+{
+"name": "Mughal Empire",
+"family": "islamic",
+"capital": "Delhi (Shahjahanabad)",
+"blurb": "Aurangzeb's empire nears its greatest extent after annexing Bijapur and Golconda, the richest state on earth, yet endless Deccan wars against the Marathas drain"
+},
+{
+"name": "Central Asian Khanates",
+"family": "steppe",
+"blurb": "Uzbek Bukhara under the Janid dynasty and the Buddhist Dzungar Khanate of Tsewang Rabtan, which dominates the steppe and Tarim Basin and is heading toward a sho"
+},
+{
+"name": "Qing Empire",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "The Manchu Qing under the Kangxi Emperor: Taiwan annexed in 1683, the Khalkha Mongols accepted in 1691, Galdan's Dzungars beaten in 1696, with Inner Asia still "
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "Fresh from ceding Hungary at Karlowitz in 1699, Mustafa II's empire still rules Anatolia, the Levant, Iraq, Egypt, and the Hejaz holy cities from Constantinople"
+},
+{
+"name": "Tibet (Ganden Phodrang)",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "The Ganden Phodrang state of the Dalai Lamas, run from Lhasa under Khoshut Mongol protection, where regent Sangye Gyatso governs for the young Sixth Dalai Lama "
+},
+{
+"name": "Safavid Empire",
+"family": "iranic",
+"capital": "Isfahan",
+"blurb": "Shah Sultan Husayn's Shia Persia keeps Isfahan's splendor while its army and provinces decay, two decades before Afghan rebels topple the dynasty in 1722."
+},
+{
+"name": "Khanate of Khiva",
+"family": "steppe",
+"capital": "Khiva",
+"blurb": "Uzbek khanate of the Khwarazm oasis south of the Aral Sea, living on irrigation agriculture, caravan trade, and slave markets fed by raiding along the Persian f"
+},
+{
+"name": "Dutch East Indies (VOC)",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "The Dutch East India Company's Asian headquarters at Batavia anchors a spice and pepper empire; by 1700 the VOC is kingmaker in Java's Mataram succession strugg"
+},
+{
+"name": "Post-Ming Southern China",
+"family": "sinic",
+"blurb": "Southern Chinese regions the atlas shows as residual post-Ming holdouts. In practice the Qing crushed the Three Feudatories revolt by 1681 and governed these pr"
+},
+{
+"name": "Kazakh Khanate",
+"family": "steppe",
+"capital": "Turkistan",
+"blurb": "Tauke Khan holds the three Kazakh hordes together under his Zhety Zhargy law code, the last strong khan before devastating Dzungar invasions batter the steppe."
+},
+{
+"name": "Oromo",
+"family": "african",
+"blurb": "Oromo pastoralist clans, expanding across the southern Ethiopian highlands since the 1500s, organized by the gadaa age-grade system rather than kings, reshaping"
+},
+{
+"name": "Ayutthaya (Siam)",
+"family": "seasia",
+"capital": "Ayutthaya",
+"blurb": "Siam's cosmopolitan riverine capital under King Phetracha, who expelled the French garrisons in the 1688 revolution while keeping Dutch and Chinese trade flowin"
+},
+{
+"name": "Kingdom of Ava (Toungoo Burma)",
+"family": "seasia",
+"capital": "Ava",
+"blurb": "The restored Toungoo dynasty rules the Irrawaddy valley from Ava, quieter and more inward than its 16th-century predecessors, with royal authority slowly erodin"
+},
+{
+"name": "Shan States",
+"family": "seasia",
+"blurb": "Patchwork of Tai Shan principalities under hereditary saophas in the uplands between Burma and China, most paying tribute to Ava, some to the Qing."
+},
+{
+"name": "Ethiopia (Gondarine Empire)",
+"family": "african",
+"capital": "Gondar",
+"blurb": "The Solomonic empire in its Gondarine age under Iyasu I the Great, patron of castles and church councils, holding the Christian highlands amid Oromo expansion."
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Thang Long (Hanoi)",
+"blurb": "Nominally under the Le emperors, actually split between Trinh lords at Thang Long and Nguyen lords at Phu Xuan, whose southward drive planted Vietnamese rule at"
+},
+{
+"name": "Malay Sultanates",
+"family": "islamic",
+"blurb": "Johor, Kedah, Perak, and neighboring sultanates trade tin and pepper under Dutch Malacca's shadow; Johor's old Melaka royal line ended with Sultan Mahmud's murd"
+},
+{
+"name": "Lan Xang (Laotian States)",
+"family": "seasia",
+"capital": "Vientiane",
+"blurb": "The Lao kingdom of Lan Xang in its last years of nominal unity after Sourigna Vongsa's death; succession feuds split it into Luang Prabang and Vientiane by 1707"
+},
+{
+"name": "Hindu Kingdoms of South India",
+"family": "indic",
+"blurb": "Mysore under the Wodeyars, the Madurai and Thanjavur courts, and Kerala's kingdoms remain beyond firm Mughal grasp while Maratha resistance ties Aurangzeb down "
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"capital": "Udong",
+"blurb": "The post-Angkor Khmer kingdom at Udong, squeezed between Siam and the advancing Nguyen Vietnamese, who took the Saigon region from Khmer control in 1698."
+},
+{
+"name": "Aussa (Awsa)",
+"family": "islamic",
+"blurb": "Imamate of Aussa in the Afar desert lowlands, heir to Adal's Islamic legacy, controlling caravan routes between the Ethiopian highlands and the Red Sea coast."
+},
+{
+"name": "Hadhramaut",
+"family": "islamic",
+"blurb": "Valley of walled trading towns under Kathiri sultans and tribal lords, exporting scholars, soldiers, and merchants across the Indian Ocean through the Hadhrami "
+},
+{
+"name": "Lan Na",
+"family": "seasia",
+"capital": "Chiang Mai",
+"blurb": "Tai kingdom of Chiang Mai, under Burmese overlordship for well over a century, governed through Ava's appointees and restive under its exactions."
+},
+{
+"name": "Mahra Sultanate",
+"family": "islamic",
+"capital": "Qishn",
+"blurb": "Sultanate of Qishn and Socotra under the Banu Afrar, ruling the far eastern Yemeni coast and Socotra island, living from fishing, frankincense, and seafaring."
+},
+{
+"name": "Gharra (Dhofar tribes)",
+"family": "islamic",
+"blurb": "Tribal country of the Qara mountains and Dhofar coast between Mahra and Oman, recorded in period atlases; its communities lived from frankincense harvesting and"
+},
+{
+"name": "Nogai Horde",
+"family": "steppe",
+"blurb": "Remnants of the once-great Nogai confederation on the Caspian steppe, splintered and squeezed between Kalmyk newcomers, the Crimean orbit, and advancing Russia."
+},
+{
+"name": "Tsardom of Russia",
+"family": "colonial",
+"capital": "Moscow",
+"blurb": "Peter the Great's Russia, which took Azov from the Ottomans in 1696 and probes the Caspian frontier; only its southern edge enters this frame."
+},
+{
+"name": "Arakan (Mrauk U)",
+"family": "seasia",
+"capital": "Mrauk U",
+"blurb": "The Buddhist kingdom of Mrauk U on the Bay of Bengal, past its prime since losing Chittagong to the Mughals in 1666, its throne cycled by palace factions and me"
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "Drukpa Buddhist state built by the Zhabdrung Ngawang Namgyal, run under the dual civil-monastic system, its independence proven against repeated Tibetan invasio"
+},
+{
+"name": "Omani Empire (Ya'aruba)",
+"family": "islamic",
+"capital": "Rustaq",
+"blurb": "The Ya'aruba Imamate, a rising maritime power that expelled the Portuguese from Muscat in 1650 and seized Mombasa's Fort Jesus in 1698, extending Omani reach do"
+},
+{
+"name": "Ceylon (Sinhalese lowlands)",
+"family": "indic",
+"blurb": "Sinhalese lowland districts of the island beyond the Dutch coastal forts, in the political and religious orbit of the Kandyan kings."
+},
+{
+"name": "Kingdom of Kandy",
+"family": "indic",
+"capital": "Kandy",
+"blurb": "The last independent Sinhalese kingdom, holding the central highlands under Vimaladharmasurya II while the Dutch VOC rings the island's coasts."
+},
+{
+"name": "Dutch Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "VOC-ruled coastal belt won from the Portuguese by 1658, run from Colombo for its cinnamon monopoly under the Dutch, with Kandy confined to the interior."
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "Old Bornean sultanate, reduced from its 16th-century breadth after the civil war of the 1660s and 1670s, still ruling stretches of the north Borneo coast."
+},
+{
+"name": "Hong Kong region",
+"family": "sinic",
+"blurb": "An atlas artifact for 1700: these islands were fishing and farming communities in Xin'an County of Qing Guangdong, well over a century before British rule."
+}
+]
+}

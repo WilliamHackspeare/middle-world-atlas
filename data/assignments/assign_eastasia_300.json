@@ -1,0 +1,49 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Tarim Basin kingdoms", "conf": "low"},
+    {"gid": 104, "owner": "STATELESS", "conf": "high"},
+    {"gid": 106, "owner": "STATELESS", "conf": "low"},
+    {"gid": 114, "owner": "Xianbei", "conf": "low"},
+    {"gid": 101, "owner": "Western Jin", "conf": "high"},
+    {"gid": 111, "owner": "Western Jin", "conf": "high"},
+    {"gid": 95, "owner": "Western Jin", "conf": "high"},
+    {"gid": 93, "owner": "Western Jin", "conf": "high"},
+    {"gid": 108, "owner": "Western Jin", "conf": "high"},
+    {"gid": 98, "owner": "Western Jin", "conf": "high"},
+    {"gid": 100, "owner": "Western Jin", "conf": "high"},
+    {"gid": 96, "owner": "Western Jin", "conf": "low"},
+    {"gid": 103, "owner": "Western Jin", "conf": "high"},
+    {"gid": 109, "owner": "Western Jin", "conf": "high"},
+    {"gid": 116, "owner": "Western Jin", "conf": "high"},
+    {"gid": 112, "owner": "Western Jin", "conf": "high"},
+    {"gid": 97, "owner": "Western Jin", "conf": "high"},
+    {"gid": 99, "owner": "Western Jin", "conf": "high"},
+    {"gid": 107, "owner": "Western Jin", "conf": "low"},
+    {"gid": 102, "owner": "Western Jin", "conf": "high"},
+    {"gid": 92, "owner": "Hainan", "conf": "high"},
+    {"gid": 105, "owner": "Western Jin", "conf": "high"},
+    {"gid": 110, "owner": "Western Jin", "conf": "high"},
+    {"gid": 94, "owner": "Western Jin", "conf": "high"},
+    {"gid": 115, "owner": "Western Jin", "conf": "high"},
+    {"gid": 400, "owner": "Xianbei", "conf": "high"},
+    {"gid": 395, "owner": "Xianbei", "conf": "high"},
+    {"gid": 397, "owner": "Xianbei", "conf": "low"},
+    {"gid": 398, "owner": "Xianbei", "conf": "low"},
+    {"gid": 399, "owner": "Xianbei", "conf": "high"},
+    {"gid": 401, "owner": "Xianbei", "conf": "high"},
+    {"gid": 396, "owner": "Xianbei", "conf": "high"},
+    {"gid": 394, "owner": "Xianbei", "conf": "low"}
+  ],
+  "new_polities": [
+    {
+      "name": "Xianbei",
+      "family": "steppe",
+      "blurb": "Nomadic peoples dominating the Mongolian steppe after the Xiongnu collapse. By 300 CE split into Tuoba, Murong, Yuwen, and other branches ranging from the Gobi to China's northern frontier."
+    },
+    {
+      "name": "Tarim Basin kingdoms",
+      "family": "iranic",
+      "blurb": "Buddhist oasis city-states of the Silk Road, including Shanshan, Kucha, Khotan, and Kashgar. Independent in 300 CE under loose Western Jin influence, trading between China and the West."
+    }
+  ]
+}

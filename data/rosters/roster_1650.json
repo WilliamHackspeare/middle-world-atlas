@@ -1,0 +1,241 @@
+{
+"era_title": "Gunpowder Empires and Rising Companies",
+"era_narrative": "In 1650 three great Muslim and Persianate empires dominate the west of the frame: the Ottomans over Anatolia and the Arab lands, Safavid Persia at Isfahan under Abbas II, and the Mughals near their cultural peak under Shah Jahan, with the Deccan sultanates of Bijapur and Golconda to their south. The Horn holds Christian Ethiopia, Oromo migrants, and Muslim Aussa, while Oman expels the Portuguese from Muscat. Across the Himalaya the Fifth Dalai Lama's Tibet and a newly unified Bhutan take shape. In China the Manchu Qing overrun the Southern Ming, while Ayutthaya, Burma, Lan Xang, and Đại Việt hold the mainland and the Dutch VOC rises over the Indies from Batavia.",
+"polities": [
+{
+"name": "Central Asian Khanates",
+"family": "steppe",
+"capital": "Bukhara",
+"blurb": "Uzbek khanates of Transoxiana, chiefly Ashtarkhanid (Janid) Bukhara, ruling oasis cities and nomadic hinterlands between Persia and the steppe."
+},
+{
+"name": "Qing Empire (Manchu)",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "The Manchu Qing dynasty, which seized Beijing in 1644 and by 1650 was overrunning the Southern Ming remnants, founding the last imperial dynasty of China."
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "Vast Sunni empire across the Balkans, Anatolia, and the Arab lands, in a mid-century phase of court instability under the young Mehmed IV before the Köprülü rev"
+},
+{
+"name": "Mughal Empire",
+"family": "islamic",
+"capital": "Delhi (Shahjahanabad)",
+"blurb": "Indo-Islamic empire at its cultural zenith under Shah Jahan, builder of the Taj Mahal, ruling northern and central India from his new capital Shahjahanabad."
+},
+{
+"name": "Safavid Empire",
+"family": "iranic",
+"capital": "Isfahan",
+"blurb": "Shia Persian empire under Shah Abbas II, ruling Iran and the Caucasus from a splendid Isfahan, rival of Ottomans and Mughals."
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "The Ganden Phodrang state under the Fifth Dalai Lama, established in 1642 with Khoshut Mongol backing, unifying central Tibet under Gelug Buddhist rule."
+},
+{
+"name": "Khanate of Khiva",
+"family": "steppe",
+"capital": "Khiva",
+"blurb": "Uzbek khanate of Khwarazm south of the Aral Sea, an oasis state of Turkic dynasts astride the Amu Darya caravan routes."
+},
+{
+"name": "Dutch East Indies",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "The Dutch VOC's expanding trade empire in the Indonesian archipelago, ascendant over the spice routes from its fortified headquarters at Batavia."
+},
+{
+"name": "Southern Ming and Warlords",
+"family": "sinic",
+"blurb": "Ming loyalist regimes and regional commanders resisting the Qing conquest in southern China, including the Yongli court, before their eventual defeat."
+},
+{
+"name": "Kazakh Khanate",
+"family": "steppe",
+"capital": "Turkestan",
+"blurb": "Nomadic Kazakh confederation of the Central Asian steppe, its hordes (zhuz) ranging between Siberia and the oasis khanates."
+},
+{
+"name": "Oromo",
+"family": "african",
+"blurb": "Cushitic pastoralist peoples whose gadaa-organized migrations across the Ethiopian highlands reshaped the Horn, pressing on the Christian empire and Muslim stat"
+},
+{
+"name": "Indian Islamic and Hindu States",
+"family": "indic",
+"blurb": "A patchwork of smaller subcontinental polities, Hindu rajas and Muslim principalities, lying between the great Mughal, Deccan sultanate, and southern powers."
+},
+{
+"name": "Ayutthaya",
+"family": "seasia",
+"capital": "Ayutthaya",
+"blurb": "Powerful Siamese kingdom of the Chao Phraya basin, a cosmopolitan trade hub under King Prasat Thong, dominant in the central mainland."
+},
+{
+"name": "Toungoo Burma (Ava)",
+"family": "seasia",
+"capital": "Ava",
+"blurb": "The restored Toungoo dynasty of Burma, ruling the Irrawaddy heartland from Ava after retreating inland from the coast."
+},
+{
+"name": "Shan States",
+"family": "seasia",
+"blurb": "Tai-speaking upland principalities (mueang) in the hills between Burma and China, loosely subject to Burmese and other neighbors."
+},
+{
+"name": "Vijayanagara",
+"family": "indic",
+"capital": "Vellore",
+"blurb": "The much-diminished Aravidu remnant of the once-great Hindu empire of South India, reduced to a rump around Vellore after Talikota, near its final collapse."
+},
+{
+"name": "Ethiopian Empire",
+"family": "african",
+"capital": "Gondar",
+"blurb": "The Christian Solomonic empire under Emperor Fasilides, newly settled at Gondar, contending with Oromo migrations and lingering Muslim rivals."
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Thăng Long (Hanoi)",
+"blurb": "Vietnamese realm nominally under the Lê emperors but split in practice between the Trịnh lords in the north and the Nguyễn in the south."
+},
+{
+"name": "Malay Sultanates",
+"family": "islamic",
+"blurb": "Muslim sultanates of the Malay Peninsula, notably Johor, trading polities of the Straits contending with the Dutch and Aceh."
+},
+{
+"name": "Lan Xang (Laos)",
+"family": "seasia",
+"capital": "Vientiane",
+"blurb": "The Lao kingdom of Lan Xang entering its golden age under King Sourigna Vongsa, a landlocked Buddhist realm on the Mekong."
+},
+{
+"name": "Golconda Sultanate",
+"family": "islamic",
+"capital": "Hyderabad",
+"blurb": "The Shia Qutb Shahi sultanate of the eastern Deccan, rich from diamond mines and Coromandel trade, a Mughal tributary after the 1636 deed of submission."
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"capital": "Oudong",
+"blurb": "Post-Angkor Khmer kingdom of the lower Mekong, weakened and squeezed between Siam and the advancing Vietnamese."
+},
+{
+"name": "Imamate of Aussa",
+"family": "islamic",
+"capital": "Aussa",
+"blurb": "Muslim Afar state in the Awash lowlands, successor to the collapsed Adal Sultanate whose court had retreated to Aussa."
+},
+{
+"name": "Ahmadnagar (Nizam Shahi)",
+"family": "islamic",
+"blurb": "Former Deccan Nizam Shahi sultanate. Its dynasty was extinguished by the Mughals by 1636, so by 1650 this land lay under Mughal and Bijapur control despite the "
+},
+{
+"name": "Hadramaut",
+"family": "islamic",
+"blurb": "The Hadramawt valley of southern Arabia, a Muslim region of tribal sultanates and Sufi sayyid towns along the incense and Indian Ocean trade."
+},
+{
+"name": "Mahra",
+"family": "islamic",
+"blurb": "Sultanate of the Mahra people in easternmost Yemen and Socotra, an arid Muslim coastal domain of the Arabian Sea."
+},
+{
+"name": "Lan Na",
+"family": "seasia",
+"capital": "Chiang Mai",
+"blurb": "Tai kingdom centered on Chiang Mai in the northern hills, held under Burmese overlordship in this era."
+},
+{
+"name": "Nepal (Malla Kingdoms)",
+"family": "tibetan",
+"capital": "Kathmandu",
+"blurb": "The Hindu Newar city-kingdoms of the Kathmandu Valley (Kathmandu, Patan, and Bhaktapur), rich Malla courts of art and trade between India and Tibet."
+},
+{
+"name": "Garre (Gharra)",
+"family": "african",
+"blurb": "The dataset's label for the Garre, a Cushitic Somali clan-confederation of pastoralists in the southern Horn, a kin-based society rather than a kingdom."
+},
+{
+"name": "Bijapur Sultanate",
+"family": "islamic",
+"capital": "Bijapur",
+"blurb": "The Adil Shahi sultanate of the western Deccan, a major Muslim power expanding southward even as Mughal pressure grew."
+},
+{
+"name": "Nogai Horde",
+"family": "steppe",
+"blurb": "Turkic-Mongol nomad confederation of the Caspian and Pontic steppe, fragmented and in decline between Muscovy, the Crimean Khanate, and the Kalmyks."
+},
+{
+"name": "Tsardom of Russia (Muscovy)",
+"family": "colonial",
+"capital": "Moscow",
+"blurb": "The expanding Russian state under Tsar Alexis, reaching this frame only at its southeastern steppe fringe as it pushed toward the Caspian and Siberia."
+},
+{
+"name": "Arakan (Mrauk U)",
+"family": "seasia",
+"capital": "Mrauk U",
+"blurb": "The Buddhist coastal kingdom of Mrauk U on the Bay of Bengal, at its zenith as a maritime and slave-trading power drawing on Portuguese mercenaries."
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "The Drukpa Buddhist state unified by the Zhabdrung Ngawang Namgyal, consolidating the Himalayan valleys and repelling Tibetan invasions."
+},
+{
+"name": "Oman (Ya'rubid)",
+"family": "islamic",
+"capital": "Rustaq",
+"blurb": "The Ibadi Ya'rubid imamate of Oman, which expelled the Portuguese and retook Muscat in 1650 to launch a maritime empire in the Indian Ocean."
+},
+{
+"name": "Bidar (Barid Shahi)",
+"family": "islamic",
+"capital": "Bidar",
+"blurb": "A former Deccan sultanate at Bidar, annexed by Bijapur in 1619, so by 1650 no longer independent despite the dataset's label."
+},
+{
+"name": "Portuguese Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "The maritime lowlands of Sri Lanka held by the Portuguese, in the process of falling to the Dutch VOC through the 1638 to 1658 conquest."
+},
+{
+"name": "Kingdom of Kandy",
+"family": "indic",
+"capital": "Kandy",
+"blurb": "The independent Sinhalese Buddhist kingdom of the Sri Lankan interior under Rajasinghe II, resisting European coastal powers from its mountain capital."
+},
+{
+"name": "Dutch Ceylon",
+"family": "colonial",
+"capital": "Galle",
+"blurb": "Coastal Sri Lankan territory being seized by the Dutch VOC from the Portuguese, prized for cinnamon and its Indian Ocean position."
+},
+{
+"name": "Sultanate of Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "The Muslim maritime sultanate of northern Borneo, past its 16th-century peak but still a trading power over coastal Borneo and the Sulu region."
+},
+{
+"name": "Hong Kong (dataset artifact)",
+"family": "sinic",
+"blurb": "A tiny polygon at the future site of Hong Kong. In 1650 this was simply coastal land in the Pearl River delta amid the Ming-Qing transition, not a distinct poli"
+}
+]
+}

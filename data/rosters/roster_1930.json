@@ -1,0 +1,279 @@
+{
+"era_title": "Mandates, Warlords, and Rising Nations",
+"era_narrative": "From the Levant to the Pacific, 1930 is a patchwork of empires, mandates, and rising nations. Britain and France hold Palestine, Syria, and Iraq as mandates, while Egypt's monarchy sits under British guns. Kemalist Turkey and Reza Shah's Iran push secular modernization, and Ibn Saud consolidates Arabia. Ethiopia crowns Haile Selassie as Italian, British, and French colonies ring the Horn. Soviet power blankets Central Asia, and the British Raj faces Gandhi's Salt March. Tibet holds aloof, Chiang Kai-shek's Nanjing government battles the northern warlords as Japan eyes Manchuria, and independent Siam stands apart from colonial Indochina, Malaya, and the Dutch Indies.",
+"polities": [
+{
+"name": "Warlord-Era China",
+"family": "sinic",
+"capital": "Nanjing",
+"blurb": "Nominal Nationalist government under Chiang Kai-shek at Nanjing, with real power split among regional militarists. The 1930 Central Plains War pitted Chiang aga"
+},
+{
+"name": "British Raj",
+"family": "colonial",
+"capital": "Delhi",
+"blurb": "Britain's Indian Empire under the Crown, spanning directly ruled provinces and princely states. In 1930 Gandhi's Salt March and civil disobedience galvanized th"
+},
+{
+"name": "Soviet Union (Central Asia)",
+"family": "colonial",
+"capital": "Moscow",
+"blurb": "The USSR's vast Central Asian expanse, its Kazakh, Uzbek, Turkmen, and Tajik republics under Soviet rule and collectivization. The 'White Russia' label is a dat"
+},
+{
+"name": "Xinjiang",
+"family": "sinic",
+"capital": "Dihua (Urumqi)",
+"blurb": "Turkic-majority frontier province nominally under the Republic of China, ruled as a near-autonomous fief by the Han warlord governor Jin Shuren."
+},
+{
+"name": "Iran",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "Pahlavi Iran under Reza Shah, crowned in 1926, pursuing army-backed centralization and secular modernization. Still called Persia abroad until 1935."
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "De facto independent Buddhist theocracy under the 13th Dalai Lama, Thubten Gyatso, keeping both British India and China at arm's length."
+},
+{
+"name": "Emirate of Ibn Sha'lan (Rwala)",
+"family": "islamic",
+"blurb": "Rwala Bedouin confederation under Emir Nuri ibn Sha'lan, ranging the northern Arabian and Syrian desert. Its autonomy was fading as Ibn Saud's Nejd absorbed the"
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"capital": "Addis Ababa",
+"blurb": "Independent Ethiopian Empire. Haile Selassie was crowned emperor in November 1930 after the death of Empress Zewditu, beginning a centralizing, modernizing reig"
+},
+{
+"name": "Dutch East Indies",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "Netherlands colony across the Indonesian archipelago, its plantations and oil central to Dutch wealth. Nationalist stirrings grew as Sukarno was jailed in 1930."
+},
+{
+"name": "Anglo-Egyptian Sudan",
+"family": "colonial",
+"capital": "Khartoum",
+"blurb": "Condominium nominally shared by Britain and Egypt but run by British administrators, governing the Nile valley south of Egypt."
+},
+{
+"name": "Mongolia",
+"family": "steppe",
+"capital": "Ulaanbaatar",
+"blurb": "Mongolian People's Republic, a Soviet-aligned socialist state independent of China since 1921, entering a violent era of forced collectivization."
+},
+{
+"name": "Afghanistan",
+"family": "iranic",
+"capital": "Kabul",
+"blurb": "Kingdom of Afghanistan under Mohammed Nadir Shah, who took the throne in 1929 after civil war, restoring order and pursuing cautious reform."
+},
+{
+"name": "Kingdom of Iraq (British Mandate)",
+"family": "colonial",
+"capital": "Baghdad",
+"blurb": "Kingdom of Iraq under British mandate, ruled by King Faisal I. The 1930 Anglo-Iraqi Treaty set the path to formal independence in 1932."
+},
+{
+"name": "Tanganyika",
+"family": "colonial",
+"capital": "Dar es Salaam",
+"blurb": "Former German East Africa, held by Britain as a League of Nations mandate. Only its northern edge falls within the map frame."
+},
+{
+"name": "Kenya",
+"family": "colonial",
+"capital": "Nairobi",
+"blurb": "British Kenya Colony, a settler economy of European highland farms and African reserves, central to Britain's East African holdings."
+},
+{
+"name": "Siam",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "Independent Kingdom of Siam under King Prajadhipok, Rama VII, the sole Southeast Asian state to escape colonization. Its absolute monarchy ended in 1932."
+},
+{
+"name": "Italian Somaliland",
+"family": "colonial",
+"capital": "Mogadishu",
+"blurb": "Italy's colony on the southern Somali coast, expanded under the Fascist regime and later a base for the invasion of Ethiopia."
+},
+{
+"name": "Hejaz",
+"family": "islamic",
+"capital": "Mecca",
+"blurb": "The Red Sea holy-land region, taken from the Hashemites by Ibn Saud in 1925. By 1930 part of his Kingdom of Hejaz and Nejd, renamed Saudi Arabia in 1932."
+},
+{
+"name": "French Indochina",
+"family": "colonial",
+"capital": "Hanoi",
+"blurb": "French colonial federation of Tonkin, Cambodia, and Laos alongside the protectorate of Annam and colony of Cochinchina. The 1930 Yen Bai mutiny shook French rul"
+},
+{
+"name": "Syria (French Mandate)",
+"family": "colonial",
+"capital": "Damascus",
+"blurb": "French Mandate carved from Ottoman Syria and split into Syrian and Lebanese states. Nationalist resistance simmered after the 1925 to 1927 Great Revolt."
+},
+{
+"name": "Muscat and Oman",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "Sultanate on the southeast Arabian coast under heavy British influence, its foreign relations guided through British India while the sultan ruled internally."
+},
+{
+"name": "Yemen",
+"family": "islamic",
+"capital": "Sana'a",
+"blurb": "Mutawakkilite Kingdom of Yemen under Imam Yahya Hamid ed-Din, independent since the Ottoman withdrawal, isolationist and Zaydi-led in the southwest highlands."
+},
+{
+"name": "Kingdom of Egypt",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Nominally independent Nile monarchy under King Fuad I, its sovereignty capped by a British military presence and control of the Suez Canal."
+},
+{
+"name": "British Malaya",
+"family": "colonial",
+"capital": "Singapore",
+"blurb": "British-controlled Malay Peninsula: the Straits Settlements crown colony plus federated and unfederated Malay sultanates under British Residents."
+},
+{
+"name": "Annam",
+"family": "seasia",
+"capital": "Hue",
+"blurb": "Central Vietnamese realm of the Nguyen dynasty under the young Emperor Bao Dai, a French protectorate within Indochina retaining a nominal court."
+},
+{
+"name": "Turkey (Republic of Turkey)",
+"family": "islamic",
+"capital": "Ankara",
+"blurb": "Kemalist Turkish Republic under Mustafa Kemal, who took the surname Ataturk in 1934, secularizing successor to the Ottoman Empire. The dataset's 'Ottoman Sultan"
+},
+{
+"name": "Armenian SSR",
+"family": "colonial",
+"capital": "Yerevan",
+"blurb": "Soviet Armenia, part of the Transcaucasian Federation within the USSR, its short-lived 1918 to 1920 independent republic absorbed into the Soviet state."
+},
+{
+"name": "Azerbaijan SSR",
+"family": "colonial",
+"capital": "Baku",
+"blurb": "Soviet Azerbaijan within the USSR, its Baku oilfields vital to the Soviet economy."
+},
+{
+"name": "Nepal",
+"family": "indic",
+"capital": "Kathmandu",
+"blurb": "Independent Hindu kingdom run by the hereditary Rana prime ministers, with a figurehead Shah monarch and a British-aligned foreign policy."
+},
+{
+"name": "British Somaliland",
+"family": "colonial",
+"capital": "Berbera",
+"blurb": "British protectorate on the northern Somali coast, pacified in 1920 after the two-decade Dervish revolt of Sayyid Mohammed Abdullah Hassan."
+},
+{
+"name": "Uganda",
+"family": "colonial",
+"capital": "Entebbe",
+"blurb": "British Uganda Protectorate governing the kingdoms of the Lake Victoria interior. Only its eastern portion lies within the map frame."
+},
+{
+"name": "Eritrea",
+"family": "colonial",
+"capital": "Asmara",
+"blurb": "Italy's oldest colony, on the Red Sea coast, later the springboard for the Fascist invasion of Ethiopia in 1935."
+},
+{
+"name": "Ha'il (Jabal Shammar)",
+"family": "islamic",
+"capital": "Ha'il",
+"blurb": "Heartland of the former Rashidi Emirate of Jabal Shammar, conquered by Ibn Saud in 1921 and by 1930 folded into his Nejd domains."
+},
+{
+"name": "Trucial Oman",
+"family": "islamic",
+"blurb": "Cluster of Arab sheikhdoms on the lower Gulf coast, the future UAE, bound to Britain by protective treaties governing their external affairs."
+},
+{
+"name": "Italy (Trans-Juba)",
+"family": "colonial",
+"blurb": "Labeled 'Italy' in the dataset. Within this frame it most likely marks Trans-Juba (Oltre Giuba), ceded by Britain in 1924 and merged into Italian Somaliland in "
+},
+{
+"name": "Georgian SSR",
+"family": "colonial",
+"capital": "Tbilisi",
+"blurb": "Soviet Georgia, part of the Transcaucasian Federation within the USSR."
+},
+{
+"name": "Cochinchina",
+"family": "colonial",
+"capital": "Saigon",
+"blurb": "Directly ruled French colony in the Mekong delta of southern Vietnam, the rice-exporting core of French Indochina."
+},
+{
+"name": "Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "British crown colony, present-day Sri Lanka. The 1931 Donoughmore reforms would soon grant universal suffrage, a first for a British colony."
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "Himalayan Buddhist kingdom under the Wangchuck dynasty, its foreign relations guided by British India under the 1910 Treaty of Punakha."
+},
+{
+"name": "Mandatory Palestine",
+"family": "colonial",
+"capital": "Jerusalem",
+"blurb": "British Mandate west of the Jordan, its rising Jewish immigration and Arab opposition inflamed by the 1929 riots over the Western Wall."
+},
+{
+"name": "French Somaliland",
+"family": "colonial",
+"capital": "Djibouti",
+"blurb": "Small French colony at the Horn's strait, its port and railway to Addis Ababa its chief strategic value."
+},
+{
+"name": "Cyprus (British)",
+"family": "colonial",
+"capital": "Nicosia",
+"blurb": "A small territory styled 'United Kingdom' in the dataset, a British-administered holding within the frame, most likely Cyprus, a crown colony since 1925."
+},
+{
+"name": "Qatar",
+"family": "islamic",
+"capital": "Doha",
+"blurb": "Small Gulf peninsula sheikhdom under the Al Thani, a British-protected state reliant on pearling before the oil era."
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "Malay Muslim sultanate on Borneo's north coast, a British protectorate much reduced in territory, its oil industry just beginning at Seria."
+},
+{
+"name": "Northern Rhodesia",
+"family": "colonial",
+"capital": "Livingstone",
+"blurb": "British territory, present-day Zambia, its Copperbelt mines under rapid development. Only a small northeastern sliver reaches the map frame."
+},
+{
+"name": "Hong Kong",
+"family": "colonial",
+"capital": "Victoria",
+"blurb": "British crown colony and free port on the South China coast, a hub of trade between China and the wider British Empire."
+}
+]
+}

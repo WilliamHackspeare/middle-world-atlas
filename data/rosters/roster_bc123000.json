@@ -1,0 +1,21 @@
+{
+"era_title": "Hominins of the Last Interglacial",
+"era_narrative": "In 123,000 BCE, during the warm Last Interglacial, the whole frame from Sinai to Bali held no states, no farms, and no towns. Neanderthals ranged the Near East and the western reaches, skilled hunters and toolmakers of the northwest. Broad zones marked as Homo heidelbergensis, a Middle Pleistocene form, stand in for the archaic populations of the middle latitudes, the Denisovans and their kin. In island Southeast Asia, relict Homo erectus clung on around Java, late survivors of humanity's oldest diaspora out of Africa. Everywhere between, small mobile bands of hunter-gatherers roamed sparsely, leaving only scattered stone tools and hearths.",
+"polities": [
+{
+"name": "Homo erectus",
+"family": "stateless",
+"blurb": "An archaic human species and the first to leave Africa. By 123,000 BCE surviving populations clung on in island Southeast Asia around Java, long after erectus f"
+},
+{
+"name": "Neanderthals",
+"family": "stateless",
+"blurb": "Cold-adapted archaic humans of western Eurasia. During the Last Interglacial around 123,000 BCE they were the main archaic hominins of the northwest, from Europ"
+},
+{
+"name": "Homo heidelbergensis",
+"family": "stateless",
+"blurb": "A Middle Pleistocene archaic human, ancestral to Neanderthals and Denisovans. By 123,000 BCE these mid-latitude ranges held its archaic descendants; the dataset"
+}
+]
+}

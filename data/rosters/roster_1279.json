@@ -1,0 +1,224 @@
+{
+"era_title": "Zenith of the Mongol World",
+"era_narrative": "In 1279 the Mongol world stands at its greatest extent, split into four realms under Kublai's nominal supremacy. His Yuan dynasty crushes the last Song fleet at Yamen and rules all China, while the Ilkhanate holds Iran, the Golden Horde the western steppe, and Qaidu overshadows the Chagatai lands. The Mamluks, victors of Ain Jalut, hold the line in Syria and press Christian Nubia, while Solomonic Ethiopia revives in the Horn. Balban's Delhi guards India against Mongol raids as the Pandyas extinguish the Cholas this very year. In Southeast Asia, Pagan reels from Yuan attack, Sukhothai and Dai Viet rise, and Srivijaya fades before Java.",
+"polities": [
+{
+"name": "Yuan Dynasty (Great Khanate)",
+"family": "sinic",
+"capital": "Khanbaliq (Dadu)",
+"blurb": "Kublai Khan's realm, both Great Khanate of the Mongols and Chinese dynasty since 1271. In 1279 his fleet destroyed the last Song holdouts at Yamen, uniting all "
+},
+{
+"name": "Ilkhanate",
+"family": "steppe",
+"capital": "Tabriz",
+"blurb": "Mongol successor state over Iran, Iraq, and the Caucasus founded by Hulegu, who sacked Baghdad in 1258. Under Abaqa Khan it feuds with the Mamluks and the Golde"
+},
+{
+"name": "Chagatai Khanate",
+"family": "steppe",
+"capital": "Almaliq",
+"blurb": "Mongol ulus over Transoxiana and the Tarim basin. In the 1270s it fell under the shadow of the Ogedeid prince Qaidu, who defied Kublai and turned Central Asia i"
+},
+{
+"name": "Sultanate of Delhi",
+"family": "islamic",
+"capital": "Delhi",
+"blurb": "North Indian Turkic sultanate under the iron-willed Ghiyas ud-Din Balban, who crushed revolts and repelled repeated Mongol raids on the Punjab frontier, keeping"
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Sakya",
+"blurb": "Tibetan plateau under Sakya lama administration as a Mongol dependency. Phagpa, Kublai's Imperial Preceptor, sealed the priest-patron bond that tied Tibetan Bud"
+},
+{
+"name": "Cereal-farming peoples",
+"family": "stateless",
+"blurb": "Generic atlas label for non-state farming zones, here covering Nilotic and Cushitic cultivators and herders of the upper Nile and Horn interior, beyond the reac"
+},
+{
+"name": "Minor Hindu kingdoms",
+"family": "indic",
+"blurb": "Patchwork of regional Hindu dynasties beyond Delhi's grasp, including the Yadavas of Devagiri, Kakatiyas of Warangal, and Hoysalas of the south. Rich, divided, "
+},
+{
+"name": "Bantu peoples",
+"family": "african",
+"blurb": "Bantu-speaking farming and ironworking communities of East Africa, linked inland to the gold and ivory routes that fed the Swahili coast's booming Indian Ocean "
+},
+{
+"name": "Golden Horde",
+"family": "steppe",
+"capital": "Sarai",
+"blurb": "Jochid khanate of the western steppe under Mongke Temur, taking tribute from the Rus and trading through Crimea. Its feud with the Ilkhanate over the Caucasus a"
+},
+{
+"name": "Pagan",
+"family": "seasia",
+"capital": "Bagan",
+"blurb": "Burmese kingdom whose plain of temples testified to two centuries of wealth. Narathihapate's refusal of Mongol tribute brought defeat at Ngasaunggyan in 1277, t"
+},
+{
+"name": "Srivijaya",
+"family": "austronesian",
+"blurb": "Fading Malay thalassocracy that once controlled the Strait of Malacca. Javanese Singhasari's Pamalayu expedition of 1275 against Sumatra signaled how far its gr"
+},
+{
+"name": "Mamluk Sultanate",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Slave-soldier regime of Egypt and Syria that stopped the Mongols at Ain Jalut in 1260 and rolled back the Crusader states. In 1279 the emir Qalawun seized the t"
+},
+{
+"name": "Sukhothai",
+"family": "seasia",
+"capital": "Sukhothai",
+"blurb": "Early Thai kingdom in the upper Chao Phraya basin, expanding as Angkor receded. Ram Khamhaeng, enthroned around 1279, presided over its golden age and is credit"
+},
+{
+"name": "Sultanate of Rum",
+"family": "islamic",
+"capital": "Konya",
+"blurb": "Rump Seljuk state of Anatolia, a Mongol vassal since the defeat at Kose Dag in 1243. Kaykhusraw III reigned in name while Ilkhanid overseers held real power and"
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"blurb": "Christian highland kingdom where Yekuno Amlak's coup of 1270 replaced the Zagwe with the Solomonic dynasty, claiming descent from Solomon and Sheba and reviving"
+},
+{
+"name": "Hadramaut",
+"family": "islamic",
+"blurb": "Tribal and mercantile region of South Arabia around Tarim and Shibam, exporting frankincense and sailors into Indian Ocean trade, loosely shadowed by Rasulid Ye"
+},
+{
+"name": "Kashmir and Ladakh",
+"family": "tibetan",
+"capital": "Srinagar",
+"blurb": "Himalayan valley realms: Kashmir under its fading Hindu Lohara line, and Buddhist Ladakh, a western outpost of the Tibetan cultural world astride trans-Himalaya"
+},
+{
+"name": "Makuria",
+"family": "nile",
+"capital": "Dongola",
+"blurb": "Christian Nubian kingdom on the middle Nile. Baybars' Mamluk invasion took Dongola in 1276 and installed a client king, opening decades of vassalage and dynasti"
+},
+{
+"name": "Swahili and Somali city-states",
+"family": "islamic",
+"blurb": "Muslim trading towns of the East African coast, from Mogadishu to Kilwa, shipping gold, ivory, and slaves into the Indian Ocean circuit as their sultans built i"
+},
+{
+"name": "Khmer Empire",
+"family": "seasia",
+"capital": "Angkor",
+"blurb": "Angkor still ruled the lower Mekong under Jayavarman VIII, a Shaivite who defaced Buddhist works and would soon defy Mongol demands for tribute, while Thai poli"
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Thăng Long",
+"blurb": "Vietnamese kingdom under the Tran dynasty. It had already thrown back a Mongol attack in 1258, and in 1279 the young Tran Nhan Tong braced for the massive Yuan "
+},
+{
+"name": "Rasulid Yemen",
+"family": "islamic",
+"capital": "Taiz",
+"blurb": "Sultanate at its height under al-Muzaffar Yusuf, controlling Aden's customs house and profiting from every ship passing between Egypt, India, and East Africa."
+},
+{
+"name": "Kediri (Singhasari)",
+"family": "austronesian",
+"capital": "Singhasari",
+"blurb": "East Javanese heartland, labeled Kediri in atlases but ruled since 1222 from Singhasari. King Kertanegara sent the 1275 Pamalayu expedition against Sumatra and "
+},
+{
+"name": "Orissa (Eastern Gangas)",
+"family": "indic",
+"capital": "Cuttack",
+"blurb": "Eastern Ganga kingdom of coastal Odisha, builder of the Konark Sun Temple, whose armies had long held the line against the Delhi Sultanate's push into eastern I"
+},
+{
+"name": "Muscat",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "Omani port on the Gulf of Oman in the era of the Nabhani dynasty, a waypoint for dhows working the monsoon routes between the Gulf, India, and East Africa."
+},
+{
+"name": "Alwa",
+"family": "nile",
+"capital": "Soba",
+"blurb": "Southern Christian Nubian kingdom centered on Soba near the Nile confluence, sister realm of Makuria, still holding out as Mamluk pressure and Arab migration er"
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Vijaya",
+"blurb": "Cham maritime kingdom on the central Vietnamese coast under Indravarman V, trading sandalwood and ceramics, four years away from facing a Yuan seaborne invasion"
+},
+{
+"name": "Chola state",
+"family": "indic",
+"capital": "Gangaikonda Cholapuram",
+"blurb": "Last remnant of the dynasty that once ruled the Bay of Bengal. In 1279 Rajendra III's line was extinguished by the Pandyas, the conventional end date of the Cho"
+},
+{
+"name": "Aceh (North Sumatra)",
+"family": "islamic",
+"blurb": "Northern Sumatran ports where Islam first took root in Southeast Asia. Harbor states like Perlak and the new Samudera Pasai hosted Muslim merchants at the weste"
+},
+{
+"name": "Pandya state",
+"family": "indic",
+"capital": "Madurai",
+"blurb": "Dominant power of the Tamil south under Maravarman Kulasekara I, who crushed the last Cholas in 1279 and pressed into Sri Lanka, making Madurai the region's pol"
+},
+{
+"name": "Sinhalese Kingdom",
+"family": "indic",
+"capital": "Yapahuwa",
+"blurb": "Sinhalese Buddhist kingdom withdrawn to the rock fortress of Yapahuwa under Bhuvanaikabahu I, guarding the Tooth Relic against Pandya raids from the mainland."
+},
+{
+"name": "Sultanate of Shewa",
+"family": "islamic",
+"blurb": "Makhzumi Muslim sultanate on the Ethiopian escarpment, among the oldest Islamic polities in the Horn. Weakened by feuds, it fell to the rising sultanate of Ifat"
+},
+{
+"name": "Byzantine Empire",
+"family": "hellenistic",
+"capital": "Constantinople",
+"blurb": "Restored Palaiologan empire under Michael VIII, who retook Constantinople in 1261. Only its Anatolian fringe enters this frame, already eroding before Turkish f"
+},
+{
+"name": "Georgia",
+"family": "hellenistic",
+"capital": "Tbilisi",
+"blurb": "Christian kingdom of the Caucasus reduced to Ilkhanid vassalage, its king Demetrius II obliged to supply troops for Mongol campaigns while the realm split under"
+},
+{
+"name": "Empire of Trebizond",
+"family": "hellenistic",
+"capital": "Trebizond",
+"blurb": "Byzantine successor state of the Grand Komnenoi on the Black Sea coast, prospering as a Mongol-tributary outlet for the silk road trade flowing through Tabriz."
+},
+{
+"name": "Hainan",
+"family": "sinic",
+"blurb": "Tropical island of the indigenous Li peoples ringed by Chinese coastal prefectures, passing into Yuan administration as the last Song resistance collapsed in 12"
+},
+{
+"name": "Kingdom of Cyprus",
+"family": "hellenistic",
+"capital": "Nicosia",
+"blurb": "Lusignan Crusader kingdom under Hugh III, claimant to the crown of Jerusalem and the Latin East's safest base as the mainland Crusader states withered before th"
+},
+{
+"name": "Lavo",
+"family": "seasia",
+"capital": "Lopburi",
+"blurb": "Mon-Khmer kingdom of Lavo on the lower Chao Phraya, long an Angkorian provincial center, now slipping out of the Khmer orbit. Its line later merged into the fou"
+}
+]
+}

@@ -1,0 +1,50 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Chagatai Khanate (Moghulistan)", "conf": "high"},
+    {"gid": 104, "owner": "Tibet", "conf": "high"},
+    {"gid": 106, "owner": "Tibet", "conf": "low"},
+    {"gid": 114, "owner": "Northern Yuan (Eastern Mongols)", "conf": "high"},
+    {"gid": 101, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 111, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 95, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 93, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 108, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 98, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 100, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 96, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 103, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 109, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 116, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 112, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 97, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 99, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 107, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 102, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 92, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 105, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 110, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 94, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 115, "owner": "Ming Empire", "conf": "high"},
+    {"gid": 400, "owner": "Northern Yuan (Eastern Mongols)", "conf": "high"},
+    {"gid": 395, "owner": "Northern Yuan (Eastern Mongols)", "conf": "high"},
+    {"gid": 397, "owner": "Four Oirat", "conf": "low"},
+    {"gid": 398, "owner": "Northern Yuan (Eastern Mongols)", "conf": "low"},
+    {"gid": 399, "owner": "Northern Yuan (Eastern Mongols)", "conf": "high"},
+    {"gid": 401, "owner": "Northern Yuan (Eastern Mongols)", "conf": "high"},
+    {"gid": 396, "owner": "Northern Yuan (Eastern Mongols)", "conf": "high"},
+    {"gid": 394, "owner": "Four Oirat", "conf": "high"}
+  ],
+  "new_polities": [
+    {
+      "name": "Northern Yuan (Eastern Mongols)",
+      "family": "steppe",
+      "blurb": "Eastern Mongol khanate of the Kublaid line, reunified under Dayan Khan and Mandukhai Khatun after 1480 CE, ruling the Mongolian plateau and the steppe north of the Ming wall.",
+      "capital": "mobile ordo"
+    },
+    {
+      "name": "Four Oirat",
+      "family": "steppe",
+      "blurb": "Western Mongol (Oirat) confederation of the Choros, Torghut, Dorbet, and Khoshut. Dominant under Esen until 1455 CE, by 1492 pushed back to western Mongolia and Dzungaria."
+    }
+  ]
+}

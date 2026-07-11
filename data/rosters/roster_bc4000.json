@@ -1,0 +1,74 @@
+{
+"era_title": "Chiefdoms, Farms, and Proto-Cities",
+"era_narrative": "In 4000 BCE no true states exist anywhere in the frame, only chiefdoms, farming villages, and proto-urban centers. On the Nile, predynastic Naqada communities and the cattle-herders of Kerma prefigure Egypt and Nubia. In Mesopotamia the Ubaid-to-Uruk transition raises Ur and the southern towns, while Susa anchors early Elam and Semitic pastoralists range across Arabia. Farming spreads through the proto-Hurrian highlands, the Namazga culture of Turkmenistan, and the pre-Harappan villages of the Indus. Dravidian, Khoisan, Bantu, and Austronesian zones fill the margins, and though the vast eastern frame lies unlabeled, Yangshao villages already dot the Yellow River.",
+"polities": [
+{
+"name": "Semitic peoples",
+"family": "stateless",
+"blurb": "Proto-Semitic-speaking pastoralists and early farmers spread across Arabia and the Syrian steppe, a broad language and population zone in 4000 BCE, not a state."
+},
+{
+"name": "Bantu peoples",
+"family": "stateless",
+"blurb": "A dataset zone marker in central and eastern Africa. In 4000 BCE Bantu languages were confined to their West African homeland, so this region held other farming"
+},
+{
+"name": "Austronesian peoples",
+"family": "stateless",
+"blurb": "Austronesian-speaking farmers and seafarers whose expansion out of Taiwan was only beginning around 4000 BCE, a maritime population zone rather than any organiz"
+},
+{
+"name": "Indus Valley (early farming villages)",
+"family": "indic",
+"blurb": "The Indus region in 4000 BCE held farming villages of the Mehrgarh tradition, ancestral to the later Harappan cities. Urbanism and writing were still well over "
+},
+{
+"name": "Ur",
+"family": "neareast",
+"capital": "Ur",
+"blurb": "In 4000 BCE Ur was an Ubaid-to-Uruk period settlement on the southern Mesopotamian plain, one of the proto-urban centers of Sumer before dynastic kingship emerg"
+},
+{
+"name": "Elam (Susiana)",
+"family": "iranic",
+"capital": "Susa",
+"blurb": "The Susiana plain of southwest Iran, later Elam, centered on Susa. In 4000 BCE it was a Chalcolithic culture of painted pottery and growing towns, a proto-urban"
+},
+{
+"name": "Dravidian peoples",
+"family": "stateless",
+"blurb": "Dravidian-speaking foragers and early farming communities across peninsular and southern India, a broad language and population zone in 4000 BCE with no state o"
+},
+{
+"name": "Scattered city-states",
+"family": "stateless",
+"blurb": "A dataset filler label for a zone of small, autonomous early settlements. In 4000 BCE these Late Chalcolithic hamlets and proto-towns had no unified state above"
+},
+{
+"name": "Khoisan peoples",
+"family": "stateless",
+"blurb": "Khoisan and related click-language hunter-gatherers of eastern and southern Africa, a forager population zone in 4000 BCE, entirely stateless."
+},
+{
+"name": "Predynastic Egypt (Naqada)",
+"family": "nile",
+"blurb": "Along the Nile in 4000 BCE, the predynastic Naqada culture flourished, with rival chiefdoms rising at Hierakonpolis, Naqada, and Abydos. Unification under the p"
+},
+{
+"name": "Namazga culture",
+"family": "iranic",
+"capital": "Namazga-depe",
+"blurb": "A Chalcolithic farming culture of the Kopet Dag piedmont in southern Turkmenistan, centered on tell sites like Namazga-depe and Anau, ancestral to later Central"
+},
+{
+"name": "Hurrian highlands",
+"family": "neareast",
+"blurb": "The upper Mesopotamian and Armenian highlands later home to Hurrian kingdoms. In 4000 BCE the region held Late Chalcolithic farming and proto-urban cultures, an"
+},
+{
+"name": "Kerma (Nubian Neolithic)",
+"family": "nile",
+"blurb": "The middle Nile at Kerma in 4000 BCE supported Neolithic cattle-herding and farming communities, ancestral to the later Kerma kingdom and Nubian A-Group. No sta"
+}
+]
+}

@@ -1,0 +1,135 @@
+{
+"era_title": "The Death of Alexander",
+"era_narrative": "In June 323 BCE Alexander the Great dies in Babylon, leaving an empire that stretches from Macedon to the Indus with no capable heir. His generals begin carving it apart while Iranian dynasts keep power in Armenia, Cappadocia, and Atropatene. Meroe rules the middle Nile, and the incense kingdoms of Saba, Qataban, and Hadramaut grow rich on Arabian trade. In India the Nanda kings of Magadha dominate the Ganges, soon to fall to Chandragupta Maurya. In China the Zhou kings are figureheads as Qin and the other Warring States battle for supremacy, and Southeast Asia remains a world of villages and chiefdoms.",
+"polities": [
+{
+"name": "Empire of Alexander",
+"family": "hellenistic",
+"capital": "Babylon",
+"blurb": "Alexander the Great died in Babylon in June 323 BCE, leaving a realm stretching from Macedon to the Indus. With no capable heir, his generals immediately began "
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Millet and sorghum farming peoples of the African savanna belt, living in village societies with local chiefs but no centralized states."
+},
+{
+"name": "Hindu kingdoms and republics",
+"family": "indic",
+"blurb": "Monarchies and ganasangha republics of northern and central India beyond Magadha's grip. Alexander's Indus campaign had just battled some of them, and most woul"
+},
+{
+"name": "Zhou States",
+"family": "sinic",
+"capital": "Luoyang",
+"blurb": "The Zhou king at Luoyang was a powerless figurehead over the Warring States. In 323 BCE the rulers of Wei, Han, Zhao, Yan, and Zhongshan mutually recognized eac"
+},
+{
+"name": "Magadha",
+"family": "indic",
+"capital": "Pataliputra",
+"blurb": "The Nanda dynasty ruled the lower Ganges from Pataliputra with famed wealth and a vast army. Within two years Chandragupta Maurya would topple the Nandas and fo"
+},
+{
+"name": "Khoisan",
+"family": "african",
+"blurb": "Forager peoples of eastern and southern Africa speaking click languages, living in mobile bands long before Bantu-speaking farmers expanded into their lands."
+},
+{
+"name": "Zhangzhung Kingdom",
+"family": "tibetan",
+"capital": "Khyunglung",
+"blurb": "Kingdom of the western Tibetan plateau centered near Mount Kailash, cradle of the Bon religion. Its early history is semi-legendary, known mainly from later Tib"
+},
+{
+"name": "Qin",
+"family": "sinic",
+"capital": "Xianyang",
+"blurb": "Rising western power of the Warring States, transformed by Shang Yang's Legalist reforms. King Huiwen had assumed the royal title in 325 BCE, and Qin would even"
+},
+{
+"name": "Meroe",
+"family": "nile",
+"capital": "Meroe",
+"blurb": "The Kingdom of Kush, now ruled from Meroe on the middle Nile, blended Egyptian and Nubian traditions and controlled trade in gold, ivory, and iron."
+},
+{
+"name": "Ethiopian highland farmers",
+"family": "stateless",
+"blurb": "Plough-farming communities of the Ethiopian highlands growing teff and other grains. The old kingdom of D'mt had faded, and the rise of Aksum was still centurie"
+},
+{
+"name": "Qataban",
+"family": "neareast",
+"capital": "Timna",
+"blurb": "South Arabian caravan kingdom ruled from Timna, controlling incense routes through the Wadi Bayhan and rivaling Saba for dominance of the overland incense trade"
+},
+{
+"name": "Atropatene",
+"family": "iranic",
+"capital": "Ganzak",
+"blurb": "Northern Media, retained in 323 BCE by Atropates, the Persian satrap who kept his province through Alexander's death. It became an enduring Iranian kingdom that"
+},
+{
+"name": "Cappadocia",
+"family": "iranic",
+"blurb": "Anatolian kingdom under Ariarathes I, a dynast of Persian descent whom Alexander never subdued. Perdiccas invaded and executed him in 322 BCE, though his line l"
+},
+{
+"name": "Saharan pastoral nomads",
+"family": "stateless",
+"blurb": "Cattle and goat herders ranging across the Sahara's oases and wadis, moving between pastures in mobile kin groups rather than under any state."
+},
+{
+"name": "Hindu kingdoms",
+"family": "indic",
+"blurb": "Kingdoms and chiefdoms of peninsular India beyond the reach of Magadha, including early Tamil polities of the far south soon recorded by Megasthenes and later i"
+},
+{
+"name": "Hadramaut",
+"family": "neareast",
+"capital": "Shabwa",
+"blurb": "South Arabian kingdom ruled from Shabwa, controlling the frankincense-growing valleys of the east and shipping incense north by caravan toward the Mediterranean"
+},
+{
+"name": "Armenia",
+"family": "iranic",
+"capital": "Armavir",
+"blurb": "Former Achaemenid satrapy under the Iranian Orontid dynasty. Macedonian control was nominal at best, and the Orontids ruled on from Armavir as effectively indep"
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomadic people of the Eastern Desert between the Nile and the Red Sea, raiders and traders on the fringe of Kushite Meroe."
+},
+{
+"name": "Saba",
+"family": "neareast",
+"capital": "Marib",
+"blurb": "The oldest of the South Arabian kingdoms, centered on Marib and its great dam. Sabaean irrigation and the incense trade made it a byword for wealth across the a"
+},
+{
+"name": "Simhala",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "Early Sinhalese kingdom of Anuradhapura in Sri Lanka. Buddhism had not yet arrived; the Mauryan mission that converted the island came about seven decades later"
+},
+{
+"name": "Colchis",
+"family": "neareast",
+"blurb": "Kingdom on the eastern Black Sea coast, the Greeks' land of the Golden Fleece. Local Colchian rulers traded through Greek ports such as Phasis and Dioscurias."
+},
+{
+"name": "Bosporan Kingdom",
+"family": "hellenistic",
+"capital": "Panticapaeum",
+"blurb": "Greek kingdom of the Spartocid dynasty straddling the Kerch strait, ruled from Panticapaeum by Paerisades I. Its grain exports fed Athens and the Aegean."
+},
+{
+"name": "Yue",
+"family": "sinic",
+"capital": "Kuaiji",
+"blurb": "The state of Yue on China's southeast coast, victor over Wu in 473 BCE, a Warring States power on the frame's eastern edge before Chu absorbed it in 334 BCE."
+}
+]
+}

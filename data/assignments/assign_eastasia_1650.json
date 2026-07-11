@@ -1,0 +1,60 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Yarkent Khanate", "conf": "high"},
+    {"gid": 104, "owner": "Tibet", "conf": "high"},
+    {"gid": 106, "owner": "Khoshut Khanate", "conf": "high"},
+    {"gid": 114, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 101, "owner": "Southern Ming and Warlords", "conf": "low"},
+    {"gid": 111, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 95, "owner": "Southern Ming and Warlords", "conf": "high"},
+    {"gid": 93, "owner": "Southern Ming and Warlords", "conf": "high"},
+    {"gid": 108, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 98, "owner": "Qing Empire (Manchu)", "conf": "low"},
+    {"gid": 100, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 96, "owner": "Southern Ming and Warlords", "conf": "high"},
+    {"gid": 103, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 109, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 116, "owner": "Southern Ming and Warlords", "conf": "low"},
+    {"gid": 112, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 97, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 99, "owner": "Southern Ming and Warlords", "conf": "low"},
+    {"gid": 107, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 102, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 92, "owner": "Southern Ming and Warlords", "conf": "high"},
+    {"gid": 105, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 110, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 94, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 115, "owner": "Southern Ming and Warlords", "conf": "low"},
+    {"gid": 400, "owner": "Khalkha Mongols", "conf": "high"},
+    {"gid": 395, "owner": "Khalkha Mongols", "conf": "high"},
+    {"gid": 397, "owner": "Khalkha Mongols", "conf": "low"},
+    {"gid": 398, "owner": "Khalkha Mongols", "conf": "high"},
+    {"gid": 399, "owner": "Khalkha Mongols", "conf": "high"},
+    {"gid": 401, "owner": "Khalkha Mongols", "conf": "high"},
+    {"gid": 396, "owner": "Khalkha Mongols", "conf": "high"},
+    {"gid": 394, "owner": "Dzungar Khanate", "conf": "high"}
+  ],
+  "new_polities": [
+    {
+      "name": "Yarkent Khanate",
+      "family": "steppe",
+      "capital": "Yarkand",
+      "blurb": "Chagatayid Muslim khanate of the Tarim Basin, ruling the oasis cities of Yarkand, Kashgar, and Khotan under growing Naqshbandi khoja influence, c. 1514 to 1705 CE."
+    },
+    {
+      "name": "Dzungar Khanate",
+      "family": "steppe",
+      "blurb": "Oirat Mongol confederation of Dzungaria and western Mongolia, united under Erdeni Batur from the 1630s CE, the last great nomad empire of the steppe."
+    },
+    {
+      "name": "Khoshut Khanate",
+      "family": "steppe",
+      "blurb": "Khoshut Oirat khanate founded by Gushi Khan in 1642 CE, ruling Amdo and the Kokonor region and serving as armed patron of the Fifth Dalai Lama's Tibet."
+    },
+    {
+      "name": "Khalkha Mongols",
+      "family": "steppe",
+      "blurb": "The three Khalkha khanates (Tusheet, Zasagt, Setsen) of Outer Mongolia, independent Chinggisid lords between the Oirats and the Manchus until submitting to the Qing in 1691 CE."
+    }
+  ]
+}

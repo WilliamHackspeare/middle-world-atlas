@@ -1,0 +1,179 @@
+{
+"era_title": "The High Tide of Empire",
+"era_narrative": "Europe's empires grip the map. The Ottomans, humbled at Berlin in 1878, watch Egypt slide under Anglo-French debt control while Zanzibar's clove and ivory network runs the Swahili coast and Yohannes IV holds Ethiopia. Qajar Persia and Abdur Rahman's Afghanistan are squeezed between Russia, which has swallowed the Central Asian khanates, and the British Raj playing the Great Game across the passes. Qing China, recovering from the Taiping catastrophe, has just retaken Xinjiang. In the southeast, Chulalongkorn's Siam modernizes between British Malaya and a French Indochina forming around Saigon, while the Dutch grind through the Aceh War in Sumatra.",
+"polities": [
+{
+"name": "Qing Empire",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "The Manchu Qing dynasty under the Guangxu Emperor, with Empress Dowager Cixi holding real power. Recovering from the Taiping catastrophe, Zuo Zongtang's armies "
+},
+{
+"name": "British Raj",
+"family": "colonial",
+"capital": "Calcutta",
+"blurb": "Crown rule over India since 1858, with Victoria proclaimed Empress in 1877. The pivot of British power in Asia, in 1880 winding up the Second Anglo-Afghan War o"
+},
+{
+"name": "Russian Empire",
+"family": "colonial",
+"capital": "Saint Petersburg",
+"blurb": "The tsars' empire has conquered Central Asia in a generation, taking Tashkent, Samarkand, and Kokand. Its advance toward the Afghan frontier drives the Great Ga"
+},
+{
+"name": "Arabia",
+"family": "islamic",
+"blurb": "Tribal interior Arabia, where the Rashidi emirs of Hail are eclipsing the feuding Saudi emirate of Riyadh. Ottoman authority runs thin beyond the Hejaz and al-H"
+},
+{
+"name": "Qajar Persia",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "Qajar Iran under Naser al-Din Shah, sovereign but squeezed between Russian advances in Central Asia and British India, conceding loans and concessions to both."
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "Abdulhamid II's empire, stripped of most of the Balkans at the Congress of Berlin in 1878, deep in debt, and turning to pan-Islamic legitimacy to hold its Anato"
+},
+{
+"name": "Netherlands Indies",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "The Dutch colonial state centered on Java, extracting sugar and coffee while its army grinds through the Aceh War, begun in 1873, to master Sumatra."
+},
+{
+"name": "Rattanakosin Kingdom (Siam)",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "Siam under King Chulalongkorn (Rama V), modernizing administration and army to survive as a buffer between British Burma and Malaya and the French push into Ind"
+},
+{
+"name": "Khedivate of Egypt",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "An autonomous Ottoman vassal bankrupted by the Suez Canal and Khedive Ismail's spending. Anglo-French debt controllers run its finances, two years before Britis"
+},
+{
+"name": "Emirate of Afghanistan",
+"family": "iranic",
+"capital": "Kabul",
+"blurb": "Emirate emerging from the Second Anglo-Afghan War. Abdur Rahman Khan takes the throne in 1880 with Britain controlling foreign policy, fixing Afghanistan as the"
+},
+{
+"name": "Annam (Nguyen Vietnam)",
+"family": "seasia",
+"capital": "Hue",
+"blurb": "Nguyen dynasty Vietnam under the aging Tu Duc, a nominal Qing tributary that has already lost Cochinchina to France and now faces French designs on Tonkin."
+},
+{
+"name": "Ethiopian Empire",
+"family": "african",
+"blurb": "The reunified Ethiopian Empire under Yohannes IV, fresh from crushing Egyptian invasions at Gundet and Gura in 1875-76, with Menelik of Shewa as an ambitious va"
+},
+{
+"name": "Malay Sultanates",
+"family": "islamic",
+"blurb": "Malay sultanates of the peninsula sliding under British control after the 1874 Pangkor Engagement, with residents installed in Perak and Selangor beside the Str"
+},
+{
+"name": "Sultanate of Zanzibar",
+"family": "islamic",
+"capital": "Zanzibar",
+"blurb": "Sultan Barghash's Omani-descended sultanate, hub of the ivory and clove trade whose caravan routes reach the Great Lakes. Britain forced its slave market's clos"
+},
+{
+"name": "Emirate of Bukhara",
+"family": "steppe",
+"capital": "Bukhara",
+"blurb": "Uzbek Manghit emirate, a Russian vassal since its defeats in 1868, retaining internal rule while the tsar's garrisons and merchants close in around it."
+},
+{
+"name": "French Indochina",
+"family": "colonial",
+"capital": "Saigon",
+"blurb": "France's eastern foothold: Cochinchina, annexed by 1867, and a protectorate over Cambodia since 1863. Saigon is the base for the coming push into Tonkin."
+},
+{
+"name": "Nepal",
+"family": "tibetan",
+"capital": "Kathmandu",
+"blurb": "Gurkha kingdom run by the hereditary Rana prime ministers, who keep the Shah kings as figureheads. Isolationist but aligned with Britain, it supplies prized Gur"
+},
+{
+"name": "Harar (Egyptian occupation)",
+"family": "islamic",
+"capital": "Harar",
+"blurb": "Ancient Muslim city-state and trade hub between the Ethiopian highlands and the Gulf of Aden, occupied by Khedivial Egypt from 1875 until its withdrawal in 1885"
+},
+{
+"name": "Sultanate of Muscat and Oman",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "The Al Bu Said sultanate, diminished since Zanzibar split away in 1861 and steamships undercut its dhow trade, leaning increasingly on British support."
+},
+{
+"name": "Central Asian Khanates",
+"family": "steppe",
+"blurb": "The remnant khanates of the steppe oases, chiefly Khiva, reduced to Russian protectorates in the 1873 campaign and stripped of their slave markets."
+},
+{
+"name": "British Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "British crown colony ruling the whole island since Kandy fell in 1815. The coffee blight that struck in 1869 is wiping out the plantations, pushing planters int"
+},
+{
+"name": "Mirambo's Nyamwezi State",
+"family": "african",
+"capital": "Urambo",
+"blurb": "Empire built by the Nyamwezi warlord Mirambo astride the central caravan route, taxing ivory and contesting trade dominance with the Arab-allied chiefdom of Uny"
+},
+{
+"name": "Trucial States",
+"family": "islamic",
+"blurb": "Gulf sheikhdoms including Abu Dhabi and Dubai, bound to Britain by the maritime truces of 1835-53 that ended raiding at sea. Pearling drives the economy."
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "Buddhist Himalayan kingdom that lost the duars to British India in the 1864-65 war. Rival penlops fight for control, a struggle Ugyen Wangchuck will decisively "
+},
+{
+"name": "Buganda",
+"family": "african",
+"capital": "Rubaga",
+"blurb": "The dominant kingdom on Lake Victoria's north shore under Kabaka Mutesa I, hosting Anglican missionaries since 1877 and Catholic since 1879 while playing Zanzib"
+},
+{
+"name": "Ngoni Kingdoms",
+"family": "african",
+"blurb": "War-kingdoms descended from Zwangendaba's Mfecane-era migration out of the Zulu country, now settled and raiding around Lake Malawi and the Songea highlands."
+},
+{
+"name": "Bunyoro",
+"family": "african",
+"blurb": "Kabalega's revived Bunyoro-Kitara, rebuilt around his Abarusura standing army. It has repelled Egyptian expansion from the north and contests Buganda's regional"
+},
+{
+"name": "Qatar",
+"family": "islamic",
+"capital": "Doha",
+"blurb": "Al Thani pearling sheikhdom on a barren peninsula, hosting an Ottoman garrison since 1871 while British treaty influence dominates the Gulf's waters."
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "Once master of Borneo's coasts, the sultanate is now a rump squeezed between Brooke-ruled Sarawak and the North Borneo cessions of 1877-78."
+},
+{
+"name": "Hong Kong",
+"family": "colonial",
+"capital": "Victoria",
+"blurb": "British crown colony seized in 1842, with Kowloon added in 1860. Its deep-water harbor makes it the entrepot of the China trade."
+}
+]
+}

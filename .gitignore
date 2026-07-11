@@ -1,0 +1,5 @@
+node_modules/
+adm/
+raw/
+*.pyc
+__pycache__/

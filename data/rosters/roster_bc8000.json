@@ -1,0 +1,51 @@
+{
+"era_title": "First Farmers Among Forager Worlds",
+"era_narrative": "In 8000 BCE the map holds no states, only peoples. In the west, along the Levantine corridor of the Fertile Crescent, Pre-Pottery Neolithic villages such as Jericho cultivated wheat and barley and began herding, the leading edge of farming. Southern and Central Africa held Khoisan and other foraging peoples. Across Arabia, Iran, Central Asia, and the open steppe ranged Mesolithic hunter-foragers of coast, woodland, alluvial lowland, and highland. Farther east, rice and millet cultivation was just beginning in China, while island Southeast Asia held Austronesian-ancestral fishing and foraging communities. Everywhere the pattern was mobile bands and small settlements, not kingdoms.",
+"polities": [
+{
+"name": "Bantu Peoples",
+"family": "stateless",
+"blurb": "A broad sub-Saharan African population label. In 8000 BCE the region held foraging communities; the Bantu-speaking farmer expansion lay thousands of years in th"
+},
+{
+"name": "Austronesian Peoples",
+"family": "stateless",
+"blurb": "A maritime Southeast Asian zone marking Austronesian-ancestral populations. In 8000 BCE these were foraging and fishing communities; the great Austronesian sea "
+},
+{
+"name": "Coastal and Woodland Mesolithic Hunter-Foragers",
+"family": "stateless",
+"blurb": "Mobile Mesolithic bands of coasts and woodlands, living by hunting, fishing, and gathering. No farming or state organization in this era."
+},
+{
+"name": "Steppe Mesolithic Hunter-Foragers",
+"family": "stateless",
+"blurb": "Mobile foragers of the open steppe, hunting game and gathering wild plants. Fully pre-agricultural and stateless in 8000 BCE."
+},
+{
+"name": "Khoisan Peoples",
+"family": "stateless",
+"blurb": "Southern African foraging peoples ancestral to later Khoe and San groups. In 8000 BCE they lived as mobile hunter-gatherers with no state structures."
+},
+{
+"name": "Alluvial Lowland Mesolithic Hunter-Foragers",
+"family": "stateless",
+"blurb": "Foragers of river-valley lowlands and floodplains, exploiting wetlands, fish, and wild plants. Pre-agricultural and stateless."
+},
+{
+"name": "Levantine Corridor (Neolithic Farmers)",
+"family": "stateless",
+"blurb": "The Fertile Crescent's Levantine corridor, cradle of the Pre-Pottery Neolithic. Villages such as Jericho grew wheat and barley and began herding, yet still with"
+},
+{
+"name": "Highland Mesolithic Hunter-Foragers",
+"family": "stateless",
+"blurb": "Mobile foragers of upland and mountain zones, hunting and gathering across highland terrain. Pre-agricultural and stateless in 8000 BCE."
+},
+{
+"name": "Neolithic Farmers",
+"family": "stateless",
+"blurb": "An early farming zone where communities had begun cultivating crops and keeping animals. Settled village life without any state organization."
+}
+]
+}

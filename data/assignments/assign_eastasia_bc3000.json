@@ -1,0 +1,64 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "STATELESS", "conf": "high"},
+    {"gid": 104, "owner": "STATELESS", "conf": "high"},
+    {"gid": 106, "owner": "STATELESS", "conf": "high"},
+    {"gid": 114, "owner": "STATELESS", "conf": "high"},
+    {"gid": 101, "owner": "STATELESS", "conf": "high"},
+    {"gid": 111, "owner": "Majiayao Culture", "conf": "high"},
+    {"gid": 95, "owner": "STATELESS", "conf": "high"},
+    {"gid": 93, "owner": "STATELESS", "conf": "high"},
+    {"gid": 108, "owner": "Yangshao Culture", "conf": "high"},
+    {"gid": 98, "owner": "Qujialing Culture", "conf": "low"},
+    {"gid": 100, "owner": "Qujialing Culture", "conf": "high"},
+    {"gid": 96, "owner": "STATELESS", "conf": "high"},
+    {"gid": 103, "owner": "Yangshao Culture", "conf": "high"},
+    {"gid": 109, "owner": "Yangshao Culture", "conf": "high"},
+    {"gid": 116, "owner": "STATELESS", "conf": "high"},
+    {"gid": 112, "owner": "Yangshao Culture", "conf": "low"},
+    {"gid": 97, "owner": "STATELESS", "conf": "high"},
+    {"gid": 99, "owner": "Qujialing Culture", "conf": "low"},
+    {"gid": 107, "owner": "STATELESS", "conf": "low"},
+    {"gid": 102, "owner": "Dawenkou Culture", "conf": "low"},
+    {"gid": 92, "owner": "STATELESS", "conf": "high"},
+    {"gid": 105, "owner": "Dawenkou Culture", "conf": "high"},
+    {"gid": 110, "owner": "STATELESS", "conf": "low"},
+    {"gid": 94, "owner": "STATELESS", "conf": "high"},
+    {"gid": 115, "owner": "STATELESS", "conf": "high"},
+    {"gid": 400, "owner": "STATELESS", "conf": "high"},
+    {"gid": 395, "owner": "STATELESS", "conf": "high"},
+    {"gid": 397, "owner": "STATELESS", "conf": "high"},
+    {"gid": 398, "owner": "Afanasievo Culture", "conf": "low"},
+    {"gid": 399, "owner": "STATELESS", "conf": "high"},
+    {"gid": 401, "owner": "STATELESS", "conf": "low"},
+    {"gid": 396, "owner": "STATELESS", "conf": "high"},
+    {"gid": 394, "owner": "Afanasievo Culture", "conf": "low"}
+  ],
+  "new_polities": [
+    {
+      "name": "Yangshao Culture",
+      "family": "sinic",
+      "blurb": "Late Neolithic millet farmers of the middle Yellow River, famed for painted pottery. Around 3000 BCE large centers like Xipo show growing size and rank, but no states yet."
+    },
+    {
+      "name": "Majiayao Culture",
+      "family": "sinic",
+      "blurb": "Painted-pottery farming culture of the upper Yellow River in Gansu and eastern Qinghai, c. 3300 to 2000 BCE. Its potters made some of the finest Neolithic wares and China's earliest copper finds."
+    },
+    {
+      "name": "Dawenkou Culture",
+      "family": "sinic",
+      "blurb": "Neolithic culture of Shandong and the Huai plain, c. 4300 to 2600 BCE. Rich burials with jade, ivory, and tall stemmed cups show deepening social rank; ancestral to the Shandong Longshan."
+    },
+    {
+      "name": "Qujialing Culture",
+      "family": "sinic",
+      "blurb": "Rice-farming culture of the middle Yangtze, c. 3400 to 2600 BCE, with walled settlements such as Chengtoushan on the Dongting plain; a precursor of the later Shijiahe towns."
+    },
+    {
+      "name": "Afanasievo Culture",
+      "family": "steppe",
+      "blurb": "Earliest herders of the Altai-Sayan and western Mongolia, c. 3300 to 2500 BCE, closely kin to the Yamnaya. Cattle, metallurgy, and kurgan burials mark the steppe frontier's eastern edge."
+    }
+  ]
+}

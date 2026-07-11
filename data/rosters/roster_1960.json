@@ -1,0 +1,263 @@
+{
+"era_title": "Decolonization at High Tide",
+"era_narrative": "1960 is the hinge of decolonization inside a hardening Cold War. Nasser's United Arab Republic spans Egypt and Syria, OPEC is founded in Baghdad, and Somalia and Cyprus win independence while Kenya, Tanganyika, and Uganda near the end of British rule. The Shah's Iran and Ayub's Pakistan anchor Western pacts, and Soviet Central Asia faces Mao's China, gripped by the Great Leap famine and the widening Sino-Soviet split, with Tibet under military rule after 1959. Nehru's India leads the non-aligned world, and Southeast Asia splinters: Vietnam divided at the 17th parallel, Laos sliding into civil war, and Sukarno's Indonesia defiant under Guided Democracy.",
+"polities": [
+{
+"name": "People's Republic of China",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "Mao's communist state, eleven years old, gripped by the Great Leap Forward famine in 1960 as the split with Moscow broke into the open. It garrisoned Tibet and "
+},
+{
+"name": "India",
+"family": "indic",
+"capital": "New Delhi",
+"blurb": "Nehru's parliamentary republic and leader of the non-aligned world, thirteen years after independence and Partition. In 1960 it signed the Indus Waters Treaty w"
+},
+{
+"name": "Soviet Union",
+"family": "colonial",
+"capital": "Moscow",
+"blurb": "Khrushchev's superpower, whose Kazakh and Central Asian republics fill the frame's north. In 1960 the U-2 affair froze detente and the quarrel with Mao's China "
+},
+{
+"name": "Saudi Arabia",
+"family": "islamic",
+"capital": "Riyadh",
+"blurb": "Oil kingdom of the Al Saud, caught in a power struggle between King Saud and Crown Prince Faisal. A founding member of OPEC, created in Baghdad in September 196"
+},
+{
+"name": "Iran",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "Mohammad Reza Shah's kingdom, a Western-aligned CENTO member living off oil after the 1953 coup secured the throne. The White Revolution and its sweeping land r"
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "The plateau a year after the failed 1959 Lhasa uprising: the Dalai Lama in Indian exile, monasteries closing, and the PRC imposing direct military administratio"
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"capital": "Addis Ababa",
+"blurb": "Haile Selassie's ancient Christian empire, never colonized apart from the Italian occupation. In December 1960 his Imperial Guard attempted a coup while he was "
+},
+{
+"name": "Pakistan",
+"family": "islamic",
+"capital": "Rawalpindi (interim)",
+"blurb": "Ayub Khan's military regime, two years after the 1958 coup, ruling both West and East wings. It signed the Indus Waters Treaty with India in September 1960 and "
+},
+{
+"name": "Indonesia",
+"family": "islamic",
+"capital": "Jakarta",
+"blurb": "Sukarno's vast archipelago under Guided Democracy: parliament dissolved in 1960, army and communists balanced against each other, and a campaign building to sei"
+},
+{
+"name": "Sudan",
+"family": "islamic",
+"capital": "Khartoum",
+"blurb": "Independent since 1956, ruled by General Abboud's military junta after the 1958 coup. Its drive to Arabize the Christian and animist south fed the first Sudanes"
+},
+{
+"name": "Mongolia",
+"family": "steppe",
+"capital": "Ulaanbaatar",
+"blurb": "The Mongolian People's Republic, the world's second communist state, a Soviet satellite under Tsedenbal wedged between the USSR and an increasingly estranged Ch"
+},
+{
+"name": "Afghanistan",
+"family": "iranic",
+"capital": "Kabul",
+"blurb": "Zahir Shah's kingdom with Daoud Khan as strongman prime minister, courting Soviet and American aid at once while the Pashtunistan quarrel poisoned relations wit"
+},
+{
+"name": "Turkey",
+"family": "islamic",
+"capital": "Ankara",
+"blurb": "NATO's eastern anchor, shaken by the coup of 27 May 1960 in which the army overthrew Prime Minister Menderes. He was hanged the next year and a new constitution"
+},
+{
+"name": "Burma",
+"family": "seasia",
+"capital": "Rangoon",
+"blurb": "The Union of Burma, independent since 1948. U Nu returned as elected prime minister in 1960 after General Ne Win's caretaker government; the army's final takeov"
+},
+{
+"name": "Somali Republic",
+"family": "african",
+"capital": "Mogadishu",
+"blurb": "Born on 1 July 1960 from the union of British Somaliland and the Italian trust territory, one of the year's wave of newly independent African states."
+},
+{
+"name": "Tanganyika",
+"family": "colonial",
+"capital": "Dar es Salaam",
+"blurb": "British-run UN trust territory on the eve of freedom: Julius Nyerere's TANU swept the 1960 elections and led Tanganyika to independence in December 1961, unitin"
+},
+{
+"name": "British Kenya",
+"family": "colonial",
+"capital": "Nairobi",
+"blurb": "British settler colony where the Mau Mau Emergency formally ended in January 1960. That year's Lancaster House conference conceded African majority rule, and in"
+},
+{
+"name": "Iraq",
+"family": "islamic",
+"capital": "Baghdad",
+"blurb": "Qasim's republic, two years after the 1958 revolution destroyed the Hashemite monarchy. It hosted the founding of OPEC in Baghdad in September 1960 and drifted "
+},
+{
+"name": "Thailand",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "Field Marshal Sarit's military-run kingdom, a SEATO treaty ally of the United States and staging ground for the deepening Cold War contest over neighboring Laos"
+},
+{
+"name": "Yemen",
+"family": "islamic",
+"capital": "Taiz",
+"blurb": "In the north, Imam Ahmad's isolated Mutawakkilite Kingdom, ruled from Taiz; in the south, Aden and its hinterland protectorates remained British. Revolution and"
+},
+{
+"name": "Vietnam",
+"family": "seasia",
+"capital": "Hanoi and Saigon",
+"blurb": "Divided at the 17th parallel since Geneva in 1954: Ho Chi Minh's communist north and Ngo Dinh Diem's US-backed south. The National Liberation Front, founded in "
+},
+{
+"name": "Muscat and Oman",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "Said bin Taimur's secluded sultanate, which had just crushed the imamate rebellion at Jebel Akhdar in 1959 with British help. Oil exports only began in 1967."
+},
+{
+"name": "Egypt (United Arab Republic)",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Core of Nasser's United Arab Republic and capital of pan-Arabism. Work on the Soviet-financed Aswan High Dam began in January 1960 as Cairo's influence peaked a"
+},
+{
+"name": "Federation of Malaya",
+"family": "islamic",
+"capital": "Kuala Lumpur",
+"blurb": "Independent from Britain since 1957 under Tunku Abdul Rahman. The twelve-year Emergency against communist guerrillas was declared over in 1960; merger with Sing"
+},
+{
+"name": "Laos",
+"family": "seasia",
+"capital": "Vientiane",
+"blurb": "The royal kingdom fractured in 1960: Kong Le's neutralist coup in August and the Battle of Vientiane in December turned Laos into a three-way civil war and a Co"
+},
+{
+"name": "Syria (United Arab Republic)",
+"family": "islamic",
+"capital": "Damascus",
+"blurb": "The northern region of Nasser's United Arab Republic since the 1958 merger with Egypt. Damascus elites chafed under rule from Cairo and seceded in September 196"
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"capital": "Phnom Penh",
+"blurb": "Norodom Sihanouk's neutralist kingdom; he became head of state in 1960 after his father King Suramarit died, balancing precariously between Washington, Beijing,"
+},
+{
+"name": "Nepal",
+"family": "indic",
+"capital": "Kathmandu",
+"blurb": "Himalayan kingdom where King Mahendra staged a royal coup in December 1960, jailing elected Prime Minister B. P. Koirala and replacing parliamentary rule with t"
+},
+{
+"name": "Uganda Protectorate",
+"family": "colonial",
+"capital": "Entebbe",
+"blurb": "British protectorate approaching independence, with the kingdom of Buganda's demand for autonomy dominating politics. Independence under Milton Obote came in Oc"
+},
+{
+"name": "Eritrea",
+"family": "african",
+"capital": "Asmara",
+"blurb": "Former Italian colony federated with Ethiopia under a 1952 UN arrangement. Haile Selassie's steady erosion of its autonomy, completed by annexation in 1962, ign"
+},
+{
+"name": "Trucial States",
+"family": "islamic",
+"blurb": "Seven British-protected sheikhdoms on the Gulf coast, later the United Arab Emirates. Oil had just been found in Abu Dhabi; exports from 1962 transformed one of"
+},
+{
+"name": "Jordan",
+"family": "islamic",
+"capital": "Amman",
+"blurb": "King Hussein's Hashemite kingdom, holding the West Bank annexed in 1950. Prime Minister Hazza al-Majali was assassinated in August 1960 amid the bitter feud wit"
+},
+{
+"name": "Ceylon",
+"family": "indic",
+"capital": "Colombo",
+"blurb": "Independent dominion where Sirimavo Bandaranaike became the world's first woman prime minister in July 1960, a year after her husband's assassination. Sinhala a"
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Thimphu",
+"blurb": "Jigme Dorji Wangchuck's secluded Buddhist kingdom, edging toward India after China absorbed Tibet: planned development and Indian-built roads began in the early"
+},
+{
+"name": "Israel",
+"family": "neareast",
+"capital": "Jerusalem",
+"blurb": "Twelve-year-old Jewish state under Ben-Gurion, absorbing mass immigration behind the 1949 armistice lines. In May 1960 its agents seized Adolf Eichmann in Argen"
+},
+{
+"name": "French Somaliland",
+"family": "colonial",
+"capital": "Djibouti",
+"blurb": "French colony commanding the Bab el-Mandeb strait and the railway to Addis Ababa. It voted to stay French in 1958 and became independent Djibouti only in 1977."
+},
+{
+"name": "Kuwait",
+"family": "islamic",
+"capital": "Kuwait City",
+"blurb": "Al Sabah sheikhdom under British protection, already one of the world's largest oil producers and an OPEC founder in 1960. Full independence came in June 1961, "
+},
+{
+"name": "Lebanon",
+"family": "islamic",
+"capital": "Beirut",
+"blurb": "Merchant republic rebuilt after the 1958 crisis and US intervention, under President Fuad Chehab's reformist balance of Christian and Muslim elites. Beirut boom"
+},
+{
+"name": "Cyprus",
+"family": "hellenistic",
+"capital": "Nicosia",
+"blurb": "Republic born in August 1960 from British rule, with Archbishop Makarios as president and a fragile power-sharing constitution between Greek and Turkish communi"
+},
+{
+"name": "Qatar",
+"family": "islamic",
+"capital": "Doha",
+"blurb": "Al Thani sheikhdom under British protection, exporting oil since 1949. A modest pearling coast becoming a petrostate; independence came in 1971."
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "British-protected sultanate on Borneo under Omar Ali Saifuddien III, rich from the Seria oilfield. It gained a written constitution in 1959 and later declined t"
+},
+{
+"name": "Northern Rhodesia",
+"family": "colonial",
+"capital": "Lusaka",
+"blurb": "Copperbelt territory of British Central Africa, held inside the settler-dominated Federation of Rhodesia and Nyasaland. Kaunda's UNIP fought the federation; ind"
+},
+{
+"name": "Hong Kong",
+"family": "colonial",
+"capital": "Victoria",
+"blurb": "British crown colony swollen with refugees from Mao's China, turning entrepot trade into a textile manufacturing boom and serving as the closed mainland's windo"
+}
+]
+}

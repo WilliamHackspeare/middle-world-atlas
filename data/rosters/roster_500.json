@@ -1,0 +1,151 @@
+{
+"era_title": "Between Byzantium and the White Huns",
+"era_narrative": "In 500 CE the frame opens with Byzantium under Anastasius I, ruling the Roman east from Constantinople, past Christian Aksum and the Judaizing Himyarites contesting the Red Sea, and the Nubian kingdoms and Blemmyes on the Nile. Sasanian Persia holds the center under Kavad I, rebuilt after Hephthalite tribute. The White Huns dominate Central Asia and batter a fading Gupta India, where Deccan and Tamil dynasties rise amid the Kalabhra disruption. China is split between the Xianbei Northern Wei and the Southern Qi, with the Rouran on the steppe. Funan, Champa, and Mon Lavo anchor Southeast Asia.",
+"polities": [
+{
+"name": "Sasanian Empire",
+"family": "iranic",
+"capital": "Ctesiphon",
+"blurb": "Persia's dominant power under Kavad I, stretching from Mesopotamia to the eastern plateau, rebuilt after paying tribute to the Hephthalites and locked in rivalr"
+},
+{
+"name": "Gupta Empire",
+"family": "indic",
+"capital": "Pataliputra",
+"blurb": "North India's great empire, now fading under Alchon Hun invasions that shattered its northwest. Still the classical high point of Hindu and Buddhist Indian civi"
+},
+{
+"name": "Southern Qi (Southern Dynasties)",
+"family": "sinic",
+"capital": "Jiankang",
+"blurb": "The dataset labels it Jin, but southern China in 500 CE was ruled by the Southern Qi, one of the Southern Dynasties facing Northern Wei across the Huai frontier"
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "A Sahelian and Sudanic farming zone growing sorghum and millet, organized in villages and chiefdoms rather than states at the western edge of the frame."
+},
+{
+"name": "Northern Wei (Tuoba)",
+"family": "sinic",
+"capital": "Luoyang",
+"blurb": "Xianbei Tuoba dynasty ruling northern China, recently sinicized under Emperor Xiaowen with its capital moved to Luoyang. The dominant Northern Dynasty."
+},
+{
+"name": "Rouran Khaganate",
+"family": "steppe",
+"blurb": "Nomadic confederation dominating the Mongolian steppe, chief rival of Northern Wei and overlord of the Turkic peoples who would later revolt against it."
+},
+{
+"name": "Khoisan peoples",
+"family": "stateless",
+"blurb": "Hunter-gatherer and herder communities near the southern edge of the frame, speaking click languages and living without centralized states."
+},
+{
+"name": "Eastern Roman Empire (Byzantium)",
+"family": "hellenistic",
+"capital": "Constantinople",
+"blurb": "The surviving Roman east under Emperor Anastasius I, ruling Anatolia, the Levant, and Egypt from Constantinople, wealthy and administratively reformed."
+},
+{
+"name": "Aksum",
+"family": "african",
+"capital": "Aksum",
+"blurb": "Powerful Christian trading kingdom of the Horn, controlling Red Sea commerce from its capital Aksum with growing reach across the sea into Arabia."
+},
+{
+"name": "Vakataka",
+"family": "indic",
+"capital": "Vatsagulma",
+"blurb": "Deccan dynasty and former Gupta ally, patrons of the Ajanta cave paintings, now in its final decades as its branches fragmented."
+},
+{
+"name": "Himyarite Kingdom",
+"family": "neareast",
+"capital": "Zafar",
+"blurb": "Kingdom ruling Yemen and much of Arabia, its elite having adopted Judaism, a commercial power on the incense and Red Sea trade routes."
+},
+{
+"name": "Funan",
+"family": "seasia",
+"capital": "Vyadhapura",
+"blurb": "Earliest major Southeast Asian state, controlling the Mekong delta and the great port of Oc Eo on the maritime route between India and China."
+},
+{
+"name": "Kushan Principalities",
+"family": "iranic",
+"blurb": "Remnant Kushan lordships in the Bactria and Gandhara borderlands, long past imperial greatness and reduced under Sasanian and Hephthalite pressure."
+},
+{
+"name": "Lavo",
+"family": "seasia",
+"capital": "Lavo (Lopburi)",
+"blurb": "Early Mon settlement zone in the Chao Phraya basin, a forerunner of the Dvaravati Buddhist culture and a node of overland and riverine trade in central Thailand"
+},
+{
+"name": "Makuria",
+"family": "nile",
+"capital": "Old Dongola",
+"blurb": "Nubian kingdom on the middle Nile ruling from Old Dongola, one of three Nubian states that would convert to Christianity within decades."
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomadic Beja people of the Eastern Desert and lower Nubia, raiders and traders pressed between Rome's frontier and the Nubian kingdoms."
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Simhapura",
+"blurb": "Indianized coastal kingdom of the Cham along central Vietnam, a maritime trading power of Hindu temple cities with its capital at Simhapura."
+},
+{
+"name": "Kadambas",
+"family": "indic",
+"capital": "Banavasi",
+"blurb": "Kannada dynasty centered on Banavasi in the western Deccan, an early regional power of the Karnataka country."
+},
+{
+"name": "Vishnukundina",
+"family": "indic",
+"capital": "Denduluru",
+"blurb": "Dynasty of the eastern Deccan and Andhra coast, rising as Vakataka and Gupta power waned, patrons of Hinduism and Buddhism."
+},
+{
+"name": "Pallavas",
+"family": "indic",
+"capital": "Kanchipuram",
+"blurb": "Dynasty ruling from Kanchipuram in the northern Tamil country, an emerging power while the Kalabhras disrupted the older Tamil kingdoms to the south."
+},
+{
+"name": "Sinhala (Anuradhapura)",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "The Sinhala kingdom of Sri Lanka centered on Anuradhapura, a Theravada Buddhist civilization sustained by vast irrigation works."
+},
+{
+"name": "Western Gangas",
+"family": "indic",
+"capital": "Talakadu",
+"blurb": "Dynasty of Gangavadi in southern Karnataka ruling from Talakadu, patrons of Jainism in the southern Deccan."
+},
+{
+"name": "Cholas",
+"family": "indic",
+"capital": "Uraiyur",
+"blurb": "Ancient Tamil dynasty of the Kaveri delta, in eclipse during the Kalabhra interregnum and reduced to a minor power around Uraiyur."
+},
+{
+"name": "Cheras",
+"family": "indic",
+"capital": "Vanji",
+"blurb": "Tamil dynasty of the Malabar coast in Kerala, diminished under Kalabhra dominance across the Tamil country."
+},
+{
+"name": "Pandyas",
+"family": "indic",
+"capital": "Madurai",
+"blurb": "Tamil dynasty of Madurai in the deep south, disrupted like its neighbors by the Kalabhra interregnum."
+}
+]
+}

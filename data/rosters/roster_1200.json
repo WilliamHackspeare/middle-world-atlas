@@ -1,0 +1,251 @@
+{
+"era_title": "Eve of the Mongol Storm",
+"era_narrative": "In 1200 CE the old order held for one last generation. Saladin's Ayyubid heirs ruled Egypt and Syria, Byzantium drifted toward the Fourth Crusade, and Tamar's Georgia stood at its height, while Christian Nubia and the Swahili ports flourished. The Khwarazmshahs rose under Qara Khitai suzerainty, and Ghurid armies carried Islam into north India, leaving Aibak at Delhi and the Rajputs reeling. Southern Song, Jin, and Xixia balanced uneasily as Temujin united the Mongol tribes. In the southeast, Jayavarman VII's Angkor stood at its zenith, Pagan flourished, Dai Viet's Ly court faltered, Kediri ruled Java, and old Srivijaya faded. Within a generation the Mongol storm swept much of this away.",
+"polities": [
+{
+"name": "Qara Khitai Khaganate",
+"family": "steppe",
+"capital": "Balasagun",
+"blurb": "Khitan dynasty ruling Central Asia from Balasagun after fleeing the Jurchen. Its Buddhist gurkhans took tribute from Muslim vassals including the Khwarazmshahs;"
+},
+{
+"name": "Southern Song Empire",
+"family": "sinic",
+"capital": "Lin'an (Hangzhou)",
+"blurb": "The world's richest state in 1200, ruling south China from Lin'an under Emperor Ningzong. Paper money, printing, and ocean trade flourished while the dynasty pa"
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"blurb": "Tibet in 1200 had no central ruler. Since the empire's collapse in 842 CE power lay with monastic orders and local lords; the Sakya and Kagyu schools were risin"
+},
+{
+"name": "Post-Buyid Iraq and Jibal",
+"family": "iranic",
+"capital": "Baghdad",
+"blurb": "Outdated atlas label: the Buyids fell in 1055. In 1200 Iraq answered to the resurgent Abbasid caliph al-Nasir in Baghdad, while Turkic atabegs and the advancing"
+},
+{
+"name": "Rajput Kingdoms",
+"family": "indic",
+"blurb": "The Chauhan, Chaulukya, Paramara, and other Rajput houses of north and west India. Prithviraj Chauhan's defeat at Tarain in 1192 opened the Ganges plain to the "
+},
+{
+"name": "Mongol Tribes",
+"family": "steppe",
+"blurb": "In 1200 Temujin was still uniting the steppe; the Naiman and Kereit remained unconquered, and he took the title Genghis Khan only in 1206. Within decades his ar"
+},
+{
+"name": "Ghurid Sultanate",
+"family": "islamic",
+"capital": "Firuzkuh",
+"blurb": "The Ghurid brothers Ghiyath al-Din and Muizz al-Din ruled from Firuzkuh and Ghazni, having ended the Ghaznavids in 1186. Their campaigns broke Rajput power and "
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Sorghum and millet cultivators of the savanna belt, organized in villages and chiefdoms rather than territorial states. The atlas extends this broad farming zon"
+},
+{
+"name": "Sultanate of Delhi",
+"family": "islamic",
+"capital": "Delhi",
+"blurb": "Ghurid-conquered north India, governed from Delhi by the general Qutb al-Din Aibak. Still a Ghurid domain in 1200, it became the independent Delhi Sultanate on "
+},
+{
+"name": "Bantu peoples",
+"family": "african",
+"blurb": "Bantu-speaking farmers, herders, and ironworkers of the East African interior, living in chiefdoms and lineage societies. Their trade in ivory and iron linked t"
+},
+{
+"name": "Western Xia (Xixia)",
+"family": "sinic",
+"capital": "Zhongxing (Yinchuan)",
+"blurb": "Tangut Buddhist state controlling the Gansu corridor and Ordos with its own script and a Chinese-style court. Genghis Khan's first campaigns against a settled s"
+},
+{
+"name": "Ifat",
+"family": "islamic",
+"blurb": "Muslim lowlands of the eastern Horn trading through Zeila. In 1200 the Makhzumi sultans of Showa led the region's Muslim principalities; the Walasma Sultanate o"
+},
+{
+"name": "Cuman Khanates",
+"family": "steppe",
+"blurb": "Loose confederation of Kipchak and Cuman nomads dominating the steppe from the Danube to the Irtysh, with no single khan. Feared cavalry and slave-trade partner"
+},
+{
+"name": "Srivijaya",
+"family": "austronesian",
+"capital": "Jambi",
+"blurb": "The old Malay thalassocracy of the straits, much reduced since the Chola raids of 1025, with primacy shifted from Palembang to Jambi. It still taxed shipping be"
+},
+{
+"name": "Ayyubid Sultanate",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Egypt and Syria under Saladin's dynasty, which abolished the Fatimid Caliphate in 1171. In 1200 his brother al-Adil seized overall control, holding the Crusader"
+},
+{
+"name": "Byzantine Empire",
+"family": "hellenistic",
+"capital": "Constantinople",
+"blurb": "The Roman Empire of the east under Alexios III Angelos, weakened by revolts and Seljuk pressure in Anatolia. The Fourth Crusade sacked Constantinople in 1204, s"
+},
+{
+"name": "Khmer Empire",
+"family": "seasia",
+"capital": "Angkor",
+"blurb": "At its zenith under Jayavarman VII, builder of Angkor Thom and the Bayon, with roads, hospitals, and rest houses across the realm. Khmer armies occupied Champa "
+},
+{
+"name": "Makuria",
+"family": "nile",
+"capital": "Dongola",
+"blurb": "Christian Nubian kingdom on the middle Nile, ruled from Dongola. Its centuries-old baqt treaty with Egypt kept an uneasy peace with the Ayyubids while its churc"
+},
+{
+"name": "Dali Kingdom",
+"family": "sinic",
+"capital": "Dali",
+"blurb": "Successor to Nanzhao ruling Yunnan since 937 under the Duan dynasty, a Buddhist kingdom trading horses to the Song. The atlas keeps the older name; the Mongols "
+},
+{
+"name": "Khwarazmian Empire",
+"family": "iranic",
+"capital": "Gurganj",
+"blurb": "Rising power of Central Asia under Ala al-Din Muhammad II, who took the throne in 1200 as a nominal vassal of the Qara Khitai. His conquests soon spanned Iran, "
+},
+{
+"name": "Malays",
+"family": "austronesian",
+"blurb": "Malay coastal and riverine communities of the peninsula and Sumatra, trading forest goods, tin, and gold into the straits ports. Most lay under Srivijaya's loos"
+},
+{
+"name": "Hariphunchai",
+"family": "seasia",
+"capital": "Lamphun",
+"blurb": "Mon Buddhist kingdom of the upper Chao Phraya basin, ruled from Lamphun. A center of Theravada learning, it stood until King Mangrai of Lan Na absorbed it late "
+},
+{
+"name": "Pagan Empire",
+"family": "seasia",
+"capital": "Pagan (Bagan)",
+"blurb": "Burmese empire at its height under Narapatisithu, its plain crowded with thousands of temples. Pagan unified the Irrawaddy valley and anchored Theravada Buddhis"
+},
+{
+"name": "Chola Empire",
+"family": "indic",
+"capital": "Gangaikonda Cholapuram",
+"blurb": "Tamil imperial power under Kulottunga III, past its naval peak but still dominant in the south. Chola temple building and maritime trade shaped the Bay of Benga"
+},
+{
+"name": "Swahili city-states",
+"family": "islamic",
+"blurb": "Muslim trading towns of the East African coast such as Kilwa, Mombasa, and Mogadishu, exporting gold and ivory into the Indian Ocean. Each port ruled itself und"
+},
+{
+"name": "Jin Empire",
+"family": "sinic",
+"capital": "Zhongdu (Beijing)",
+"blurb": "The atlas keeps the stale Liao label, but the Jurchen Jin destroyed the Khitan Liao in 1125 and ruled Manchuria and north China from Zhongdu in 1200, taking Son"
+},
+{
+"name": "Alodia",
+"family": "nile",
+"capital": "Soba",
+"blurb": "Southern of the two Christian Nubian kingdoms, ruled from Soba near the meeting of the Niles. Farming the Gezira plain, it remained a bulwark of Nubian Christia"
+},
+{
+"name": "Post-Buyid Fars (Salghurids)",
+"family": "iranic",
+"blurb": "Another region carrying the long-dead Buyid label; the dynasty fell in 1055. In 1200 southern Iran was held by local atabeg lines such as the Salghurids of Fars"
+},
+{
+"name": "Hadhramaut",
+"family": "islamic",
+"blurb": "Valley towns and incense ports of southern Arabia, ruled by local sultans and sayyid families. Ayyubid campaigns after 1174 touched the coast, but the interior "
+},
+{
+"name": "Yemen",
+"family": "islamic",
+"blurb": "Under Ayyubid princes since Turanshah's conquest in 1174, with Zaydi imams enduring in the northern highlands. Its ports tied the Red Sea to Indian Ocean trade;"
+},
+{
+"name": "Armenia",
+"family": "hellenistic",
+"blurb": "Armenian statehood in 1200 ran on two tracks: Levon I's newly royal kingdom in Cilicia, crowned in 1198, and the Zakarid princes recovering Ani and the eastern "
+},
+{
+"name": "Kediri Kingdom",
+"family": "austronesian",
+"capital": "Daha (Kediri)",
+"blurb": "Javanese kingdom of Kediri, heir to the eastern Javanese courts, ruling the rice lands and spice trade under King Kertajaya. Old Javanese literature flourished;"
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Thăng Long (Hanoi)",
+"blurb": "Vietnamese kingdom under the late Lý dynasty, ruled from Thang Long. Court factionalism under Ly Cao Tong weakened the throne, preparing the way for the Tran ta"
+},
+{
+"name": "Minor Hindu and Buddhist states",
+"family": "austronesian",
+"blurb": "Small Hindu and Buddhist courts of the island world known mainly from inscriptions, ruling river mouths and coastal plains beyond the reach of Srivijaya and the"
+},
+{
+"name": "Kamarupa",
+"family": "indic",
+"blurb": "Ancient kingdom of the Brahmaputra valley in Assam. By 1200 its old dynasties had fragmented among local rulers, who soon repelled Muhammad Bakhtiyar Khalji's d"
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Vijaya",
+"blurb": "Cham Hindu and Buddhist principalities of the Vietnamese coast. In 1200 Champa lay under Khmer occupation after Jayavarman VII's invasions, recovering its indep"
+},
+{
+"name": "Pyu city-states",
+"family": "seasia",
+"blurb": "Stale atlas label: the Pyu city-states of the Irrawaddy had faded by the ninth century after Nanzhao raids. In 1200 their former lands lay firmly within the Pag"
+},
+{
+"name": "Nepal",
+"family": "tibetan",
+"capital": "Bhaktapur",
+"blurb": "The Kathmandu Valley kingdom, where the Malla dynasty took the throne around 1200. Newar merchants and craftsmen made the valley the great entrepot and artistic"
+},
+{
+"name": "Mon country",
+"family": "seasia",
+"blurb": "Mon-speaking lowlands of the Irrawaddy and Salween deltas, heirs of Thaton. Under Pagan overlordship since 1057, the Mon transmitted Theravada Buddhism and thei"
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"blurb": "Himalayan valleys with no unified state in 1200. Tibetan Buddhist lineages were founding monasteries among local lords; unification under the Zhabdrung came onl"
+},
+{
+"name": "Oman",
+"family": "islamic",
+"capital": "Bahla",
+"blurb": "Omani coast and interior under the Nabhani dynasty, seated at Bahla, with Ibadi Islam shaping its politics. Its ports, including Muscat, served the monsoon trad"
+},
+{
+"name": "Georgia",
+"family": "hellenistic",
+"capital": "Tbilisi",
+"blurb": "Christian kingdom at its golden age under Queen Tamar, victorious over Muslim neighbors at Shamkor in 1195 and dominant across the Caucasus. Georgian power shel"
+},
+{
+"name": "Hainan",
+"family": "sinic",
+"blurb": "Tropical island frontier of the Southern Song, administered from coastal prefectures while indigenous Li peoples held the highlands. A place of exile for out-of"
+},
+{
+"name": "Kingdom of Cyprus",
+"family": "hellenistic",
+"capital": "Nicosia",
+"blurb": "Crusader kingdom under the Lusignans, taken from Byzantium by Richard I in 1191 and made a kingdom under Aimery in 1197. It became the Latin East's most durable"
+}
+]
+}

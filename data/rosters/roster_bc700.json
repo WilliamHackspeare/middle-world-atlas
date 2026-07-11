@@ -1,0 +1,161 @@
+{
+"era_title": "The Assyrian Colossus",
+"era_narrative": "Assyria under Sennacherib bestrides the Near East, taking tribute from Judah, Phoenicia, and the Levantine kingdoms while Kushite pharaohs rule Egypt from Napata to the Delta. Urartu holds the Armenian highlands, Cimmerian horsemen menace Anatolia, and Elam backs Babylon's revolts. On the Iranian plateau the Medes are only now cohering. In India the late Vedic janapadas of the Ganges plain foreshadow the Mahajanapadas. In China the Eastern Zhou king reigns from Luoyi, but Spring and Autumn lords hold the real power. Beyond these centers, from Saba's incense roads to the rice villages of Southeast Asia, the world is still mostly stateless.",
+"polities": [
+{
+"name": "Tibetans",
+"family": "stateless",
+"blurb": "High-altitude herders and barley farmers of the Tibetan plateau. No state ruled here in 700 BCE; the Tibetan Empire lay more than a millennium in the future."
+},
+{
+"name": "Iranian pastoralists",
+"family": "stateless",
+"blurb": "Iranian-speaking tribes ranging from the plateau into Central Asia. Among them the Medes, raided by Assyrian armies, were beginning to cohere into the power tha"
+},
+{
+"name": "Vedic Aryans",
+"family": "indic",
+"blurb": "Late Vedic society of the Ganges plain, organized into janapadas such as Kuru, Panchala, and Videha. This is the seedbed of the Upanishads and the coming Mahaja"
+},
+{
+"name": "Arabian pastoral nomads",
+"family": "stateless",
+"blurb": "Camel-herding tribes of the Arabian interior. Assyrian annals record Arab queens and chieftains who traded incense and clashed with imperial armies on the deser"
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Sorghum and millet farming communities of the Sahel and savanna belt, organized by village and lineage rather than by states."
+},
+{
+"name": "Proto-Altaic pastoralists",
+"family": "stateless",
+"blurb": "Herding peoples of the Mongolian steppe and its fringes, ancestors of later Turkic and Mongolic nomads. Mounted pastoralism was spreading fast across this zone "
+},
+{
+"name": "Austro-Asiatic rice farmers",
+"family": "stateless",
+"blurb": "Rice-growing villages of mainland Southeast Asia. Bronze-working traditions such as Dong Son were taking shape, centuries before Funan and the region's first st"
+},
+{
+"name": "Sinic peoples",
+"family": "sinic",
+"blurb": "Chinese-culture lands beyond direct Zhou authority, including Shu and Ba in Sichuan and the peoples of the Yangtze, being drawn steadily into the Zhou world."
+},
+{
+"name": "Dravidians",
+"family": "stateless",
+"blurb": "Iron Age communities of peninsular India known from megalithic burials. Dravidian-speaking chiefdoms here precede the Sangam-era kingdoms by centuries."
+},
+{
+"name": "Karasuk culture",
+"family": "stateless",
+"blurb": "Bronze-working pastoralist culture of southern Siberia and the Minusinsk basin. By 700 BCE it was giving way to the Tagar culture and Scythian-style horse nomad"
+},
+{
+"name": "Zhou (Eastern Zhou)",
+"family": "sinic",
+"capital": "Luoyi (Luoyang)",
+"blurb": "The Zhou royal house, seated at Luoyi since 770 BCE, reigns over the early Spring and Autumn period. The king still confers legitimacy, but real power sits with"
+},
+{
+"name": "Austronesians",
+"family": "stateless",
+"blurb": "Seafaring farming communities spread across maritime Southeast Asia. Their outrigger networks linked islands from Sumatra to the Philippines, with no states yet"
+},
+{
+"name": "Burmese peoples",
+"family": "stateless",
+"blurb": "Tibeto-Burman farming communities of the Irrawaddy basin. The Pyu city-states and Bagan lie far in the future; this is a pre-state landscape of villages."
+},
+{
+"name": "Khoisan",
+"family": "stateless",
+"blurb": "Khoisan-speaking hunter-gatherer bands of eastern and southern Africa, foragers outside any state. Bantu-speaking farmers were only beginning to expand toward t"
+},
+{
+"name": "Cimmerians",
+"family": "steppe",
+"blurb": "Steppe nomads pushed from the Pontic grasslands by the Scythians. In 700 BCE they were rampaging through the Caucasus and Anatolia, and would soon destroy Midas"
+},
+{
+"name": "Saharan pastoral nomads",
+"family": "stateless",
+"blurb": "Cattle and goat herders moving between oases of a Sahara now near its full desert extent, linking the Nile valley to lands farther west."
+},
+{
+"name": "Arameans",
+"family": "neareast",
+"blurb": "Aramaic-speaking tribes of the Syrian steppe and Jazira. Their kingdoms, like Damascus, had been annexed by Assyria, yet Aramaic was fast becoming the empire's "
+},
+{
+"name": "Neo-Hittite states",
+"family": "neareast",
+"blurb": "Luwian and Aramaic successor kingdoms of the fallen Hittite Empire, such as Tabal and Carchemish. By 700 BCE Assyria had annexed most of them outright."
+},
+{
+"name": "Elam",
+"family": "iranic",
+"capital": "Susa",
+"blurb": "Ancient kingdom of southwest Iran ruled from Susa. In 700 BCE it bankrolled and armed Babylonian revolts against Assyria, drawing itself into a ruinous long war"
+},
+{
+"name": "Levantine kingdoms and city-states",
+"family": "neareast",
+"blurb": "Phoenician ports, Philistine cities, and the Transjordan kingdoms of Ammon, Moab, and Edom. Nearly all paid tribute to Assyria after Sennacherib's 701 BCE campa"
+},
+{
+"name": "Ethiopian highland farmers",
+"family": "stateless",
+"blurb": "Plough-farming communities of the Ethiopian and Eritrean highlands. In the north, South Arabian contact was shaping D'mt, the region's first known polity."
+},
+{
+"name": "Urartu",
+"family": "neareast",
+"capital": "Tushpa",
+"blurb": "Assyria's great northern rival, centered on Lake Van under Argishti II. Battered by Sargon II in 714 BCE and by Cimmerian raids, it endured through fortresses a"
+},
+{
+"name": "Kush",
+"family": "nile",
+"capital": "Napata",
+"blurb": "Nubian kingdom ruling from Napata whose kings, as Egypt's 25th Dynasty, held the whole Nile valley from the Mediterranean to beyond the Fourth Cataract."
+},
+{
+"name": "Assyria",
+"family": "neareast",
+"capital": "Nineveh",
+"blurb": "The Neo-Assyrian Empire under Sennacherib, the superpower of the age. Fresh from crushing the Levantine revolt in 701 BCE, it was locked in struggle with Babylo"
+},
+{
+"name": "Kingdom of Judah",
+"family": "neareast",
+"capital": "Jerusalem",
+"blurb": "By 700 BCE the Davidic realm is Hezekiah's Judah; the northern kingdom of Israel fell to Assyria in 722 BCE. Jerusalem survived Sennacherib's 701 BCE siege but "
+},
+{
+"name": "Babylonia",
+"family": "neareast",
+"capital": "Babylon",
+"blurb": "Ancient Mesopotamian heartland under Assyrian overlordship. Chaldean leaders like Merodach-baladan repeatedly raised revolt; around 700 BCE Sennacherib put his "
+},
+{
+"name": "Egypt",
+"family": "nile",
+"capital": "Memphis",
+"blurb": "Egypt under the Nubian pharaohs of the 25th Dynasty, who fostered a religious and artistic revival and confronted Assyria over the Levant at Eltekeh in 701 BCE."
+},
+{
+"name": "Saba",
+"family": "neareast",
+"capital": "Marib",
+"blurb": "South Arabian kingdom grown rich on frankincense and myrrh. Its mukarribs at Marib controlled the caravan routes north and built the great dam works of the oasi"
+},
+{
+"name": "Phrygians",
+"family": "neareast",
+"capital": "Gordium",
+"blurb": "Anatolian kingdom of King Midas, the Mita of Assyrian records, ruling from Gordium. A major power of central Anatolia, it stood on the eve of destruction by the"
+}
+]
+}

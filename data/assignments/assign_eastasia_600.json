@@ -1,0 +1,56 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Göktürks", "conf": "high"},
+    {"gid": 104, "owner": "Zhangzhung", "conf": "low"},
+    {"gid": 106, "owner": "Tuyuhun", "conf": "high"},
+    {"gid": 114, "owner": "Göktürks", "conf": "low"},
+    {"gid": 101, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 111, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 95, "owner": "Cuan (Nanzhong)", "conf": "low"},
+    {"gid": 93, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 108, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 98, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 100, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 96, "owner": "Sui Empire", "conf": "low"},
+    {"gid": 103, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 109, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 116, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 112, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 97, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 99, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 107, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 102, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 92, "owner": "Sui Empire", "conf": "low"},
+    {"gid": 105, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 110, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 94, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 115, "owner": "Sui Empire", "conf": "high"},
+    {"gid": 400, "owner": "Göktürks", "conf": "high"},
+    {"gid": 395, "owner": "Göktürks", "conf": "high"},
+    {"gid": 397, "owner": "Göktürks", "conf": "high"},
+    {"gid": 398, "owner": "Göktürks", "conf": "high"},
+    {"gid": 399, "owner": "Göktürks", "conf": "high"},
+    {"gid": 401, "owner": "Göktürks", "conf": "high"},
+    {"gid": 396, "owner": "Göktürks", "conf": "high"},
+    {"gid": 394, "owner": "Göktürks", "conf": "high"}
+  ],
+  "new_polities": [
+    {
+      "name": "Tuyuhun",
+      "family": "steppe",
+      "capital": "Fuqi",
+      "blurb": "Xianbei-descended nomad kingdom around Koko Nor (Qinghai Lake), taxing the trade routes between China and Central Asia since about 300 CE. Sui armies crushed it in 608 to 609 CE, but it revived until the Tibetan conquest."
+    },
+    {
+      "name": "Zhangzhung",
+      "family": "tibetan",
+      "capital": "Khyunglung",
+      "blurb": "Kingdom of western and northern Tibet centered on Khyunglung in the upper Sutlej valley, cradle of the Bon religion. It held the high plateau until Songtsen Gampo's Tibetan Empire absorbed it in the 640s CE."
+    },
+    {
+      "name": "Cuan (Nanzhong)",
+      "family": "sinic",
+      "blurb": "Autonomous lords of the Yunnan plateau, descended from Han settler clans, ruling the old Dian lands since the 330s CE. Sui campaigns in the 590s won only nominal submission; Nanzhao displaced them in the 700s CE."
+    }
+  ]
+}

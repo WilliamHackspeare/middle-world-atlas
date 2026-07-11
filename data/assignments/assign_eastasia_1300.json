@@ -1,0 +1,45 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Chagatai Khanate", "conf": "low"},
+    {"gid": 104, "owner": "Tibet", "conf": "high"},
+    {"gid": 106, "owner": "Tibet", "conf": "low"},
+    {"gid": 114, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 101, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 111, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 95, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 93, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 108, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 98, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 100, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 96, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 103, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 109, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 116, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 112, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 97, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 99, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 107, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 102, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 92, "owner": "Hainan", "conf": "high"},
+    {"gid": 105, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 110, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 94, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 115, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 400, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 395, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 397, "owner": "Great Khanate (Yuan)", "conf": "low"},
+    {"gid": 398, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 399, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 401, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 396, "owner": "Great Khanate (Yuan)", "conf": "high"},
+    {"gid": 394, "owner": "Ögedeid Khanate (Kaidu)", "conf": "low"}
+  ],
+  "new_polities": [
+    {
+      "name": "Ögedeid Khanate (Kaidu)",
+      "family": "steppe",
+      "blurb": "Steppe realm of Kaidu, grandson of Ögedei, based in the Emil valley and Tarbagatai, dominant over the Chagatai khans and at war with the Yuan across the Altai until his death in 1301 CE.",
+      "capital": "Emil valley (ordo)"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+"era_title": "Four Empires and the Silk Road",
+"era_narrative": "In 100 CE four great empires span Eurasia. In the west Trajan's Rome nears its peak, edged by the Nabataeans, the Bosporan client kingdom, and buffer-state Armenia. Arsacid Parthia holds Iran and Mesopotamia. Along the Red Sea and Nile, Himyar, Hadramawt, Meroe, Aksum, and the Blemmyes trade incense and gold. In the center the rising Kushan Empire, with Suren and Saka neighbors, bridges Central Asia to India, where the Satavahanas, Kalinga, southern Hindu kingdoms, and Sinhala Sri Lanka flourish. Steppe nomads roam the north: Alans, Scythians, Yueban, and the Southern Xiongnu. In the east the Eastern Han rules from Luoyang, its Silk Road reopened toward Rome.",
+"polities": [
+{
+"name": "Han Empire (Eastern Han)",
+"family": "sinic",
+"capital": "Luoyang",
+"blurb": "The Eastern Han dynasty at its height, ruling China from Luoyang and reopening the Silk Road under generals like Ban Chao. A pole of Eurasia opposite Rome."
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Farming communities of the West African savanna cultivating pearl millet and sorghum in 100 CE, organized in villages rather than states."
+},
+{
+"name": "Parthian Empire",
+"family": "iranic",
+"capital": "Ctesiphon",
+"blurb": "The Arsacid empire of Iran and Mesopotamia, ruling from Ctesiphon and controlling Silk Road trade between Rome and the East. Rome's great rival in the west."
+},
+{
+"name": "Roman Empire",
+"family": "hellenistic",
+"capital": "Rome",
+"blurb": "Ruling the Mediterranean from Rome under Trajan and approaching its greatest extent. The western pole of Eurasian trade, linked to Han China through Parthia."
+},
+{
+"name": "Saka Kingdom (Indo-Scythians)",
+"family": "steppe",
+"blurb": "Indo-Scythian rulers of western India, steppe nomads turned settled kings. Their Kshatrapa satraps pressed the Satavahanas, contesting the routes to the western"
+},
+{
+"name": "Hindu kingdoms of the south",
+"family": "indic",
+"blurb": "Tamil and other Hindu-ruled kingdoms of peninsular India, including the Chera, Chola, and Pandya, thriving on Roman maritime trade in spices and pearls."
+},
+{
+"name": "Surenid (Indo-Parthian) realm",
+"family": "iranic",
+"blurb": "Indo-Parthian realm of the House of Suren in Sistan and the lower Indus, founded by Gondophares. By 100 CE its eastern lands had passed to the rising Kushans."
+},
+{
+"name": "Khoisan peoples",
+"family": "stateless",
+"blurb": "Click-speaking hunter-gatherer and herding communities of the African interior, living in mobile bands without states in 100 CE."
+},
+{
+"name": "Kushan Empire",
+"family": "iranic",
+"blurb": "Rising empire of the Yuezhi spanning Bactria and the Hindu Kush into northern India, a Silk Road power at Eurasia's center linking Parthia, Han China, and the I"
+},
+{
+"name": "Satavahana Empire",
+"family": "indic",
+"capital": "Pratishthana (Paithan)",
+"blurb": "The dominant power of the Deccan, ruling central India from Pratishthana. In 100 CE pressed by Saka satraps before Gautamiputra Satakarni's revival."
+},
+{
+"name": "Himyarite Kingdom",
+"family": "neareast",
+"capital": "Zafar",
+"blurb": "South Arabian kingdom of the Yemeni highlands ruling from Zafar, enriched by the incense and Red Sea trade, rivaling neighboring Saba."
+},
+{
+"name": "Kingdom of Kush (Meroe)",
+"family": "nile",
+"capital": "Meroe",
+"blurb": "The Kushite kingdom centered on Meroe on the Nile, a wealthy iron-working and trading state south of Roman Egypt, ruled by its own kings and queens."
+},
+{
+"name": "Alans",
+"family": "steppe",
+"blurb": "Iranian-speaking Sarmatian nomads of the steppe north of the Caucasus, feared cavalry raiders pressing against the northern frontiers of Rome and Parthia."
+},
+{
+"name": "Kalinga",
+"family": "indic",
+"capital": "Kalinganagara",
+"blurb": "Kingdom of coastal eastern India in modern Odisha, a maritime and trading power linking the Bay of Bengal to Southeast Asian ports, heir to the legacy of Kharav"
+},
+{
+"name": "Kingdom of Armenia",
+"family": "iranic",
+"capital": "Artaxata",
+"blurb": "Arsacid-ruled kingdom of the Armenian highlands, a contested buffer between Rome and Parthia. Its throne was a recurring flashpoint between the two empires."
+},
+{
+"name": "Southern Xiongnu",
+"family": "steppe",
+"blurb": "Xiongnu nomads who submitted to Han in 48 CE and settled along the northern frontier as imperial allies and border guardians against the Northern Xiongnu."
+},
+{
+"name": "Nabataean Kingdom",
+"family": "neareast",
+"capital": "Petra",
+"blurb": "Arab caravan kingdom ruling from Petra, master of the incense routes of Arabia and the Levant. Still independent in 100 CE, six years before Rome annexed it."
+},
+{
+"name": "Hadramawt",
+"family": "neareast",
+"capital": "Shabwa",
+"blurb": "South Arabian kingdom of the Hadramawt valley ruling from Shabwa, controller of the frankincense groves of Dhofar and a hub of the incense trade."
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomadic Beja peoples of the Eastern Desert between the Nile and Red Sea, raiders and traders along the frontier of Roman Egypt and Kushite Meroe."
+},
+{
+"name": "Kingdom of Aksum",
+"family": "african",
+"capital": "Aksum",
+"blurb": "Rising Ethiopian trading kingdom ruling from Aksum, commanding Red Sea commerce through the port of Adulis and links to Rome, Arabia, and India."
+},
+{
+"name": "Simhala (Anuradhapura, Sri Lanka)",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "The Sinhalese Buddhist kingdom of Sri Lanka centered on Anuradhapura, a hub of Indian Ocean trade and Theravada Buddhism between India and Southeast Asia."
+},
+{
+"name": "Scythians",
+"family": "steppe",
+"blurb": "Remnant Scythian nomads of the Pontic and Central Asian steppe, largely displaced by the Sarmatians by 100 CE but still present on the northern frontiers."
+},
+{
+"name": "Yueban",
+"family": "steppe",
+"blurb": "Xiongnu-descended nomads of the Ili valley and Zhetysu in Central Asia, remnants of the Northern Xiongnu driven west after Han victories on the steppe."
+},
+{
+"name": "Hainan",
+"family": "stateless",
+"blurb": "Island off south China inhabited by indigenous Li (Hlai) peoples in 100 CE, left to local control after Han abandoned its commanderies there in 46 BCE."
+},
+{
+"name": "Arakan",
+"family": "seasia",
+"blurb": "Coastal region of western Burma facing the Bay of Bengal, in 100 CE home to early Indian-influenced settlements that grew into walled cities such as Dhanyawadi,"
+},
+{
+"name": "Bosporan Kingdom",
+"family": "hellenistic",
+"capital": "Panticapaeum",
+"blurb": "Hellenistic Greek kingdom of the Crimea and Kerch Strait ruling from Panticapaeum, a Roman client state and supplier of grain to the empire."
+}
+]
+}

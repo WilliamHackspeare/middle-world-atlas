@@ -1,0 +1,291 @@
+{
+"era_title": "Sultanates Ascendant, Steppe Receding",
+"era_narrative": "In 1492 Bayezid II's Ottomans rule Anatolia and the Balkans, and the Mamluks of Cairo hold Egypt, Syria, and the holy cities. Aq Qoyunlu princes quarrel over Persia while Timurid Herat enjoys a last cultural summit. Christian Ethiopia faces Muslim Adal in the Horn, Swahili ports and a dying Nubia line the coast and Nile. On the steppe the Chagatai Moghuls and the fading Great Horde yield to rising Uzbek and Kazakh powers. In India the Lodi Sultanate is reduced, Vijayanagara holds the Hindu south, and the Bahmani Deccan is breaking apart. Ming China towers over the east, Dai Viet, Ayutthaya, and Lan Xang rule the mainland with the Burmese and Khmer, and Malacca carries Islam to the islands.",
+"polities": [
+{
+"name": "Chagatai Khanate (Moghulistan)",
+"family": "steppe",
+"blurb": "Eastern Mongol khanate of the Chagatayid line ruling Moghulistan and the Tarim oasis towns, after its western lands had passed to the Timurids."
+},
+{
+"name": "Ming Empire",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "China's Ming dynasty under the Hongzhi Emperor, the era's largest settled state, governing a vast agrarian and commercial economy from Beijing."
+},
+{
+"name": "Timurid Emirates",
+"family": "steppe",
+"capital": "Herat",
+"blurb": "Fragmented remnants of Timur's empire in Khurasan and Transoxiana. Sultan Husayn Bayqara's Herat was a cultural summit, but Uzbek pressure was mounting."
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"blurb": "Buddhist Tibetan plateau, the Phagmodrupa hegemony fading as the Rinpungpa princes rose. Power stayed decentralized among monastic and noble houses."
+},
+{
+"name": "Arabian tribes",
+"family": "stateless",
+"blurb": "Bedouin tribal society of the central Arabian interior, organized by kinship and pasture rather than any state, nominally Muslim and beyond the reach of the sur"
+},
+{
+"name": "Aq Qoyunlu (White Sheep Turkomans)",
+"family": "islamic",
+"capital": "Tabriz",
+"blurb": "Turkoman confederation ruling Iran, Iraq, and eastern Anatolia from Tabriz. After Sultan Yaqub's death in 1490 it fell into succession wars, clearing the way fo"
+},
+{
+"name": "West African cereal farmers",
+"family": "african",
+"blurb": "Sedentary Sudanic farming peoples at the far western edge of the frame, cultivating millet and sorghum in village societies outside the era's empires."
+},
+{
+"name": "Bantu peoples",
+"family": "african",
+"blurb": "Bantu-speaking farming and herding communities across the southern edge of the frame, organized in clans and chiefdoms rather than centralized states."
+},
+{
+"name": "Malay Muslim sultanates",
+"family": "islamic",
+"blurb": "Network of Malay and Sumatran Muslim port-sultanates trading across the Strait of Malacca, through which Islam spread steadily in this maritime commercial world"
+},
+{
+"name": "Ayutthaya",
+"family": "seasia",
+"capital": "Ayutthaya",
+"blurb": "Siamese kingdom dominating the Chao Phraya basin, a wealthy Theravada Buddhist power controlling trade and pressing on Lan Na to the north and the fading Khmer "
+},
+{
+"name": "Delhi Sultanate (Lodi)",
+"family": "islamic",
+"capital": "Delhi",
+"blurb": "Afghan Lodi dynasty ruling the upper Ganges under Sikandar Lodi, much reduced from its earlier reach and contending with independent regional sultanates and Raj"
+},
+{
+"name": "Burmese kingdoms (Ava)",
+"family": "seasia",
+"capital": "Ava",
+"blurb": "Upper Burma's Burman kingdom centered on Ava under Minkhaung II, a Theravada Buddhist realm pressed by restive Shan states, with the Mon kingdom of Pegu ruling "
+},
+{
+"name": "Mamluk Sultanate",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "Mamluk military state ruling Egypt and Syria from Cairo under Sultan Qaitbay, guardian of Mecca and Medina and the dominant power of the Arab east."
+},
+{
+"name": "White Horde",
+"family": "steppe",
+"blurb": "Turco-Mongol nomad power of the Kazakh steppe, part of the Jochid inheritance now splintering into the emerging Kazakh and Uzbek khanates."
+},
+{
+"name": "Rajput states (Rajasthan)",
+"family": "indic",
+"capital": "Chittorgarh",
+"blurb": "Hindu Rajput kingdoms of northwestern India, notably Mewar under the Sisodias, fiercely independent and resisting the Muslim sultanates around them."
+},
+{
+"name": "Ethiopian Empire",
+"family": "african",
+"blurb": "Christian Solomonic empire of the highlands under Emperor Eskender, a stronghold of Orthodox Christianity increasingly pressed by the Muslim sultanate of Adal."
+},
+{
+"name": "Bengal Sultanate",
+"family": "islamic",
+"capital": "Gaur",
+"blurb": "Rich deltaic Muslim sultanate ruling from Gaur in the turbulent late Habshi period, on the eve of the Husain Shahi dynasty. A major rice and textile economy."
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "Expanding Turco-Islamic empire under Bayezid II, ruling Anatolia and the Balkans from Constantinople, with the Crimean Khanate as a Black Sea vassal."
+},
+{
+"name": "Vijayanagara Empire",
+"family": "indic",
+"capital": "Vijayanagara (Hampi)",
+"blurb": "Great Hindu empire of southern India under the Saluva dynasty and its regents, holding the Deccan south of the Krishna against the Muslim sultanates."
+},
+{
+"name": "Sindh (Samma)",
+"family": "islamic",
+"capital": "Thatta",
+"blurb": "Lower Indus sultanate under the Samma dynasty ruling from Thatta, a Muslim commercial region along the Arabian Sea trade routes."
+},
+{
+"name": "Hadramaut",
+"family": "islamic",
+"blurb": "Fragmented Muslim region of tribal chiefs and sayyid families in southern Arabia's Wadi Hadramaut, its towns of Tarim and Shibam centers of Islamic learning."
+},
+{
+"name": "Ahmadnagar Sultanate",
+"family": "islamic",
+"capital": "Junnar",
+"blurb": "Deccan sultanate founded in 1490 by Malik Ahmad Nizam Shah as Bahmani authority collapsed, ruling from Junnar before the city of Ahmadnagar was built."
+},
+{
+"name": "Golden Horde (Great Horde)",
+"family": "steppe",
+"capital": "Sarai",
+"blurb": "Shrunken remnant of the Golden Horde on the lower Volga, its power broken as Crimea, Kazan, and Astrakhan spun off into separate khanates."
+},
+{
+"name": "Swahili coast city-states",
+"family": "islamic",
+"blurb": "Muslim Swahili trading city-states of the East African coast, such as Kilwa, Mombasa, and Malindi, feeding gold and ivory into the Indian Ocean networks."
+},
+{
+"name": "Berar Sultanate",
+"family": "islamic",
+"capital": "Achalpur",
+"blurb": "Deccan sultanate founded in 1490 by Fathullah Imad-ul-Mulk, the northernmost Bahmani successor state, ruling from Achalpur."
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Đông Kinh (Hanoi)",
+"blurb": "Vietnamese kingdom at its zenith under the Later Le emperor Le Thanh Tong, a Confucian state that had crushed Champa in 1471 and codified a famous legal code."
+},
+{
+"name": "Gondwana (Gond kingdoms)",
+"family": "indic",
+"capital": "Garha",
+"blurb": "Tribal Gond kingdoms of the central Indian forests and highlands, such as Garha-Mandla, ruling hilly domains between the northern sultanates and the Deccan."
+},
+{
+"name": "Yemen (Tahirid)",
+"family": "islamic",
+"blurb": "Tahirid dynasty ruling highland and coastal Yemen, patrons of mosques and schools, controlling the great spice port of Aden at the mouth of the Red Sea."
+},
+{
+"name": "Gujarat Sultanate",
+"family": "islamic",
+"capital": "Champaner",
+"blurb": "Wealthy Muslim sultanate under Mahmud Begada, its Arabian Sea ports commanding western India's spice and textile trade, its seat moved from Ahmedabad to Champan"
+},
+{
+"name": "Malacca Sultanate",
+"family": "islamic",
+"capital": "Malacca",
+"blurb": "Dominant Malay entrepot on the strait under Sultan Mahmud Shah, hub of the Indian Ocean spice trade and the great engine spreading Islam across maritime Southea"
+},
+{
+"name": "Cambodia (post-Angkor Khmer)",
+"family": "seasia",
+"blurb": "Khmer kingdom in decline after abandoning Angkor under Siamese pressure, its court shifted south to the Mekong region around Phnom Penh, a shadow of the Angkori"
+},
+{
+"name": "Punjab",
+"family": "islamic",
+"blurb": "Fertile Muslim-ruled land of the five rivers, contested between the Lodi Delhi Sultanate and local powers such as the Langah sultanate of Multan."
+},
+{
+"name": "Funj",
+"family": "african",
+"blurb": "Funj people of the upper Blue Nile in the Gezira, a rising power that would soon found the Sennar sultanate and displace Christian Nubia."
+},
+{
+"name": "Crimean Khanate",
+"family": "steppe",
+"capital": "Qırq Yer",
+"blurb": "Tatar khanate of the Golden Horde line ruling Crimea and the northern Black Sea steppe under Mengli Giray, a vassal of the Ottoman sultan since 1475."
+},
+{
+"name": "Muscat (Oman)",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "Omani port on the Gulf of Oman, an Ibadi Muslim trading center in the orbit of Hormuz, fifteen years before the Portuguese seized it in 1507."
+},
+{
+"name": "Nepal (Malla kingdoms)",
+"family": "tibetan",
+"capital": "Kathmandu",
+"blurb": "Newar Malla kingdoms of the Kathmandu Valley, split into Kathmandu, Patan, and Bhaktapur after Yaksha Malla, wealthy Hindu-Buddhist Himalayan trade states."
+},
+{
+"name": "Orissa (Gajapati)",
+"family": "indic",
+"capital": "Cuttack",
+"blurb": "Hindu Gajapati kingdom of Odisha on the Bay of Bengal under Purushottama Deva, a strong regional power warring with Vijayanagara and the Bahmani sultanates."
+},
+{
+"name": "Bijapur Sultanate",
+"family": "islamic",
+"capital": "Bijapur",
+"blurb": "Deccan sultanate founded in 1490 by Yusuf Adil Shah as Bahmani power collapsed, ruling from Bijapur, its Adil Shahi dynasty later a great patron of Shia Islam."
+},
+{
+"name": "Lan Xang (Laos)",
+"family": "seasia",
+"capital": "Luang Prabang",
+"blurb": "Lao kingdom of Lan Xang along the middle Mekong, a Theravada Buddhist realm ruling from Luang Prabang between Ayutthaya, Dai Viet, and the Shan."
+},
+{
+"name": "Golconda",
+"family": "islamic",
+"capital": "Golconda",
+"blurb": "Deccan fortress region around Golconda, in 1492 still a province of the rump Bahmani state under its governor, later the seat of the Qutb Shahi sultanate."
+},
+{
+"name": "Georgia",
+"family": "hellenistic",
+"capital": "Tbilisi",
+"blurb": "Orthodox Christian Caucasian realm, its once-united kingdom fractured after 1490 into Kartli, Kakheti, and Imereti, wedged between Turkoman and Ottoman powers."
+},
+{
+"name": "Pegu (Hanthawaddy)",
+"family": "seasia",
+"capital": "Pegu",
+"blurb": "Mon kingdom of Hanthawaddy in Lower Burma, a prosperous Theravada Buddhist and maritime trading state ruling the coast from Pegu."
+},
+{
+"name": "Sinhalese kingdoms (Kotte)",
+"family": "indic",
+"capital": "Kotte",
+"blurb": "Sri Lanka's Sinhalese Buddhist kingdoms, dominated by Kotte in the lowlands, controlling the island's cinnamon trade little more than a decade before the Portug"
+},
+{
+"name": "Adal Sultanate",
+"family": "islamic",
+"capital": "Dakkar",
+"blurb": "Muslim Somali and Afar sultanate of the Horn under the Walashma dynasty, trading through Zeila and raiding across a hostile frontier with Christian Ethiopia."
+},
+{
+"name": "Alodia (Alwa)",
+"family": "nile",
+"capital": "Soba",
+"blurb": "Last Christian Nubian kingdom on the Blue Nile, ruling from Soba in steep decline, soon overwhelmed by the rising Funj around 1504."
+},
+{
+"name": "Arakan (Mrauk U)",
+"family": "seasia",
+"capital": "Mrauk U",
+"blurb": "Coastal Buddhist kingdom of Mrauk U on the Bay of Bengal, blending Burmese and Bengali Muslim influences, a rising maritime and trading power."
+},
+{
+"name": "Champa",
+"family": "seasia",
+"capital": "Panduranga",
+"blurb": "Remnant of the Cham kingdom in southern Vietnam, reduced to Panduranga after Dai Viet sacked its capital Vijaya in 1471. A once-great maritime state."
+},
+{
+"name": "Bidar (Bahmani)",
+"family": "islamic",
+"capital": "Bidar",
+"blurb": "Seat of the rump Bahmani Sultanate at Bidar, its sultan now a figurehead as the minister Qasim Barid held real power, soon founding the Barid Shahi line."
+},
+{
+"name": "Aceh",
+"family": "islamic",
+"blurb": "Muslim harbor country of northern Sumatra around Lamuri, near the older sultanate of Pasai, coalescing into the Aceh sultanate that would dominate the region a "
+},
+{
+"name": "Cyprus",
+"family": "hellenistic",
+"capital": "Nicosia",
+"blurb": "Eastern Mediterranean island of Greek Orthodox and Latin Christians, its Lusignan kingdom absorbed by Venice in 1489, now a Venetian outpost facing the Ottomans"
+}
+]
+}

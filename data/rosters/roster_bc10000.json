@@ -1,0 +1,46 @@
+{
+"era_title": "The Last Foragers, First Farmers",
+"era_narrative": "At the close of the last Ice Age, the whole frame belongs to mobile foragers, not states. Along the western edge, Khoisan-related hunter-gatherers range eastern Africa. In the Levantine corridor of the Fertile Crescent, Natufian communities run the world's first experiments with cultivating wild cereals, the seed of the Neolithic. Steppe, highland, and alluvial Mesolithic bands stretch from Anatolia and Iran across Central Asia to the river lowlands of South Asia. Farther east, ancestral maritime populations spread through island Southeast Asia. There are no cities, no writing, and no kings, only broad cultural and linguistic zones of people living off the land.",
+"polities": [
+{
+"name": "Austronesian Ancestral Populations",
+"family": "stateless",
+"blurb": "Island Southeast Asian foragers ancestral to later Austronesian speakers. In 10,000 BCE they lived by fishing, gathering, and hunting; the Austronesian farming "
+},
+{
+"name": "Coastal and Woodland Mesolithic Hunter-Foragers",
+"family": "stateless",
+"blurb": "Post-glacial foragers exploiting shorelines and forests as sea levels rose. They fished, gathered shellfish, and hunted woodland game in small mobile groups, wi"
+},
+{
+"name": "Steppe Mesolithic Hunter-Foragers",
+"family": "stateless",
+"blurb": "Mobile hunting bands of the Eurasian grasslands at the end of the Ice Age. They followed game across open steppe using microlithic tools, with no herding, farmi"
+},
+{
+"name": "Khoisan",
+"family": "stateless",
+"blurb": "Click-language hunter-gatherer populations of eastern Africa. In 10,000 BCE they lived by foraging and hunting in small bands, among the oldest continuous human"
+},
+{
+"name": "Alluvial Lowland Mesolithic Hunter-Foragers",
+"family": "stateless",
+"blurb": "Foragers of South Asia's great river lowlands. They hunted, fished, and gathered along the floodplains in small mobile groups, long before the region's first fa"
+},
+{
+"name": "Levantine Corridor (Neolithic Farmers)",
+"family": "stateless",
+"blurb": "The Fertile Crescent's Levantine corridor, heartland of the Natufian culture. Here people first experimented with cultivating wild cereals around 10,000 BCE, th"
+},
+{
+"name": "Highland Mesolithic Hunter-Foragers",
+"family": "stateless",
+"blurb": "Foragers of the uplands of the Near East and Iran. They hunted mountain game and gathered wild plants seasonally, in small mobile bands without farming or villa"
+},
+{
+"name": "Neolithic Farmers",
+"family": "stateless",
+"blurb": "Early cultivating communities at the frontier of a new way of life. In 10,000 BCE such groups were rare pioneers experimenting with wild cereals and other plant"
+}
+]
+}

@@ -1,0 +1,285 @@
+{
+"era_title": "Company Dawn at Qianlong's Zenith",
+"era_narrative": "In 1783 Catherine the Great annexed the Crimean Khanate and took eastern Georgia under Russian protection. Zand Persia dissolved into succession wars, Timur Shah's Durrani Empire held Afghanistan, and the first Saudi state expanded from Nejd while Gondarine Ethiopia drifted through the Era of the Princes. In India the Treaty of Salbai closed the First Anglo-Maratha War with Maratha primacy intact, even as the East India Company ruled Bengal and fought Tipu Sultan's Mysore. Qianlong's Qing sat at its territorial peak. In Southeast Asia Rama I had just founded Bangkok, the Tây Sơn brothers overran southern Vietnam, and the Dutch VOC slid toward bankruptcy in the Indies.",
+"polities": [
+{
+"name": "Qing Empire",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "The Qianlong Emperor's Qing at its territorial peak, ruling China, Manchuria, Mongolia, Tibet, and newly conquered Xinjiang. The world's most populous and riche"
+},
+{
+"name": "Central Asian Khanates",
+"family": "steppe",
+"blurb": "Bukhara under its Manghit strongmen, Khiva, and rising Kokand, Uzbek-ruled heirs of the steppe khanates astride the old Silk Road, with Kazakh hordes to the nor"
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "Abdul Hamid I's empire still spanned the Balkans, Anatolia, and the Arab lands, but 1783 brought a landmark humiliation: Catherine the Great's annexation of the"
+},
+{
+"name": "Zand Persia",
+"family": "iranic",
+"capital": "Isfahan",
+"blurb": "After Karim Khan Zand's death in 1779 Persia fell into succession wars among Zand princes. In 1783 Ali Murad Khan ruled from Isfahan while the Qajar chief Agha "
+},
+{
+"name": "Durrani Empire",
+"family": "islamic",
+"capital": "Kabul",
+"blurb": "Timur Shah Durrani ruled the Afghan empire founded by his father Ahmad Shah, having moved the capital from Kandahar to Kabul, though his grip on Punjab, Sindh, "
+},
+{
+"name": "Maratha Confederacy",
+"family": "indic",
+"capital": "Pune",
+"blurb": "The dominant Indian power. The Treaty of Salbai (1782) closed the First Anglo-Maratha War and restored the status quo, with the Peshwa's government at Pune and "
+},
+{
+"name": "Dutch East Indies",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "The VOC's Java-centered empire, battered by the Fourth Anglo-Dutch War (1780-1784) and sliding toward the bankruptcy that would bring Dutch state takeover in 17"
+},
+{
+"name": "Rattanakosin Kingdom",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "Siam reborn: General Chakri took the throne as Rama I in 1782 and founded Bangkok as his capital, beginning the dynasty that still reigns in Thailand."
+},
+{
+"name": "Maratha States",
+"family": "indic",
+"blurb": "Domains of the great Maratha houses, Shinde (Scindia), Holkar, Gaekwad, and Bhonsle, loosely bound to the Peshwa at Pune and collecting tribute across central a"
+},
+{
+"name": "Emirate of Diriyah (First Saudi State)",
+"family": "islamic",
+"capital": "Diriyah",
+"blurb": "The Saud family's alliance with the reformer Muhammad ibn Abd al-Wahhab powered a fast-expanding state in central Arabia under Abdulaziz bin Muhammad."
+},
+{
+"name": "Konbaung Burma",
+"family": "seasia",
+"capital": "Amarapura",
+"blurb": "Bodawpaya seized the Konbaung throne in 1782 and founded a new capital at Amarapura in 1783. Within two years he would conquer Arakan and invade Siam."
+},
+{
+"name": "Oromo Polities",
+"family": "african",
+"blurb": "Oromo pastoralist and agricultural polities dominated the southern Ethiopian highlands, while Oromo lords increasingly acted as kingmakers in the enfeebled Gond"
+},
+{
+"name": "Sikh Misls (Punjab)",
+"family": "indic",
+"capital": "Lahore",
+"blurb": "The Sikh misls, warrior confederacies, ruled Punjab from Lahore after ousting the Afghan governors. In March 1783 Baghel Singh's Sikh forces even occupied Delhi"
+},
+{
+"name": "Russian Empire",
+"family": "colonial",
+"capital": "St Petersburg",
+"blurb": "Catherine the Great's empire annexed Crimea in 1783 and signed the Treaty of Georgievsk, taking eastern Georgia under protection as it pressed toward the Black "
+},
+{
+"name": "Bengal (East India Company)",
+"family": "colonial",
+"capital": "Calcutta",
+"blurb": "The richest province of the former Mughal world, ruled by the East India Company since the diwani grant of 1765, now under Governor-General Warren Hastings. Its"
+},
+{
+"name": "Đại Việt",
+"family": "seasia",
+"capital": "Thăng Long (Hanoi)",
+"blurb": "Northern Vietnam under the nominal Lê emperors and de facto Trịnh lords, while the Tây Sơn rebellion tore apart the south. The old order had less than a decade "
+},
+{
+"name": "Ethiopia (Gondarine Empire)",
+"family": "african",
+"capital": "Gondar",
+"blurb": "The Gondarine empire in the Zemene Mesafint, the Era of the Princes: emperors such as Tekle Giyorgis I reigned as figureheads while regional warlords held real "
+},
+{
+"name": "Malay Sultanates",
+"family": "islamic",
+"blurb": "Peninsular sultanates including Kedah, Perak, Selangor, Johor, and Terengganu, trading tin and pepper under Siamese pressure from the north and European compani"
+},
+{
+"name": "Multan",
+"family": "islamic",
+"capital": "Multan",
+"blurb": "The Nawabate of Multan under the Sadozai family. Durrani forces retook the city from the Sikh Bhangi misl in 1780, restoring Afghan suzerainty over the lower Pu"
+},
+{
+"name": "Sindh",
+"family": "islamic",
+"capital": "Hyderabad (Sindh)",
+"blurb": "In 1783 the Talpur Mirs defeated the Kalhora dynasty at Halani and took power in Sindh, ruling as nominal tributaries of the Durrani shah."
+},
+{
+"name": "Kingdom of Nepal (Gorkha)",
+"family": "tibetan",
+"capital": "Kathmandu",
+"blurb": "The Gorkha kingdom unified by Prithvi Narayan Shah kept expanding into the western hill principalities under the regents of the boy king Rana Bahadur Shah."
+},
+{
+"name": "Zanzibar",
+"family": "islamic",
+"capital": "Zanzibar Town",
+"blurb": "Island entrepôt of the Swahili coast under Omani Busaidi overlordship, growing on the ivory and slave trades that linked East Africa to Arabia and India."
+},
+{
+"name": "Funj Sultanate of Sennar",
+"family": "islamic",
+"capital": "Sennar",
+"blurb": "The old Islamic sultanate of the middle Nile, by 1783 a shadow of itself, with Hamaj regents keeping the Funj sultans as figureheads."
+},
+{
+"name": "Hyderabad (Nizam's Dominions)",
+"family": "islamic",
+"capital": "Hyderabad",
+"blurb": "The Nizam's state in the eastern Deccan, labeled by its old name Golconda. Nizam Ali Khan (Asaf Jah II) maneuvered carefully between the Marathas, Mysore, and t"
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"capital": "Oudong",
+"blurb": "A weakened kingdom squeezed between Siam and Vietnam. In 1783 the boy king Ang Eng was carried to Bangkok for safety, leaving Cambodia under Siamese-sponsored r"
+},
+{
+"name": "Sultanate of Aussa",
+"family": "islamic",
+"capital": "Asaita",
+"blurb": "Afar sultanate of the Mudaito dynasty on the lower Awash River, controlling desert caravan routes between the Ethiopian highlands and the Red Sea coast."
+},
+{
+"name": "Mysore",
+"family": "islamic",
+"capital": "Srirangapatna",
+"blurb": "Tipu Sultan, newly enthroned after Hyder Ali's death in December 1782, led South India's most formidable army against the East India Company in the Second Anglo"
+},
+{
+"name": "East India Company Territories",
+"family": "colonial",
+"blurb": "Scattered Company possessions beyond Bengal, including Bombay and coastal enclaves, serving as bases for the wars against Mysore and the Marathas."
+},
+{
+"name": "Carnatic (Arcot)",
+"family": "islamic",
+"capital": "Arcot",
+"blurb": "Nawab Muhammad Ali Khan Wallajah's Carnatic, deep in debt to the East India Company and effectively its client, its lands ravaged in the war with Mysore."
+},
+{
+"name": "Oman",
+"family": "islamic",
+"capital": "Rustaq",
+"blurb": "The Busaidi imamate, ruled from Rustaq by the aged Imam Ahmad bin Said, an Indian Ocean maritime power whose fleets linked Muscat to the Persian Gulf, India, an"
+},
+{
+"name": "Zaydi Imamate of Yemen",
+"family": "islamic",
+"capital": "Sana'a",
+"blurb": "The Qasimi Zaydi imams ruled highland Yemen from Sana'a, their Mocha coffee trade eroding as plantations in Java and the Caribbean undercut the monopoly."
+},
+{
+"name": "Awadh (Oudh)",
+"family": "islamic",
+"capital": "Lucknow",
+"blurb": "Nawab Asaf-ud-Daula's rich Gangetic state, a cultured court at Lucknow bound to the East India Company by treaty and subsidy payments after the defeats of 1764."
+},
+{
+"name": "Kingdom of Mrauk U (Arakan)",
+"family": "seasia",
+"capital": "Mrauk U",
+"blurb": "The once-wealthy Arakanese kingdom on the Bay of Bengal, riven by internal strife and only two years from conquest by Bodawpaya's Burma in 1785."
+},
+{
+"name": "Dutch Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "VOC-ruled coastal Ceylon under Dutch sovereignty, holding the cinnamon lands around Colombo and Jaffna while the Kandyan kingdom kept the island's interior."
+},
+{
+"name": "Ahom Kingdom (Assam)",
+"family": "indic",
+"capital": "Rangpur",
+"blurb": "The Ahom kingdom of the Brahmaputra valley, more than five centuries old but convulsed by the recurring Moamoria uprisings that shook its heartland through the "
+},
+{
+"name": "Cochinchina",
+"family": "seasia",
+"capital": "Saigon (Gia Định)",
+"blurb": "The Nguyễn lords' southern Vietnam. In 1783 Tây Sơn armies took Saigon and drove Nguyễn Ánh into exile, from which he would eventually return to found the Nguyễ"
+},
+{
+"name": "Ambur",
+"family": "islamic",
+"blurb": "Small fortress territory around Ambur in the Palar valley of the Carnatic, fought over during the Anglo-Mysore Wars between Mysore, the nawab of Arcot, and the "
+},
+{
+"name": "Kingdom of Kandy",
+"family": "indic",
+"capital": "Kandy",
+"blurb": "The Sinhalese Buddhist kingdom of Ceylon's interior under the Nayak king Rajadhi Rajasinha, guarding its independence against the Dutch-held coasts."
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "The Drukpa Buddhist state governed by the Druk Desi. In 1783 it hosted Samuel Turner's British mission en route to Tibet, an early Company probe into the Himala"
+},
+{
+"name": "Kingdom of Cochin",
+"family": "indic",
+"capital": "Cochin",
+"blurb": "Hindu kingdom of the Malabar coast, its port dominated by the Dutch VOC as protecting power while Mysore's expansion pressed it into paying tribute."
+},
+{
+"name": "Travancore",
+"family": "indic",
+"capital": "Padmanabhapuram",
+"blurb": "Rama Varma (Dharma Raja) ruled a strong Malabar kingdom tied to the Dutch by treaty since Mavelikkara (1753), fortified behind the Nedumkotta lines against Myso"
+},
+{
+"name": "Dutch Malabar",
+"family": "colonial",
+"capital": "Fort Cochin",
+"blurb": "The VOC's pepper-coast forts and factories around Cochin under Dutch rule, declining as Mysorean occupation of Malabar and British competition strangled the tra"
+},
+{
+"name": "Rift Valley States",
+"family": "african",
+"blurb": "Interlacustrine and Rift Valley kingdoms and chiefdoms at the map's southwestern edge, organized around cattle, iron, and lake trade, beyond the reach of the co"
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "The old Bornean sultanate, much reduced from its sixteenth-century reach but still commanding stretches of the north Borneo coast and its river trade."
+},
+{
+"name": "Gooty",
+"family": "indic",
+"blurb": "Hill-fortress domain of the Ghorpade Maratha chiefs in Rayalaseema. Hyder Ali took Gooty in 1776, and by 1783 it lay within Mysore's contested frontier."
+},
+{
+"name": "Madras (East India Company)",
+"family": "colonial",
+"capital": "Madras",
+"blurb": "Fort St George, the Company's southern presidency, in 1783 the base for the hard-pressed war against Tipu Sultan's Mysore."
+},
+{
+"name": "Portuguese Goa",
+"family": "colonial",
+"capital": "Goa",
+"blurb": "Capital of the Portuguese Estado da Índia, long past its sixteenth-century golden age but still Lisbon's chief foothold in Asia."
+},
+{
+"name": "Hong Kong",
+"family": "sinic",
+"blurb": "In 1783 just a cluster of fishing and farming villages in Qing Xin'an county. British acquisition lay six decades ahead, in 1841."
+}
+]
+}

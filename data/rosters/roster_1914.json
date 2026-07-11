@@ -1,0 +1,226 @@
+{
+"era_title": "Eve of the Great War",
+"era_narrative": "In 1914 the map is imperial. The Ottoman Empire under the Young Turks is months from entering the Great War, Britain holds Egypt and Sudan, and Ethiopia alone in the Horn keeps its crown. Qajar Persia is carved into Russian and British spheres, the Russian Empire rules the Caucasus and Central Asia, and the British Raj spans South Asia. The Qing abdicated in 1912, leaving a fragile Republic of China as Tibet and Mongolia break away. In Southeast Asia only Siam stands independent between French Indochina, British Malaya, and the Dutch East Indies.",
+"polities": [
+{
+"name": "Republic of China",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "The Qing abdicated in 1912. Yuan Shikai's young republic claims the Manchu inheritance, but Tibet and Outer Mongolia have broken away and provincial power is fr"
+},
+{
+"name": "British Raj",
+"family": "colonial",
+"capital": "Delhi",
+"blurb": "Crown jewel of the British Empire, ruling most of South Asia directly and through princely states. From late 1914 Indian troops fight for Britain on fronts from"
+},
+{
+"name": "Russian Empire",
+"family": "colonial",
+"capital": "Saint Petersburg",
+"blurb": "Romanov empire whose Caucasus and Turkestan holdings fill the frame's north. In 1914 it enters the Great War against Germany and the Ottomans, three years from "
+},
+{
+"name": "Xinjiang",
+"family": "sinic",
+"capital": "Ürümqi (Dihua)",
+"blurb": "China's vast western province, run almost independently by governor Yang Zengxin after the Qing collapse, balancing Russian influence against fragile republican"
+},
+{
+"name": "Emirate of Nejd",
+"family": "islamic",
+"capital": "Riyadh",
+"blurb": "Central Arabian state of Abdulaziz Ibn Saud, who retook Riyadh in 1902 and seized al-Hasa from the Ottomans in 1913, laying the foundations of Saudi Arabia."
+},
+{
+"name": "Persia (Qajar)",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "The Qajar monarchy under young Ahmad Shah, constitutionally weakened and partitioned into Russian and British spheres of influence by the 1907 convention. Oil n"
+},
+{
+"name": "Ottoman Empire",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "The empire under Young Turk rule, stripped of its Balkan and Libyan lands. In November 1914 it enters the Great War beside Germany, staking the caliphate's surv"
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "The 13th Dalai Lama expelled Chinese forces and asserted independence in 1913. The 1914 Simla Convention with Britain draws the McMahon Line, which China refuse"
+},
+{
+"name": "Ethiopian Empire (Abyssinia)",
+"family": "african",
+"capital": "Addis Ababa",
+"blurb": "Victor of Adwa in 1896 and the Horn's only independent power. After Menelik II's death in 1913 the throne passes uneasily to his young grandson Lij Iyasu."
+},
+{
+"name": "Dutch East Indies",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "The Netherlands' vast island colony, consolidated after the long Aceh War. Plantation exports and the new Sarekat Islam mass movement mark colonial Indonesia in"
+},
+{
+"name": "Anglo-Egyptian Sudan",
+"family": "colonial",
+"capital": "Khartoum",
+"blurb": "Condominium ruled in Egypt's name but run by British officials since the fall of the Mahdist state in 1898. Khartoum administers the Nile from the desert to the"
+},
+{
+"name": "Mongolia (Bogd Khanate)",
+"family": "steppe",
+"capital": "Urga",
+"blurb": "Outer Mongolia declared independence under the Bogd Khan when the Qing fell in 1911. Russia backs its autonomy while the new Chinese republic still claims suzer"
+},
+{
+"name": "French Indochina",
+"family": "colonial",
+"capital": "Hanoi",
+"blurb": "France's union of Tonkin, Annam, Cochinchina, Cambodia, and Laos, governed from Hanoi. Rubber, rice, and taxation feed the metropole as anticolonial currents st"
+},
+{
+"name": "Emirate of Afghanistan",
+"family": "iranic",
+"capital": "Kabul",
+"blurb": "Buffer state between the Russian and British empires under Habibullah Khan, who keeps foreign policy in British hands yet holds Afghanistan neutral when war bre"
+},
+{
+"name": "British protectorates in Arabia",
+"family": "colonial",
+"blurb": "British-protected sheikhdoms and the Aden hinterland along Arabia's southern and eastern rim, their foreign relations managed from British India to guard the se"
+},
+{
+"name": "British East Africa",
+"family": "colonial",
+"capital": "Nairobi",
+"blurb": "The East Africa Protectorate, later Kenya, with the Uganda Railway linking Mombasa to the interior and white settlement expanding in the highlands."
+},
+{
+"name": "German East Africa",
+"family": "colonial",
+"capital": "Dar es Salaam",
+"blurb": "Germany's largest colony, spanning mainland Tanzania, Rwanda, and Burundi. In late 1914 Lettow-Vorbeck repels the British landing at Tanga, opening a guerrilla "
+},
+{
+"name": "Siam (Rattanakosin Kingdom)",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "The Chakri kingdom under Vajiravudh (Rama VI), Southeast Asia's only uncolonized state, preserved as a buffer between British Burma and Malaya and French Indoch"
+},
+{
+"name": "British Somaliland",
+"family": "colonial",
+"capital": "Berbera",
+"blurb": "British protectorate on the Gulf of Aden coast, locked in a long war with the Dervish movement of Sayyid Mohammed Abdullah Hassan."
+},
+{
+"name": "Egypt (Khedivate)",
+"family": "colonial",
+"capital": "Cairo",
+"blurb": "Nominally an Ottoman khedivate under Abbas II, in practice occupied by Britain since 1882. In December 1914 London deposes the khedive and declares a formal pro"
+},
+{
+"name": "British Malaya",
+"family": "colonial",
+"capital": "Singapore",
+"blurb": "The Straits Settlements and Malay states under British rule or protection, the world's leading source of tin and a booming rubber frontier."
+},
+{
+"name": "Uganda Protectorate",
+"family": "colonial",
+"capital": "Entebbe",
+"blurb": "British protectorate built around the kingdom of Buganda, governed from Entebbe through local monarchies, with cotton as the rising cash crop."
+},
+{
+"name": "Nepal",
+"family": "tibetan",
+"capital": "Kathmandu",
+"blurb": "Hindu kingdom run by the hereditary Rana prime ministers, independent but aligned with Britain. Gurkha regiments march for the empire when war begins in 1914."
+},
+{
+"name": "Italian Somaliland",
+"family": "colonial",
+"capital": "Mogadishu",
+"blurb": "Italy's colony on the Indian Ocean coast of the Horn, administered from Mogadishu and still consolidating control over the interior sultanates."
+},
+{
+"name": "Italian Eritrea",
+"family": "colonial",
+"capital": "Asmara",
+"blurb": "Italy's first colony, held since 1890 along the Red Sea coast. Asmara serves as the base for Italian ambitions toward Ethiopia."
+},
+{
+"name": "Azerbaijan (Russian Caucasus)",
+"family": "colonial",
+"capital": "Baku",
+"blurb": "Muslim-majority governorates of the Russian Caucasus centered on Baku, whose oilfields are among the world's most productive. Independent statehood comes only i"
+},
+{
+"name": "Georgia (Russian Caucasus)",
+"family": "colonial",
+"capital": "Tiflis",
+"blurb": "Georgian lands annexed by Russia in the early 1800s, administered from Tiflis, seat of the Caucasus Viceroyalty. Statehood returns briefly in 1918."
+},
+{
+"name": "Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "British Crown colony and a leading tea exporter, ruled from Colombo with plantation labor drawn from southern India."
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "Himalayan kingdom under Ugyen Wangchuck, its first hereditary king since 1907. The 1910 Treaty of Punakha placed its foreign relations under British guidance."
+},
+{
+"name": "Armenia (Russian Caucasus)",
+"family": "colonial",
+"capital": "Erivan",
+"blurb": "Russian-ruled Eastern Armenia around Erivan. Across the Ottoman border, Armenian communities stand a year from the 1915 genocide."
+},
+{
+"name": "French Somaliland (Djibouti)",
+"family": "colonial",
+"capital": "Djibouti",
+"blurb": "French colony at the Bab-el-Mandeb strait. The new railway from Djibouti toward Addis Ababa makes it Ethiopia's main outlet to the sea."
+},
+{
+"name": "Kuwait",
+"family": "islamic",
+"capital": "Kuwait City",
+"blurb": "Sheikhdom under Mubarak Al-Sabah, tied to Britain by the 1899 agreement. When the Ottomans enter the war in late 1914, Britain recognizes Kuwait as independent "
+},
+{
+"name": "United Kingdom of Great Britain and Ireland",
+"family": "colonial",
+"capital": "London",
+"blurb": "The metropolitan power itself. Its directly held outposts in this frame, Cyprus among them, anchor the sea route to India. Cyprus is formally annexed in Novembe"
+},
+{
+"name": "Qatar",
+"family": "islamic",
+"capital": "Doha",
+"blurb": "Al Thani sheikhdom on the peninsula, shaking off a fading Ottoman garrison. A 1916 treaty will bring it into Britain's Gulf protectorate system."
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "Once-mighty sultanate reduced to a small enclave on Borneo, a British protectorate since 1888 with a resident installed in 1906."
+},
+{
+"name": "Northern Rhodesia",
+"family": "colonial",
+"blurb": "Northeastern corner of Northern Rhodesia entering the frame between Lakes Tanganyika and Nyasa, administered for Britain by the British South Africa Company."
+},
+{
+"name": "Hong Kong",
+"family": "colonial",
+"capital": "Victoria",
+"blurb": "British Crown colony and premier entrepot of the China coast, expanded by the 1898 lease of the New Territories."
+}
+]
+}

@@ -1,0 +1,155 @@
+{
+"era_title": "Diadochi, Mauryas, and Warring States",
+"era_narrative": "In 300 BCE Alexander's empire lies broken among his generals. Ptolemy I rules Egypt from Alexandria, Seleucus I holds a vast realm from Anatolia to Central Asia, and Antigonus, who tried to reunite it all, fell at Ipsus in 301 BCE. Persianate kingdoms, Armenia, Atropatene, and Cappadocia, survive in the highlands, while South Arabian incense states, Saba, Qataban, and Hadramaut, grow rich on the caravan trade. Up the Nile, Kushite power shifts south toward Meroe. In India, Chandragupta Maurya has built the subcontinent's first great empire from Pataliputra. Across the Himalayas, Zhangzhung holds western Tibet, and in China the Warring States, with Qin ascendant, drive toward unification.",
+"polities": [
+{
+"name": "Seleucid Kingdom",
+"family": "hellenistic",
+"capital": "Seleucia-on-the-Tigris",
+"blurb": "Largest of Alexander's successor states, ruled by Seleucus I Nicator from Anatolia to Central Asia. He ceded the eastern satrapies to Chandragupta around 303 BC"
+},
+{
+"name": "West African cereal farmers",
+"family": "stateless",
+"blurb": "Broad zone of Sahelian and savanna farming communities cultivating pearl millet and sorghum, organized in villages and lineages rather than centralized states."
+},
+{
+"name": "Mauryan Empire",
+"family": "indic",
+"capital": "Pataliputra",
+"blurb": "Founded by Chandragupta Maurya around 321 BCE, the subcontinent's first great empire. He won the northwest from Seleucus, with Kautilya's statecraft guiding rul"
+},
+{
+"name": "Zhou states",
+"family": "sinic",
+"capital": "Luoyang (nominal Zhou seat)",
+"blurb": "The Warring States of the Chinese heartland, nominally under the powerless Eastern Zhou king at Luoyang. Chu, Qi, Zhao, Wei, Han, and Yan fought for supremacy a"
+},
+{
+"name": "Khoisan",
+"family": "stateless",
+"blurb": "Southern African hunter-gatherer and herder peoples ancestral to today's Khoe and San, living in mobile bands without centralized states."
+},
+{
+"name": "Hindu kingdoms and republics",
+"family": "indic",
+"blurb": "Belt of Indian kingdoms and gana-sangha clan republics beyond direct Mauryan rule, mixing monarchies with oligarchic assemblies in the era's Brahmanical culture"
+},
+{
+"name": "Zhangzhung Kingdom",
+"family": "tibetan",
+"capital": "Khyunglung",
+"blurb": "Pre-Buddhist realm of the western Tibetan plateau, cradle of the Bon religion, controlling highland trade from its centers near Mount Kailash."
+},
+{
+"name": "Qin",
+"family": "sinic",
+"capital": "Xianyang",
+"blurb": "Rising western Warring State, strengthened by Shang Yang's Legalist reforms and a disciplined army. From Xianyang it would conquer its rivals and unify China by"
+},
+{
+"name": "Kingdom of Antigonus",
+"family": "hellenistic",
+"capital": "Celaenae",
+"blurb": "Realm of the Diadoch Antigonus I Monophthalmus, who tried to reunite Alexander's empire. His Anatolian and Levantine power was shattered at the Battle of Ipsus "
+},
+{
+"name": "Meroe",
+"family": "nile",
+"capital": "Meroe",
+"blurb": "The Kushite kingdom of Nubia, shifting its royal center south to Meroe on the Nile. Heirs to pharaonic tradition, its rulers prospered on iron and trade beyond "
+},
+{
+"name": "Qataban",
+"family": "neareast",
+"capital": "Timna",
+"blurb": "South Arabian incense kingdom in modern Yemen, enriched by the caravan trade in frankincense and myrrh, ruled from Timna alongside rival Saba and Hadramaut."
+},
+{
+"name": "Atropatene",
+"family": "iranic",
+"capital": "Ganzak",
+"blurb": "Northwestern Iranian kingdom founded by the satrap Atropates, who kept Media's northern reaches independent after Alexander. A Zoroastrian Persianate realm cent"
+},
+{
+"name": "Cappadocia",
+"family": "iranic",
+"capital": "Mazaca",
+"blurb": "Central Anatolian kingdom under the Ariarathid dynasty of Persian descent, retaining Iranian and Zoroastrian culture as Greek successor states pressed on its bo"
+},
+{
+"name": "Saharan Pastoral Nomads",
+"family": "stateless",
+"blurb": "Mobile herding peoples of the Sahara and its fringes, moving cattle, sheep, and goats across grasslands and oases in kin-based groups without states."
+},
+{
+"name": "Nabatean Kingdom",
+"family": "neareast",
+"capital": "Petra",
+"blurb": "Arab traders dominating the incense and spice routes of the northern Arabian desert, based around Petra, still more a caravan confederation than a settled monar"
+},
+{
+"name": "Ptolemaic Kingdom",
+"family": "hellenistic",
+"capital": "Alexandria",
+"blurb": "Egypt under Ptolemy I Soter, a Macedonian general of Alexander. His Greek dynasty ruled from Alexandria, whose Library and Museum would become the Mediterranean"
+},
+{
+"name": "Hindu kingdoms",
+"family": "indic",
+"blurb": "Further Indian kingdoms lying beyond Mauryan authority, ruled by regional dynasties within the shared Brahmanical and early Hindu-Buddhist culture of the subcon"
+},
+{
+"name": "Hadramaut",
+"family": "neareast",
+"capital": "Shabwa",
+"blurb": "South Arabian kingdom along the Hadhramaut valley, a key source and conduit of frankincense, ruled from Shabwa on the desert caravan routes."
+},
+{
+"name": "Armenia",
+"family": "iranic",
+"capital": "Armavir",
+"blurb": "Highland kingdom under the Orontid dynasty of Persian ancestry, holding the Armenian plateau under loose Seleucid overlordship, ruled from Armavir."
+},
+{
+"name": "Blemmyes",
+"family": "nile",
+"blurb": "Nomadic Beja-related pastoralists of the eastern desert between the Nile and the Red Sea, raiding and trading along the frontiers of Nubia and Egypt."
+},
+{
+"name": "Saba",
+"family": "neareast",
+"capital": "Marib",
+"blurb": "The Sabaean kingdom of South Arabia, the biblical Sheba, whose great dam at Marib watered a wealthy incense-trading state."
+},
+{
+"name": "Damot",
+"family": "african",
+"capital": "Yeha",
+"blurb": "Highland polity of the northern Ethiopian region in the pre-Aksumite D'mt tradition, an agrarian, temple-building society ancestral to later Aksum."
+},
+{
+"name": "Simhala (Sri Lanka)",
+"family": "indic",
+"capital": "Anuradhapura",
+"blurb": "Early Anuradhapura kingdom of Sri Lanka, the island the Greeks called Taprobane, its Sinhalese rulers building irrigation tanks before Buddhism arrived around 2"
+},
+{
+"name": "Colchis",
+"family": "hellenistic",
+"capital": "Aia (Kutaisi)",
+"blurb": "Indigenous Kartvelian kingdom on the eastern Black Sea coast, the land of the Golden Fleece in Greek myth, ringed by Greek trading colonies such as Phasis and D"
+},
+{
+"name": "Bosporan Kingdom",
+"family": "hellenistic",
+"capital": "Panticapaeum",
+"blurb": "Greek kingdom straddling the Cimmerian Bosporus in the Crimea, ruled by the Spartocid dynasty from Panticapaeum, exporting grain to the cities of Greece."
+},
+{
+"name": "Yue",
+"family": "sinic",
+"blurb": "The southeastern Yue lands below the Yangzi. The old state of Yue was conquered by Chu in the late fourth century BCE, leaving scattered Yue peoples on the sout"
+}
+]
+}

@@ -1,0 +1,56 @@
+{
+  "assignments": [
+    { "gid": 113, "owner": "Yarkand Khanate", "conf": "low" },
+    { "gid": 104, "owner": "Tibet", "conf": "high" },
+    { "gid": 106, "owner": "Tibet", "conf": "low" },
+    { "gid": 114, "owner": "Northern Yuan", "conf": "high" },
+    { "gid": 101, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 111, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 95, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 93, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 108, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 98, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 100, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 96, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 103, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 109, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 116, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 112, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 97, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 99, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 107, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 102, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 92, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 105, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 110, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 94, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 115, "owner": "Ming Empire", "conf": "high" },
+    { "gid": 400, "owner": "Northern Yuan", "conf": "high" },
+    { "gid": 395, "owner": "Northern Yuan", "conf": "high" },
+    { "gid": 397, "owner": "Northern Yuan", "conf": "low" },
+    { "gid": 398, "owner": "Northern Yuan", "conf": "high" },
+    { "gid": 399, "owner": "Northern Yuan", "conf": "high" },
+    { "gid": 401, "owner": "Northern Yuan", "conf": "high" },
+    { "gid": 396, "owner": "Northern Yuan", "conf": "high" },
+    { "gid": 394, "owner": "Four Oirat", "conf": "high" }
+  ],
+  "new_polities": [
+    {
+      "name": "Northern Yuan",
+      "family": "steppe",
+      "blurb": "The eastern Mongol khanate descended from the Yuan after 1368 CE, reunified by Dayan Khan and ruled in 1530 by Bodi Alagh Khan, its tumens holding Mongolia and the Ordos and raiding the Ming frontier.",
+      "capital": "Mobile court (Chakhar)"
+    },
+    {
+      "name": "Yarkand Khanate",
+      "family": "steppe",
+      "blurb": "Chagatayid Moghul state founded by Sultan Said Khan in 1514 CE, ruling the western Tarim Basin from Yarkand and Kashgar, while the rival Moghul khan Mansur held Turfan and Hami to the east.",
+      "capital": "Yarkand"
+    },
+    {
+      "name": "Four Oirat",
+      "family": "steppe",
+      "blurb": "The Oirat confederation of western Mongolia, pushed toward the Altai and Dzungaria by Dayan Khan's eastern Mongols in the early 1500s CE, dominating the mountain steppe west of the Khalkha."
+    }
+  ]
+}

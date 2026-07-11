@@ -1,0 +1,45 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Dzungar Khanate", "conf": "high"},
+    {"gid": 104, "owner": "Tibet", "conf": "high"},
+    {"gid": 106, "owner": "Tibet", "conf": "low"},
+    {"gid": 114, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 101, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 111, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 95, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 93, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 108, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 98, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 100, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 96, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 103, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 109, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 116, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 112, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 97, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 99, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 107, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 102, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 92, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 105, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 110, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 94, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 115, "owner": "Hong Kong (Qing Guangdong)", "conf": "high"},
+    {"gid": 400, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 395, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 397, "owner": "Qing Empire (Manchu)", "conf": "low"},
+    {"gid": 398, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 399, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 401, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 396, "owner": "Qing Empire (Manchu)", "conf": "high"},
+    {"gid": 394, "owner": "Dzungar Khanate", "conf": "high"}
+  ],
+  "new_polities": [
+    {
+      "name": "Dzungar Khanate",
+      "family": "steppe",
+      "capital": "Ghulja (Ili)",
+      "blurb": "Oirat Mongol khanate under Tsewang Rabtan ruling Dzungaria and the Tarim Basin oases, the Qing's great steppe rival. It renewed war with Kangxi in 1715 CE and would seize Lhasa in 1717 CE."
+    }
+  ]
+}

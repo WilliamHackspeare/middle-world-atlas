@@ -1,0 +1,287 @@
+{
+"era_title": "Empires Dismembered, Borders Redrawn",
+"era_narrative": "The Great War's end unmade empires across the frame. In the west the Ottoman Sultanate survived only as an occupied rump at Constantinople, while British and French mandates carved up the Levant, Mesopotamia, and Palestine, and the Hashemite Hejaz, Yemen, and Arabian emirates held the desert. Qajar Iran and newly independent Afghanistan bridged to Soviet Russia, which was reconquering the Caucasus and Central Asia. Beyond lay the British Raj, Tibet, Nepal, and Bhutan, warlord China with autonomous Xinjiang, Chinese-occupied Mongolia, French Indochina, Siam, and the Dutch East Indies. Along the African flank lay Ethiopia and colonies of Britain, Italy, and France.",
+"polities": [
+{
+"name": "Warlord-Era China",
+"family": "sinic",
+"capital": "Peking (Beijing)",
+"blurb": "Republican China fractured among rival militarists after Yuan Shikai's death. The Beiyang government at Peking held nominal authority while cliques warred for c"
+},
+{
+"name": "British Raj",
+"family": "colonial",
+"capital": "Delhi",
+"blurb": "Britain's Indian Empire, the crown jewel of its possessions, ruled by a viceroy. Post-war unrest and the 1919 Amritsar massacre fueled a growing nationalist mov"
+},
+{
+"name": "Soviet Russia (USSR)",
+"family": "colonial",
+"capital": "Moscow",
+"blurb": "Soviet Russia, later formalized as the USSR in 1922, was reconquering the tsarist domains. Khiva and Bukhara became Soviet republics in 1920 as Central Asia's k"
+},
+{
+"name": "Xinjiang",
+"family": "sinic",
+"capital": "Dihua (Urumqi)",
+"blurb": "China's far northwestern province, ruled as a personal fiefdom by warlord Yang Zengxin. Nominally part of the Republic, it operated with near-total autonomy fro"
+},
+{
+"name": "Iran (Qajar dynasty)",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "Persia under the fading Qajar dynasty and Ahmad Shah. British troops and the 1919 Anglo-Persian Agreement dominated a weak government while Soviet-backed rebels"
+},
+{
+"name": "Tibet",
+"family": "tibetan",
+"capital": "Lhasa",
+"blurb": "The Buddhist theocracy under the 13th Dalai Lama, de facto independent since the expulsion of Chinese garrisons in 1912, governing from Lhasa outside effective "
+},
+{
+"name": "Emirate of Bin Sha'lan",
+"family": "islamic",
+"capital": "Al-Jawf",
+"blurb": "The Rwala Bedouin emirate of the Al Sha'lan family, controlling the northern Arabian desert and Wadi Sirhan. A powerful nomadic confederation between the Hejaz,"
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"capital": "Addis Ababa",
+"blurb": "The Ethiopian Empire, Africa's enduring independent state, under Empress Zewditu with Ras Tafari Makonnen, the future Haile Selassie, as regent and heir."
+},
+{
+"name": "Dutch East Indies",
+"family": "colonial",
+"capital": "Batavia",
+"blurb": "The Netherlands' vast island colony spanning Java, Sumatra, and the archipelago. Its plantations and oil made it one of the world's richest colonial holdings."
+},
+{
+"name": "Anglo-Egyptian Sudan",
+"family": "colonial",
+"capital": "Khartoum",
+"blurb": "The Anglo-Egyptian Condominium, jointly claimed by Britain and Egypt but effectively British-run from Khartoum after the Mahdist state's defeat."
+},
+{
+"name": "Mongolia (Bogd Khanate)",
+"family": "steppe",
+"capital": "Urga",
+"blurb": "The Bogd Khan's Buddhist theocracy in Outer Mongolia. Chinese troops occupied Urga and abolished its autonomy in 1919, and Baron Ungern's White Russian forces a"
+},
+{
+"name": "Afghanistan",
+"family": "iranic",
+"capital": "Kabul",
+"blurb": "The Emirate of Afghanistan under Amanullah Khan, which won full independence from Britain in the 1919 Third Anglo-Afghan War and began pursuing modernizing refo"
+},
+{
+"name": "Mesopotamia (British Mandate)",
+"family": "colonial",
+"capital": "Baghdad",
+"blurb": "The British Mandate over the former Ottoman provinces of Baghdad, Basra, and Mosul, assigned at San Remo in 1920. A major Iraqi revolt against British rule erup"
+},
+{
+"name": "Tanganyika",
+"family": "colonial",
+"capital": "Dar es Salaam",
+"blurb": "The former German East Africa, occupied by Britain during the war and renamed Tanganyika Territory in 1920. Britain administered it as a League of Nations manda"
+},
+{
+"name": "Kenya",
+"family": "colonial",
+"capital": "Nairobi",
+"blurb": "The British East Africa Protectorate, proclaimed the Crown Colony of Kenya in 1920. A center of European settler farming in the highlands."
+},
+{
+"name": "Siam (Rattanakosin Kingdom)",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "The Kingdom of Siam under Rama VI, Vajiravudh, of the Chakri dynasty, the only Southeast Asian state to escape colonization by balancing British and French pres"
+},
+{
+"name": "Italian Somaliland",
+"family": "colonial",
+"capital": "Mogadishu",
+"blurb": "Italy's colony on the southern Somali coast, expanding inland. It would later serve as a base for the 1935 invasion of Ethiopia."
+},
+{
+"name": "Kingdom of Hejaz",
+"family": "islamic",
+"capital": "Mecca",
+"blurb": "The Kingdom of the Hejaz under Sharif Hussein bin Ali, Hashemite leader of the 1916 Arab Revolt. Guardian of Mecca and Medina, soon to be conquered by Ibn Saud."
+},
+{
+"name": "French Indochina",
+"family": "colonial",
+"capital": "Hanoi",
+"blurb": "France's Southeast Asian federation uniting Tonkin, Annam, Cochinchina, Cambodia, and Laos. Governed from Hanoi, it was a key source of rubber and rice."
+},
+{
+"name": "Syria (French Mandate)",
+"family": "colonial",
+"capital": "Damascus",
+"blurb": "The French Mandate carved from Ottoman Syria at San Remo in 1920. French forces expelled Faisal's short-lived Arab Kingdom from Damascus that July."
+},
+{
+"name": "Muscat and Oman",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "The Sultanate on the southeastern Arabian coast, under heavy British influence. The 1920 Treaty of Seeb split coastal sultanate rule from the autonomous Ibadi i"
+},
+{
+"name": "Yemen",
+"family": "islamic",
+"capital": "Sana'a",
+"blurb": "The Zaidi imamate of Imam Yahya, independent as Ottoman forces withdrew from the highlands in 1918. Yahya later styled his realm the Mutawakkilite Kingdom of Ye"
+},
+{
+"name": "Egypt",
+"family": "colonial",
+"capital": "Cairo",
+"blurb": "The Sultanate of Egypt, a British protectorate since 1914 under Sultan Fuad I. The 1919 nationalist revolution pushed Britain toward nominal independence in 192"
+},
+{
+"name": "British Malaya",
+"family": "colonial",
+"capital": "Singapore",
+"blurb": "British Malaya, a patchwork of the Straits Settlements and protected Malay sultanates on the peninsula. Its tin and rubber were vital to the imperial economy."
+},
+{
+"name": "Annam",
+"family": "seasia",
+"capital": "Hue",
+"blurb": "The central Vietnamese realm of the Nguyen emperor Khai Dinh, reduced to a French protectorate within Indochina. The imperial court survived at Hue under coloni"
+},
+{
+"name": "Ottoman Sultanate",
+"family": "islamic",
+"capital": "Constantinople",
+"blurb": "The rump Ottoman Empire under Mehmed VI, its capital under Allied occupation. The 1920 Treaty of Sevres partitioned Anatolia as Turkish nationalists rallied at "
+},
+{
+"name": "Armenia",
+"family": "colonial",
+"capital": "Yerevan",
+"blurb": "The First Republic of Armenia, independent since 1918, invaded and Sovietized in late 1920 to become the Armenian SSR under Moscow."
+},
+{
+"name": "Azerbaijan",
+"family": "colonial",
+"capital": "Baku",
+"blurb": "The Azerbaijan Democratic Republic, overthrown by the Red Army in April 1920 and reconstituted as the oil-rich Azerbaijan SSR under Soviet control."
+},
+{
+"name": "Nepal",
+"family": "indic",
+"capital": "Kathmandu",
+"blurb": "The Kingdom of Nepal, ruled in practice by the hereditary Rana prime ministers under a figurehead Shah monarch. Independent but closely tied to British India."
+},
+{
+"name": "British Somaliland",
+"family": "colonial",
+"capital": "Berbera",
+"blurb": "Britain's Somali protectorate on the Gulf of Aden. In early 1920 an RAF-led campaign finally crushed the two-decade Dervish resistance of Sayyid Mohammed Abdull"
+},
+{
+"name": "Uganda",
+"family": "colonial",
+"capital": "Entebbe",
+"blurb": "The Uganda Protectorate, a British possession built around the Buganda kingdom and administered from Entebbe. A producer of cotton for the empire."
+},
+{
+"name": "Eritrea",
+"family": "colonial",
+"capital": "Asmara",
+"blurb": "Italy's Red Sea colony since the 1890s, its first African possession, administered from Asmara."
+},
+{
+"name": "Jabal Shammar (Hail)",
+"family": "islamic",
+"capital": "Ha'il",
+"blurb": "The Emirate of Jabal Shammar under the Rashidi dynasty, centered on Ha'il. The great rival of the Saudi Nejd, it would be conquered by Ibn Saud in 1921."
+},
+{
+"name": "Trucial States",
+"family": "islamic",
+"blurb": "A cluster of Arab sheikhdoms on the lower Gulf coast bound to Britain by maritime truces. Pearl fishing sustained them, and they later formed the UAE."
+},
+{
+"name": "Italy (Anatolia occupation zone)",
+"family": "colonial",
+"capital": "Antalya",
+"blurb": "The Kingdom of Italy's zone of occupation in southwestern Anatolia around Antalya, claimed under the post-war partition of the Ottoman Empire and withdrawn by 1"
+},
+{
+"name": "Georgia",
+"family": "colonial",
+"capital": "Tbilisi",
+"blurb": "The Menshevik Democratic Republic of Georgia, independent in 1920, though the dataset marks it under Soviet suzerainty. The Red Army invaded and annexed it in 1"
+},
+{
+"name": "Cochin China",
+"family": "colonial",
+"capital": "Saigon",
+"blurb": "The southernmost Vietnamese region, ruled directly as a French colony rather than a protectorate. Its Mekong delta rice and Saigon port anchored French Indochin"
+},
+{
+"name": "Ceylon",
+"family": "colonial",
+"capital": "Colombo",
+"blurb": "British Ceylon, a Crown Colony and major producer of tea and rubber. A growing reform movement pressed for greater self-government."
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Punakha",
+"blurb": "The Himalayan Buddhist kingdom under the Wangchuck dynasty, its foreign relations guided by British India under the 1910 Treaty of Punakha."
+},
+{
+"name": "Mandatory Palestine",
+"family": "colonial",
+"capital": "Jerusalem",
+"blurb": "The British Mandate for Palestine, whose civil administration began in 1920. Its terms incorporated the Balfour Declaration's pledge of a Jewish national home."
+},
+{
+"name": "South Russia (White movement)",
+"family": "colonial",
+"capital": "Sevastopol",
+"blurb": "The White anti-Bolshevik Government of South Russia under General Wrangel, holding Crimea. Its forces were defeated and evacuated in November 1920."
+},
+{
+"name": "French Somaliland",
+"family": "colonial",
+"capital": "Djibouti",
+"blurb": "France's small Red Sea colony, modern Djibouti, prized for its port and the railway running to Ethiopia's capital."
+},
+{
+"name": "British Cyprus",
+"family": "colonial",
+"capital": "Nicosia",
+"blurb": "British Cyprus, annexed outright from the Ottomans in 1914 and administered directly by Britain. It became a Crown Colony in 1925."
+},
+{
+"name": "Qatar",
+"family": "islamic",
+"capital": "Doha",
+"blurb": "The sheikhdom of the Al Thani on the Qatari peninsula, a British protectorate under the 1916 treaty. Pearling was its mainstay before oil."
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Brunei Town",
+"blurb": "The Sultanate of Brunei on northern Borneo, a British protectorate since 1888, reduced to a fraction of its former maritime empire."
+},
+{
+"name": "Northern Rhodesia",
+"family": "colonial",
+"capital": "Livingstone",
+"blurb": "Northern Rhodesia, administered by the British South Africa Company. A sliver of its far north falls within the frame, and copper mining would soon transform it"
+},
+{
+"name": "Hong Kong",
+"family": "colonial",
+"capital": "Victoria",
+"blurb": "Britain's Chinese treaty port and Crown Colony, a major entrepot for trade with China, held under prior cessions and the 1898 New Territories lease."
+}
+]
+}

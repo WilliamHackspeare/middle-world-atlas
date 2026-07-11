@@ -1,0 +1,49 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Tarim Basin Kingdoms", "conf": "low"},
+    {"gid": 104, "owner": "STATELESS", "conf": "high"},
+    {"gid": 106, "owner": "STATELESS", "conf": "high"},
+    {"gid": 114, "owner": "Southern Xiongnu", "conf": "low"},
+    {"gid": 101, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 111, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 95, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 93, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 108, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 98, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 100, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 96, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 103, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 109, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 116, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 112, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 97, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 99, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 107, "owner": "Eastern Han", "conf": "low"},
+    {"gid": 102, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 92, "owner": "Hainan (Li peoples)", "conf": "high"},
+    {"gid": 105, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 110, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 94, "owner": "Eastern Han", "conf": "low"},
+    {"gid": 115, "owner": "Eastern Han", "conf": "high"},
+    {"gid": 400, "owner": "Xianbei", "conf": "high"},
+    {"gid": 395, "owner": "Xianbei", "conf": "high"},
+    {"gid": 397, "owner": "Xianbei", "conf": "low"},
+    {"gid": 398, "owner": "Xianbei", "conf": "high"},
+    {"gid": 399, "owner": "Xianbei", "conf": "high"},
+    {"gid": 401, "owner": "Xianbei", "conf": "high"},
+    {"gid": 396, "owner": "Xianbei", "conf": "high"},
+    {"gid": 394, "owner": "Xianbei", "conf": "low"}
+  ],
+  "new_polities": [
+    {
+      "name": "Xianbei",
+      "family": "steppe",
+      "blurb": "Proto-Mongolic nomads who took over the Mongolian steppe after the Northern Xiongnu fled west. Tanshihuai's confederacy (c. 156-181 CE) has fragmented, but Xianbei tribes still dominate the plateau and raid the Han frontier."
+    },
+    {
+      "name": "Tarim Basin Kingdoms",
+      "family": "iranic",
+      "blurb": "Independent oasis city-states of the Tarim Basin, including Shanshan, Khotan, Kucha, and Kashgar. Saka and Tocharian speaking Silk Road traders, self-governing after the Han protectorate of the Western Regions lapsed."
+    }
+  ]
+}

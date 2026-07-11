@@ -1,0 +1,44 @@
+{
+  "assignments": [
+    {"gid": 113, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 104, "owner": "Tibetan Plateau Hunter-Foragers", "conf": "high"},
+    {"gid": 106, "owner": "Tibetan Plateau Hunter-Foragers", "conf": "high"},
+    {"gid": 114, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 101, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "low"},
+    {"gid": 111, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "low"},
+    {"gid": 95, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 93, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 108, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 98, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 100, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 96, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 103, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 109, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 116, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 112, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 97, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 99, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 107, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 102, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 92, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 105, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 110, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 94, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 115, "owner": "Coastal and Woodland Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 400, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 395, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 397, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 398, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 399, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 401, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 396, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "high"},
+    {"gid": 394, "owner": "Steppe Mesolithic Hunter-Foragers", "conf": "high"}
+  ],
+  "new_polities": [
+    {
+      "name": "Tibetan Plateau Hunter-Foragers",
+      "family": "stateless",
+      "blurb": "High-altitude forager bands of the Tibetan Plateau, hunting yak, antelope, and small game. Human presence by 10,000 BCE was sparse and likely seasonal; permanent year-round settlement came much later."
+    }
+  ]
+}

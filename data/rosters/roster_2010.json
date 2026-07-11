@@ -1,0 +1,323 @@
+{
+"era_title": "The Contemporary Nation-State Order",
+"era_narrative": "The map is a mosaic of sovereign nation-states with fixed borders. In the Middle East, Turkey, Egypt, Saudi Arabia, and Israel anchor a region on the eve of the Arab Spring, while Ethiopia and Kenya drive East African growth and Somalia remains a collapsed state. Iran faces UN sanctions over its nuclear program, and five post-Soviet Central Asian republics balance Russia and China. Nuclear rivals India and Pakistan dominate South Asia, China has just become the world's second-largest economy, and Southeast Asia integrates through ASEAN, from military-ruled Burma to democratic Indonesia.",
+"polities": [
+{
+"name": "China",
+"family": "sinic",
+"capital": "Beijing",
+"blurb": "The People's Republic, world's most populous state and, as of 2010, its second-largest economy. One-party rule under the Communist Party, an export-led boom, an"
+},
+{
+"name": "India",
+"family": "indic",
+"capital": "New Delhi",
+"blurb": "The world's largest democracy, some 1.2 billion people, and a fast-growing economy. A nuclear power balancing rivalry with Pakistan and China against deepening "
+},
+{
+"name": "Saudi Arabia",
+"family": "islamic",
+"capital": "Riyadh",
+"blurb": "Oil-rich kingdom ruled by the House of Saud, custodian of Mecca and Medina, and the world's largest crude exporter. A pivotal OPEC member and US-aligned power i"
+},
+{
+"name": "Iran",
+"family": "iranic",
+"capital": "Tehran",
+"blurb": "The Islamic Republic, heir to Persia, under Supreme Leader Khamenei. Its nuclear program draws escalating UN sanctions while it projects influence through Shia "
+},
+{
+"name": "Ethiopia",
+"family": "african",
+"capital": "Addis Ababa",
+"blurb": "Federal republic under Meles Zenawi's EPRDF, one of Africa's fastest-growing economies. Never colonized apart from a brief Italian occupation, it anchors the Ho"
+},
+{
+"name": "Kazakhstan",
+"family": "steppe",
+"capital": "Astana",
+"blurb": "Vast post-Soviet republic under Nursultan Nazarbayev, rich in oil and uranium. It balances Russia, China, and the West while dominating the Central Asian steppe"
+},
+{
+"name": "Pakistan",
+"family": "islamic",
+"capital": "Islamabad",
+"blurb": "Nuclear-armed Islamic republic of some 170 million, a frontline state in the war in neighboring Afghanistan. Fragile civilian rule after Musharraf, with a power"
+},
+{
+"name": "Indonesia",
+"family": "islamic",
+"capital": "Jakarta",
+"blurb": "The world's largest Muslim-majority nation and fourth most populous state, a young democracy after Suharto. An archipelago of 17,000 islands and a rising G20 ec"
+},
+{
+"name": "Sudan",
+"family": "islamic",
+"capital": "Khartoum",
+"blurb": "Africa's largest country in 2010, under Omar al-Bashir. The 2005 peace deal points toward the 2011 referendum that will split off South Sudan, while conflict sm"
+},
+{
+"name": "Mongolia",
+"family": "steppe",
+"capital": "Ulaanbaatar",
+"blurb": "Democratic heir of the Mongol heartland, sparsely peopled between Russia and China. A mining boom in copper and coal is transforming its herding economy."
+},
+{
+"name": "Afghanistan",
+"family": "iranic",
+"capital": "Kabul",
+"blurb": "Islamic Republic under Hamid Karzai, propped up by NATO forces fighting a resurgent Taliban insurgency. A Persianate and Pashtun crossroads devastated by three "
+},
+{
+"name": "Turkey",
+"family": "islamic",
+"capital": "Ankara",
+"blurb": "Republic bridging Europe and Asia, heir to the Ottomans, and a NATO member under Erdogan's AKP. A booming economy and rising regional ambition mark its 2010 mom"
+},
+{
+"name": "Myanmar (Burma)",
+"family": "seasia",
+"capital": "Naypyidaw",
+"blurb": "Military-ruled state, renamed Myanmar by its junta, holding tightly controlled 2010 elections that begin a cautious opening. Aung San Suu Kyi is released from h"
+},
+{
+"name": "Somalia",
+"family": "african",
+"capital": "Mogadishu",
+"blurb": "Collapsed state since 1991. A weak transitional government holds parts of Mogadishu against al-Shabaab, while Somaliland and Puntland govern themselves and pira"
+},
+{
+"name": "Tanzania",
+"family": "african",
+"capital": "Dodoma",
+"blurb": "Stable East African republic, a union of Tanganyika and Zanzibar since 1964. Swahili-speaking, with a long record of internal stability and Dar es Salaam as its"
+},
+{
+"name": "Turkmenistan",
+"family": "steppe",
+"capital": "Ashgabat",
+"blurb": "Gas-rich post-Soviet autocracy on the Karakum desert, closed and formally neutral. Under Berdimuhamedow it exports natural gas to Russia, China, and Iran."
+},
+{
+"name": "Uzbekistan",
+"family": "steppe",
+"capital": "Tashkent",
+"blurb": "Most populous Central Asian republic, under Islam Karimov's hard authoritarian rule. Heir to the Silk Road cities of Samarkand and Bukhara, and a major cotton a"
+},
+{
+"name": "Kenya",
+"family": "african",
+"capital": "Nairobi",
+"blurb": "East Africa's commercial hub, adopting a landmark new constitution in 2010 after the post-election violence of 2007-08. Nairobi anchors regional finance, aid, a"
+},
+{
+"name": "Iraq",
+"family": "islamic",
+"capital": "Baghdad",
+"blurb": "Fragile parliamentary republic after the 2003 US invasion and Saddam's fall. US troops draw down in 2010 amid tension between Shia, Sunni, and Kurdish blocs."
+},
+{
+"name": "Thailand",
+"family": "seasia",
+"capital": "Bangkok",
+"blurb": "Constitutional monarchy under King Bhumibol and Southeast Asia's second-largest economy, never colonized. 2010 brings deadly red-shirt protests in central Bangk"
+},
+{
+"name": "Yemen",
+"family": "islamic",
+"capital": "Sanaa",
+"blurb": "Poorest state on the Arabian Peninsula, unified in 1990 under Ali Abdullah Saleh. It fights a Houthi rebellion in the north, southern separatism, and al-Qaeda i"
+},
+{
+"name": "Russia",
+"family": "colonial",
+"capital": "Moscow",
+"blurb": "Only the Federation's North Caucasus fringe enters the frame. Under the Putin-Medvedev tandem it remains the dominant outside power in Central Asia."
+},
+{
+"name": "Vietnam",
+"family": "seasia",
+"capital": "Hanoi",
+"blurb": "Communist-ruled, market-reforming state of 87 million. Doi Moi reforms since 1986 fuel export growth while Hanoi hedges between China and the United States."
+},
+{
+"name": "Oman",
+"family": "islamic",
+"capital": "Muscat",
+"blurb": "Sultanate under Qaboos bin Said, ruling since 1970. A quiet diplomatic broker guarding the Strait of Hormuz, heir to a maritime empire that once reached Zanziba"
+},
+{
+"name": "Egypt",
+"family": "islamic",
+"capital": "Cairo",
+"blurb": "The Arab world's most populous state, under Hosni Mubarak's nearly three decades of rule, soon to end in the 2011 uprising. It controls the Suez Canal and remai"
+},
+{
+"name": "Malaysia",
+"family": "islamic",
+"capital": "Kuala Lumpur",
+"blurb": "Federal monarchy and Muslim-majority trading state spanning the Malay Peninsula and northern Borneo. An upper-middle-income economy built on electronics, palm o"
+},
+{
+"name": "Kyrgyzstan",
+"family": "steppe",
+"capital": "Bishkek",
+"blurb": "Mountainous post-Soviet republic. In 2010 a revolution ousts President Bakiyev and ethnic violence strikes Osh, followed by Central Asia's first parliamentary c"
+},
+{
+"name": "Laos",
+"family": "seasia",
+"capital": "Vientiane",
+"blurb": "Landlocked communist state on the Mekong, among Asia's poorest. Hydropower dams and Chinese and Vietnamese investment drive its slow economic opening."
+},
+{
+"name": "Syria",
+"family": "islamic",
+"capital": "Damascus",
+"blurb": "Baathist republic under Bashar al-Assad, allied with Iran and Hezbollah. In 2010 it appears stable, on the eve of the 2011 uprising and the civil war that follo"
+},
+{
+"name": "Tajikistan",
+"family": "iranic",
+"capital": "Dushanbe",
+"blurb": "Poorest post-Soviet republic, Persian-speaking, ruled by Emomali Rahmon since the 1990s civil war. Remittances from workers in Russia sustain its mountain econo"
+},
+{
+"name": "Cambodia",
+"family": "seasia",
+"capital": "Phnom Penh",
+"blurb": "Kingdom rebuilt after the Khmer Rouge genocide, ruled by Hun Sen. Garment exports, tourism at Angkor, and growing Chinese investment drive its recovery."
+},
+{
+"name": "Nepal",
+"family": "indic",
+"capital": "Kathmandu",
+"blurb": "Federal republic since 2008, after a decade-long Maoist insurgency ended the Hindu monarchy. Wedged between India and China, it is struggling to draft a new con"
+},
+{
+"name": "Bangladesh",
+"family": "islamic",
+"capital": "Dhaka",
+"blurb": "Densely peopled delta republic of some 150 million, independent from Pakistan since 1971. Garment exports power growth under Sheikh Hasina while climate risk lo"
+},
+{
+"name": "Uganda",
+"family": "african",
+"capital": "Kampala",
+"blurb": "Landlocked East African republic under Yoweri Museveni since 1986. A recovering economy with new oil finds on Lake Albert, and troops deployed against al-Shabaa"
+},
+{
+"name": "Eritrea",
+"family": "african",
+"capital": "Asmara",
+"blurb": "One-party state under Isaias Afwerki, independent from Ethiopia in 1993 after a 30-year liberation war. Isolated and heavily militarized since the 1998-2000 bor"
+},
+{
+"name": "Azerbaijan",
+"family": "islamic",
+"capital": "Baku",
+"blurb": "Oil-rich Caspian republic under Ilham Aliyev. Baku's energy boom funds rearmament over Nagorno-Karabakh, held by Armenian forces since the 1990s war."
+},
+{
+"name": "United Arab Emirates",
+"family": "islamic",
+"capital": "Abu Dhabi",
+"blurb": "Federation of seven emirates led by Abu Dhabi's oil wealth and Dubai's trade and finance. The Burj Khalifa opens in 2010 as Dubai recovers from its debt crisis."
+},
+{
+"name": "Jordan",
+"family": "islamic",
+"capital": "Amman",
+"blurb": "Hashemite kingdom under Abdullah II, a resource-poor buffer state hosting large Palestinian and Iraqi refugee populations. A steady Western ally, at peace with "
+},
+{
+"name": "Georgia",
+"family": "hellenistic",
+"capital": "Tbilisi",
+"blurb": "Post-Soviet Caucasus republic, two years after the 2008 war with Russia left South Ossetia and Abkhazia under Russian-backed control. Pro-Western under Saakashv"
+},
+{
+"name": "Sri Lanka",
+"family": "indic",
+"capital": "Sri Jayawardenepura Kotte",
+"blurb": "Island republic emerging from a 26-year civil war, ended in 2009 with the defeat of the Tamil Tigers. Under Mahinda Rajapaksa it turns to reconstruction and Chi"
+},
+{
+"name": "Bhutan",
+"family": "tibetan",
+"capital": "Thimphu",
+"blurb": "Himalayan Buddhist kingdom, a constitutional monarchy since 2008. It measures Gross National Happiness, guards its culture, and aligns closely with India."
+},
+{
+"name": "Armenia",
+"family": "hellenistic",
+"capital": "Yerevan",
+"blurb": "Landlocked Christian republic in the Caucasus, locked in conflict with Azerbaijan over Nagorno-Karabakh. Its borders with Turkey are closed, and it relies on Ru"
+},
+{
+"name": "Israel",
+"family": "neareast",
+"capital": "Jerusalem (contested)",
+"blurb": "Jewish-majority state founded in 1948, a high-tech economy and undeclared nuclear power. The peace process with the Palestinians is stalled amid settlement disp"
+},
+{
+"name": "Ukraine",
+"family": "colonial",
+"capital": "Kyiv",
+"blurb": "Only its Black Sea edge enters the frame. In 2010 Viktor Yanukovych wins the presidency and extends Russia's Sevastopol naval lease; Russia annexes Crimea in 20"
+},
+{
+"name": "Djibouti",
+"family": "african",
+"capital": "Djibouti City",
+"blurb": "Small Horn of Africa state at the Bab el-Mandeb strait, hosting French and US military bases. Its port is landlocked Ethiopia's main outlet to the sea."
+},
+{
+"name": "Kuwait",
+"family": "islamic",
+"capital": "Kuwait City",
+"blurb": "Oil-rich Gulf emirate under the Al Sabah, rebuilt after the 1990-91 Iraqi occupation and Gulf War. It holds the Arab Gulf's most assertive elected parliament."
+},
+{
+"name": "Lebanon",
+"family": "islamic",
+"capital": "Beirut",
+"blurb": "Multi-confessional republic balancing Sunni, Shia, and Christian communities. Hezbollah's arms and the Hariri tribunal strain its fragile postwar power-sharing."
+},
+{
+"name": "Qatar",
+"family": "islamic",
+"capital": "Doha",
+"blurb": "Gas-rich emirate under the Al Thani, wielding outsized influence through Al Jazeera and mediation diplomacy. It wins the 2022 World Cup bid in December 2010."
+},
+{
+"name": "Cyprus",
+"family": "hellenistic",
+"capital": "Nicosia",
+"blurb": "Greek Cypriot-run Republic of Cyprus, an EU member since 2004, controlling the island's south. Divided from the Turkish-held north since 1974, with reunificatio"
+},
+{
+"name": "Brunei",
+"family": "islamic",
+"capital": "Bandar Seri Begawan",
+"blurb": "Oil-rich Malay sultanate on Borneo under Sultan Hassanal Bolkiah, independent from Britain since 1984. One of the world's last absolute monarchies."
+},
+{
+"name": "Northern Cyprus",
+"family": "islamic",
+"capital": "North Nicosia",
+"blurb": "Turkish Cypriot state in the island's north, declared in 1983 and recognized only by Turkey, which garrisons it. The UN buffer zone separates it from the Republ"
+},
+{
+"name": "Zambia",
+"family": "african",
+"capital": "Lusaka",
+"blurb": "Landlocked southern African republic; only its northeastern corner enters the frame. A Copperbelt mining economy growing on Chinese demand for metals."
+},
+{
+"name": "Hong Kong",
+"family": "sinic",
+"blurb": "Special Administrative Region of China since the 1997 British handover, governed under one country, two systems. A global financial hub with its own currency, c"
+}
+]
+}
