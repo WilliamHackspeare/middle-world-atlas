@@ -254,13 +254,13 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--focus); out
 </style>
 
 <div id="stage">
-  <svg id="map" role="img" aria-label="Historical map of states from Sinai to Bali across thirty snapshots in time"></svg>
+  <svg id="map" role="img" aria-label="Historical map of the region from Sinai to Bali"></svg>
 </div>
 
 <div class="panel" id="cartouche">
-  <div class="eyebrow">An atlas in thirty snapshots</div>
+  <div class="eyebrow">An atlas in 53 snapshots</div>
   <h1>The Middle World</h1>
-  <div class="sub">States, empires, and peoples from Sinai to Bali, 5000 BCE to the present</div>
+  <div class="sub">From hominin ranges to modern states across the region from Sinai to Bali, <span id="atlas-range">123,000 BCE to the present</span></div>
   <hr>
   <div class="eyebrow" id="erayear"></div>
   <div id="eratitle"></div>
@@ -291,7 +291,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--focus); out
     <svg width="14" height="14" viewBox="0 0 14 14" id="playicon"><path d="M3 1.5 L12 7 L3 12.5 Z" fill="currentColor"/></svg>
   </button>
   <div id="sliderwrap">
-    <input type="range" id="yearslider" min="0" max="29" step="1" value="0" aria-label="Snapshot year">
+    <input type="range" id="yearslider" min="0" max="52" step="1" value="0" aria-label="Snapshot year">
     <div id="ticks"></div>
   </div>
   <div id="yearbox">
@@ -779,6 +779,8 @@ $("narrToggle").onclick = ()=>{
 };
 
 document.querySelector("#cartouche .eyebrow").textContent = `An atlas in ${SNAPS.length} snapshots`;
+const lastLabel = SNAPS[SNAPS.length-1].label;
+$("atlas-range").textContent = SNAPS[0].label + " to " + (lastLabel === "Present" ? "the present" : lastLabel);
 
 new MutationObserver(()=>renderYear(cur)).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
 window.matchMedia("(prefers-color-scheme: light)").addEventListener("change", ()=>renderYear(cur));
